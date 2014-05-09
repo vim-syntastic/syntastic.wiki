@@ -11,6 +11,7 @@
 * Added [[plutil|XML:---plutil]] checker for OS X and iOS plists (@lcd047)
 * Added [[tslint|TypeScript:---tslint]] checker for TypeScript (@swook)
 * Added [[recess|LESS:---recess]] checker for LESS and CSS (@pixelastic)
+* Added [[bro|Bro:---bro]] checker for Bro (@JustinAzoff)
 * Various bugs have been fixed.
 
 ## 3.4.0

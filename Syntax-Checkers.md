@@ -12,6 +12,8 @@ The following checkers are supported by syntastic:
     * [[gcc|ASM:---gcc]][\*](#nomakeprgbuild) 
 * __BEMHTML:__
     * [[bemhtmllint|BEMHTML:---bemhtmllint]]
+* __Bro:__
+    * [[bro|Bro:---bro]]
 * __C:__
     * [[avrgcc|C:---avrgcc]]
     * [[checkpatch|C:---checkpatch]]
