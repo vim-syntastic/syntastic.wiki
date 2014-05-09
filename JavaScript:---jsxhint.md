@@ -10,13 +10,7 @@ The official installation instructions tell you to use `npm`:
 ```sh
 npm install -g jsxhint
 ```
-However, at the time of this writing this picks up a different,
-[obsolete project][5] with the same name, that can't be used by
-syntastic.  Thus it's probably safer to install __JSXHint__ from
-[GitHub][4]:
-```sh
-npm install -g STRML/JSXHint
-```
+
 Only versions v0.4.1 and later of __JSXHint__ are supported.
 You also need __JSXHint__ v1.1.0 or later.
 
