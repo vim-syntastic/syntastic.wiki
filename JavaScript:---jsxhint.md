@@ -14,6 +14,13 @@ npm install -g jsxhint
 Only versions v0.4.1 and later of __JSXHint__ are supported.
 You also need __JSXHint__ v1.1.0 or later.
 
+Once jsxhint is installed, you need to configure your linters to use
+it:
+
+```
+let g:syntastic_javascript_checkers=['jsxhint']
+```
+
 ## Note:
 Since __JSXHint__ is a wrapper around __JSHint__, the following note
 relevant to the latter still applies:
