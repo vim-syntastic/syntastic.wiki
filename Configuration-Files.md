@@ -23,7 +23,7 @@ configuration files:
 
 
 ## Naming
-Depending on the checker, the filename of the corrsponding configuration file
+Depending on the checker, the filename of the corresponding configuration file
 can be specified by setting either `g:syntastic_<filetype>_config_file` or
 `g:syntastic_<checker>_config_file`.  See the checker's documentation in the
 wiki for the the exact name.

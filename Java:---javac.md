@@ -38,7 +38,7 @@ saved into <code>.syntastic_javac_config</code> file. Settings are specified in 
 <dd>name of the configuration file used by <b>javac</b> (you probably don't need to change this)</dd>
 <dt>g:syntastic_java_javac_custom_classpath_command (Default: '')</dt>
 <dd>when specified will execute a custom command to get a classpath; the command classpath output can
-be in traditional Java form, or specified on seperate lines</dd>
+be in traditional Java form, or specified on separate lines</dd>
 </dl>
 
 ## Using Ant

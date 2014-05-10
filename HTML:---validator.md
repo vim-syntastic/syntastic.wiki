@@ -1,6 +1,6 @@
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
-You can instruct Syntastic to use the [online service][0], or you can
+You can instruct syntastic to use the [online service][0], or you can
 install the checker from [sources][1], and tell Syntastic to use the
 local validator.  See [the project's page][2] for more details about
 __validator__.

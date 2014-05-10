@@ -19,7 +19,7 @@ tabstop is 4, while Vim's default `tabstop` is 8.
 
 In order to change __JSHint__'s tabstop you have to change its
 [indent][1] config option.  One way to do that is to put it in a file
-named `.jshintrc` in the current dirrectory, the parent directories, or
+named `.jshintrc` in the current directory, the parent directories, or
 your home directory.  The file is supposed to be in JSON format.  For
 example:
 ```json

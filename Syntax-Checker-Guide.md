@@ -259,7 +259,7 @@ call g:SyntasticRegistry.CreateAndRegisterChecker({
 ```
 The redirected checkers will have their own user options `g:syntastic_<filetype>_<checker-name>_<option>` independently of those of the target checker, but the defaults and the internal options set by `makeprgBuild()` will of course be the same for all filetypes.  If you absolutely must have different defaults or different internal options for `makeprgBuild()`, then using redirections is not appropriate, and you need to copy the checker and make the relevant adjustments.
 
-In the example above, the cppcheck checker can handle both C and C++ files, the main code is the c/cppcheck, and cpp/cppcheck is just a redirection to it.  Options `g:syntastic_c_cppcheck_args` and `g:syntastic_cpp_cppcheck_args` are independent of each other (and apply only to the corresponding filetypes), but the internal `args_after` ia still the same for both checkers (namely `'-q --enable=style'`, not shown above).
+In the example above, the cppcheck checker can handle both C and C++ files, the main code is the c/cppcheck, and cpp/cppcheck is just a redirection to it.  Options `g:syntastic_c_cppcheck_args` and `g:syntastic_cpp_cppcheck_args` are independent of each other (and apply only to the corresponding filetypes), but the internal `args_after` is still the same for both checkers (namely `'-q --enable=style'`, not shown above).
 
 <a name="external"></a>
 

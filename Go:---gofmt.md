@@ -1,5 +1,7 @@
 Maintainer:  Brandon Thomson <bt@brandonthomson.com>
 
+## Note:
+
 This syntax checker does not reformat your source code.
 Use a `BufWritePre` autocommand towards that end:
 ```vim

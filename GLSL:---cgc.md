@@ -1,6 +1,6 @@
 Maintainer:  Joshua Rahm <joshuarahm@gmail.com>
 
-__cgc__ is a compiler ithat translates Cg or GLSL programs into OpenGL
+__cgc__ is a compiler that translates Cg or GLSL programs into OpenGL
 or DirectX code.  See the [manual][0] for more details.
 
 ## Checker Options:
