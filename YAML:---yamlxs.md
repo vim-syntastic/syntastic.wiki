@@ -1,6 +1,6 @@
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
-This is a syntax checker for YAML 1.1 using the Perl module [`YAML::XS`](https://metacpan.org/pod/YAML::XS).
+This is a syntax checker for YAML 1.1 using the Perl module [`YAML::XS`][0].
 
 ## Checker options:
 <dl>
@@ -12,3 +12,5 @@ This is a syntax checker for YAML 1.1 using the Perl module [`YAML::XS`](https:/
 ```vim
 let g:syntastic_perl_lib_path = [ '/usr/local/lib/perl5/auto' ]
 ```
+
+[0]: https://metacpan.org/pod/YAML::XS

@@ -43,9 +43,13 @@ be in traditional Java form, or specified on separate lines</dd>
 
 ## Using Ant
 
-When using [Ant](http://ant.apache.org/), you can have custom build target (named for example 'path') that will output your project's classpath. You can then use <code>:SyntasticJavacEditConfig</code> and add the following line to use it with javac checker:
-
+When using [ant][0], you can have custom build target (named for example
+`'path'`) that will output your project's classpath. You can then use
+`:SyntasticJavacEditConfig` and add the following line to use it with
+javac checker:
 ```vim
 let g:syntastic_java_javac_custom_classpath_command =
     \ "ant -q path | grep echo | cut -f2- -d] | tr -d ' ' | tr ':' '\n'"
 ```
+
+[0]: http://ant.apache.org/

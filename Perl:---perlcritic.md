@@ -2,8 +2,8 @@ Maintainer:  LCD 47 <lcd047@gmail.com>
 
 For details about perlcritic see:
 
-* [The project's page](http://perlcritic.tigris.org/)
-* [Perl::Critic at MetaCPAN](https://metacpan.org/module/Perl::Critic)
+* [The project's page][0]
+* [Perl::Critic at MetaCPAN][1]
 
 ## Checker options:
 <dl>
@@ -12,3 +12,6 @@ For details about perlcritic see:
 <dt>g:syntastic_perl_perlcritic_args (string; default: empty)</dt>
 <dd>command line options to pass to perlcritic</dd>
 </dl>
+
+[0]: http://perlcritic.tigris.org/
+[1]: https://metacpan.org/module/Perl::Critic

@@ -19,15 +19,18 @@
 <a name="checkerdirectorystructure"></a>
 
 ## 1\. Checker directory structure
+
 Checkers go in `syntax_checkers/<filetype>/<checker_name>.vim`
 
-`<checker_name>` can be essentially anything, but is usually named after the checker exe.
+`<checker_name>` can be essentially anything, but is usually named after
+the checker exe.
 
 <a name="checkeranatomy"></a>
 
 ## 2\. Checker anatomy
 
-We will use a (slightly modified) version of the ruby/mri checker as an example:
+We will use a (slightly modified) version of the ruby/mri checker as an
+example:
 
 ```vim
 if exists("g:loaded_syntastic_ruby_mri_checker")
@@ -103,22 +106,35 @@ Lets go over the parts of this file in detail.
 
 ### 2.1\. `IsAvailable()` callback
 
-This callback is used by the core to determine whether the checker is available. It should verify that the checker exe is installed and that any other environment dependencies are met. The checker exe is set by the `exec` attribute in the call to `CreateAndRegisterChecker()` (see [below](#calltosyntasticregistry)), and is available here as `self.getExec()`.
+This callback is used by the core to determine whether the checker is
+available.  It should verify that the checker exe is installed and that
+any other environment dependencies are met.  The checker exe is set
+by the `exec` attribute in the call to `CreateAndRegisterChecker()`
+(see [below](#calltosyntasticregistry)), and is available here as
+`self.getExec()`.
 
-If the callback should just check that the checker exe is present, you may omit this function: there is a default callback that simply returns `executable(self.getExec())`.
+If the callback should just check that the checker exe is present, you
+may omit this function: there is a default callback that simply returns
+`executable(self.getExec())`.
 
-The checker exe with all special characters properly escaped for being run in a shell is available as `self.getExecEscaped()`.  This is useful for example when checking versions:
+The checker exe with all special characters properly escaped for being
+run in a shell is available as `self.getExecEscaped()`.  This is useful
+for example when checking versions:
 ```vim
 let checker_new = syntastic#util#versionIsAtLeast(syntastic#util#getVersion(
             \ self.getExecEscaped() . ' --version'), [2, 1])
 ```
-Please note that the results of `IsAvailable()` are cached. Thus if you install a known checker after syntastic has started, the new checker will be picked up by syntastic only the next time you restart Vim.
+Please note that the results of `IsAvailable()` are cached. Thus if you
+install a known checker after syntastic has started, the new checker
+will be picked up by syntastic only the next time you restart Vim.
 
 <a name="getloclistcallback"></a>
 
 ### 2.2\. `GetLocList()` callback
 
-This callback should perform the syntax check and return the results in the form of a quickfix list. See `:help getqflist()` for details of the format.
+This callback should perform the syntax check and return the results in
+the form of a quickfix list. See `:help getqflist()` for details of the
+format.
 
 The function usually follows the same format for all checkers:
 
@@ -126,13 +142,15 @@ The function usually follows the same format for all checkers:
 * Build an `errorformat` string (the string that tells syntastic how to parse the output from the checker program.
 * Call `SyntasticMake()` with both of the above.
 
-Notice how unexpected/strange parts of the errorformat string are documented on their own. This is good practice for maintenance reasons.
+Notice how unexpected/strange parts of the errorformat string are
+documented on their own. This is good practice for maintenance reasons.
 
 <a name="gethighlightregexitemcallback"></a>
 
 ### 2.3\. `GetHighlightRegex(item)` callback
 
-Syntastic can highlight the erroneous parts of lines, and this callback is used to determine what those parts are.
+Syntastic can highlight the erroneous parts of lines, and this callback
+is used to determine what those parts are.
 
 This callback is optional.
 
@@ -140,22 +158,36 @@ For example, in ruby, this is a common warning:
 ```
 warning: assigned but unused variable - SomeVariable
 ```
-The above example would return `\V\<SomeVariable\>` which would cause occurrences of `SomeVariable` to be highlighted on the line in question.
+The above example would return `\V\<SomeVariable\>` which would cause
+occurrences of `SomeVariable` to be highlighted on the line in question.
 
-The parameter `a:item` that gets passed in is an element from a quickfix list; see `:help getqflist()` for the contents. The callback should return a regular expression pattern matching the current error. At runtime a `\%l` is prepended to this pattern (see `:help /\%l`), in order to localise the match to the relevant line.
+The parameter `a:item` that gets passed in is an element from a quickfix
+list; see `:help getqflist()` for the contents.  The callback should
+return a regular expression pattern matching the current error.  At
+runtime a `\%l` is prepended to this pattern (see `:help /\%l`), in
+order to localise the match to the relevant line.
 
-Please note that, unlike the above callbacks, `GetHighlightRegex()` is __not__ a dictionary function.
+Please note that, unlike the above callbacks, `GetHighlightRegex()` is
+__not__ a dictionary function.
 
 <a name="calltosyntasticregistry"></a>
 
-
 ### 2.4\. Call to `g:SyntasticRegistry.CreateAndRegisterChecker()`
 
-Every checker needs to call this function to tell syntastic that it exists. The parameters that are passed in will determine the filetype the checker is used for, the names of the functions that syntastic looks for, and the name of the checker's exe.
+Every checker needs to call this function to tell syntastic that it
+exists. The parameters that are passed in will determine the filetype
+the checker is used for, the names of the functions that syntastic looks
+for, and the name of the checker's exe.
 
-The `exec` attribute determines the checker's exe, and it can be omitted if it is the same as `name`. The user can override its value by setting the variable `g:syntastic_<filetype>_<name>_exec`.
+The `exec` attribute determines the checker's exe, and it can be omitted
+if it is the same as `name`. The user can override its value by setting
+the variable `g:syntastic_<filetype>_<name>_exec`.
 
-In the above example, if we had passed in `{ 'filetype': 'java', 'name': 'foobar' }` then syntastic would use the checker for java files, the checker's exe would be `foobar`, and syntastic would look for functions named `SyntaxCheckers_java_foobar_GetLocList` etc.
+In the above example, if we had passed in
+`{ 'filetype': 'java', 'name': 'foobar' }`
+then syntastic would use the checker for java files, the checker's
+exe would be `foobar`, and syntastic would look for functions named
+`SyntaxCheckers_java_foobar_GetLocList` etc.
 
 <a name="helperfunctions"></a>
 
@@ -187,9 +219,16 @@ call. They are set with :let, so don't escape spaces.
 * `cwd` - change directory to the given path before running the checker
 * `returns` - a list of valid exit codes for the checker
 
-The `defaults` option is useful in situations where e.g. the error output doesn't contain a filename or a meaningful message. In this case you could pass in `'defaults': { 'bufnr': bufnr(''), 'text': 'Syntax error' }`. This would cause all items in the returned loclist to have the given `bufnr` and `text` values.
+The `defaults` option is useful in situations where e.g. the error
+output doesn't contain a filename or a meaningful message.  In this case
+you could pass in
+`'defaults': { 'bufnr': bufnr(''), 'text': 'Syntax error' }`.
+This would cause all items in the returned loclist to have the given
+`bufnr` and `text` values.
 
-Pass in `'subtype': 'Style'` to cause all location list items to be marked as "Style" errors rather than syntax errors. This is useful for tools like [PHP mess detector](http://phpmd.org/).
+Pass in `'subtype': 'Style'` to cause all location list items to be
+marked as "Style" errors rather than syntax errors. This is useful for
+tools like [PHP mess detector][0].
 
 Currently, the postprocessing functions that can be specified are:
 
@@ -201,7 +240,9 @@ Currently, the postprocessing functions that can be specified are:
 
 ### 3.2\. `makeprgBuild(options)`
 
-Use this function to build a `makeprg`. This function is preferable to manually building the makeprg string as it allows users to override parts of it as they like.
+Use this function to build a `makeprg`.  This function is preferable
+over manually building the makeprg string, as it allows users to
+override parts of it as they like.
 
 The argument `a:options` can contain the following keys:
 
@@ -211,37 +252,74 @@ The argument `a:options` can contain the following keys:
 * `post_args_before`, `post_args`, `post_args_after`
 * `tail_before`, `tail`, `tail_after`
 
-The function returns a `makeprg` of the form `<exe> <args> <fname> <post_args> <tail>`. Each `<option>` consist actually of `<option_before> <option> <option_after>`, but we omitted `<option_before>` and `<option_after>` for clarity.
+The function returns a `makeprg` of the form
+`<exe> <args> <fname> <post_args> <tail>`.
+Each `<option>` consist actually of
+`<option_before> <option> <option_after>`, but we omitted
+`<option_before>` and `<option_after>` for clarity.
 
-All arguments are optional. Each `<option>` can be overridden by the user at runtime by setting global variables `g:syntastic_<filetype>_<checker-name>_<option>`. In contrast, `<option_before>` and `<option_after>` are internal to the checker, and can't be changed by the user. Thus in the example above, `-w -T1` can be overridden by the runtime variable `g:syntastic_ruby_mri_args`, but `-c` is always included in the final `makeprg`.
+All arguments are optional. Each `<option>` can be overridden
+by the user at runtime by setting global variables
+`g:syntastic_<filetype>_<checker-name>_<option>`.  In contrast,
+`<option_before>` and `<option_after>` are internal to the checker, and
+can't be changed by the user.  Thus in the example above, `-w -T1` can be
+overridden by the runtime variable `g:syntastic_ruby_mri_args`, but `-c`
+is always included in the final `makeprg`.
 
-Variables `g:syntastic_<filetype>_<checker-name>_<option>` also have buffer-local versions `b:syntastic_<filetype>_<checker-name>_<option>`. As you probably expect, these take precedence over the global ones.
+Variables `g:syntastic_<filetype>_<checker-name>_<option>` also have
+buffer-local versions `b:syntastic_<filetype>_<checker-name>_<option>`.
+As you probably expect, these take precedence over the global ones.
 
-If omitted, `exe` defaults to `self.getExecEscaped()` (which is the checker's exe set by `CreateAndRegisterChecker()`), and `fname` is the name of the file being checked, both properly escaped for being passed to a shell.
+If omitted, `exe` defaults to `self.getExecEscaped()` (which is the
+checker's exe set by `CreateAndRegisterChecker()`), and `fname` is the
+name of the file being checked, both properly escaped for being passed
+to a shell.
 
-The values in `a:options` can be either strings, or lists (of strings). Strings are used unchanged, and the user is responsible for escaping all characters that are special to the shell. List values have their elements automatically escaped (using Vim's idea of shell escaping for the current shell), then the results are joined, separated by spaces. This applies both to the values set inside the checkers, and to the values read from user variables, as described above.
+The values in `a:options` can be either strings, or lists (of strings).
+Strings are used unchanged, and the user is responsible for escaping
+all characters that are special to the shell.  List values have their
+elements automatically escaped (using Vim's idea of shell escaping for
+the current shell), then the results are joined, separated by spaces.
+This applies both to the values set inside the checkers, and to the
+values read from user variables, as described above.
 
 <a name="setwantsort"></a>
 
 ### 3.3\. `setWantSort(do_sort)`
 
-Use this function to enable sorting of the list of errors returned by the checker.
+Use this function to enable sorting of the list of errors returned by
+the checker.
 
-By default, errors are passed along as they are produced by the checker.  If you enable sorting, they are grouped by file, then sorted by line number, then grouped by type (errors take priority over warnings), then sorted by column number.
+By default, errors are passed along as they are produced by the checker.
+If you enable sorting, they are grouped by file, then sorted by line
+number, then grouped by type (errors take priority over warnings), then
+sorted by column number.
 
 <a name="finalsteps"></a>
 
 ## 4\. Final steps
 
-If your new checker handles a filetype previously unknown to syntastic, you should also add it to `s:defaultCheckers` in `plugin/syntastic/registry.vim`. If you don't, syntastic won't suggest the new filetype in command completions.
+If your new checker handles a filetype previously unknown to
+syntastic, you should also add it to `s:defaultCheckers` in
+`plugin/syntastic/registry.vim`.  If you don't, syntastic won't suggest
+the new filetype in command completions.
 
-Last but not least, write a short description of the checker for the [[wiki|Syntax-Checkers]], and include it in your pull request. If your checker has non-standard options, make sure to document them too.
+Last but not least, write a short description of the checker for the
+[[wiki|Syntax-Checkers]], and include it in your pull request. If your
+checker has non-standard options, make sure to document them too.
 
 <a name="duplicates"></a>
 
 ## 5\. Duplicate checkers
 
-Sometimes a checker can handle several different filetypes.  The preferred way to deal with this situation is to write the code for a single filetype, then add redirections to it from the other filetypes, rather than copying the code and changing the names.  To make a redirection, just add an attribute `'redirect': '<target-filetype>/<target-checker>'` to `CreateAndRegisterChecker()`, and add the files in the home directory of the target filetype to `runtimepath`.  For example:
+Sometimes a checker can handle several different filetypes.  The
+preferred way to deal with this situation is to write the code for a
+single filetype, then add redirections to it from the other filetypes,
+rather than copying the code and changing the names.  To make a
+redirection, just add an attribute
+`'redirect': '<target-filetype>/<target-checker>'` to
+`CreateAndRegisterChecker()`, and add the files in the home directory of
+the target filetype to `runtimepath`.  For example:
 ```vim
 if exists("g:loaded_syntastic_cpp_cppcheck_checker")
     finish
@@ -257,17 +335,36 @@ call g:SyntasticRegistry.CreateAndRegisterChecker({
 
 " vim: set et sts=4 sw=4:
 ```
-The redirected checkers will have their own user options `g:syntastic_<filetype>_<checker-name>_<option>` independently of those of the target checker, but the defaults and the internal options set by `makeprgBuild()` will of course be the same for all filetypes.  If you absolutely must have different defaults or different internal options for `makeprgBuild()`, then using redirections is not appropriate, and you need to copy the checker and make the relevant adjustments.
+The redirected checkers will have their own user options
+`g:syntastic_<filetype>_<checker-name>_<option>` independently of those
+of the target checker, but the defaults and the internal options set by
+`makeprgBuild()` will of course be the same for all filetypes.  If you
+absolutely must have different defaults or different internal options
+for `makeprgBuild()`, then using redirections is not appropriate, and
+you need to copy the checker and make the relevant adjustments.
 
-In the example above, the cppcheck checker can handle both C and C++ files, the main code is the c/cppcheck, and cpp/cppcheck is just a redirection to it.  Options `g:syntastic_c_cppcheck_args` and `g:syntastic_cpp_cppcheck_args` are independent of each other (and apply only to the corresponding filetypes), but the internal `args_after` is still the same for both checkers (namely `'-q --enable=style'`, not shown above).
+In the example above, the cppcheck checker can handle both C and C++
+files, the main code is the c/cppcheck, and cpp/cppcheck is just
+a redirection to it.  Options `g:syntastic_c_cppcheck_args` and
+`g:syntastic_cpp_cppcheck_args` are independent of each other (and apply
+only to the corresponding filetypes), but the internal `args_after` is
+still the same for both checkers (namely `'-q --enable=style'`, not
+shown above).
 
 <a name="external"></a>
 
 ## 6\. External checkers
 
-Syntastic can use checkers located in foreign plugins, outside syntastic's tree.  To create such a checker, write it following the above description and put it in a file `syntax_checkers/<filetype>/<checker>.vim` in the root directory of your plugin.
+Syntastic can use checkers located in foreign plugins,
+outside syntastic's tree.  To create such a checker, write
+it following the above description and put it in a file
+`syntax_checkers/<filetype>/<checker>.vim` in the root directory of your
+plugin.
 
-If your checker needs to call preprocess or postprocess functions defined outside syntastic's tree, you have to add them to `Preprocess` and `Postprocess` options to `SyntasticMake()`, rather than the usual (lower case) `preprocess` and `postprocess`:
+If your checker needs to call preprocess or postprocess functions
+defined outside syntastic's tree, you have to add them to `Preprocess`
+and `Postprocess` options to `SyntasticMake()`, rather than the usual
+(lower case) `preprocess` and `postprocess`:
 ```vim
 let loclist = SyntasticMake({
         \ 'makeprg': makeprg,
@@ -275,9 +372,16 @@ let loclist = SyntasticMake({
         \ 'Preprocess': 'my_preprocess',
         \ 'Postprocess': ['my_postprocess'] })
 ```
-This will tell syntastic to call `my_preprocess()` and `my_postprocess()`, rather than `syntastic#preprocess#my_preprocess()` and `syntastic#postprocess#my_postprocess()` it would normally call.
+This will tell syntastic to call `my_preprocess()` and
+`my_postprocess()`, rather than `syntastic#preprocess#my_preprocess()`
+and `syntastic#postprocess#my_postprocess()` it would normally call.
 
-If your checker adds a filetype previously unknown to syntastic and you care about proper tab completion, you need to tell syntastic about it.  The variable `g:syntastic_extra_filetypes` can be used for this purpose.  It's supposed to be a list of filetypes handled by external checkers, so you might want to add something like this to the initialization section of your plugin:
+If your checker adds a filetype previously unknown to syntastic and you
+care about proper tab completion, you need to tell syntastic about it.
+The variable `g:syntastic_extra_filetypes` can be used for this purpose.
+It's supposed to be a list of filetypes handled by external checkers, so
+you might want to add something like this to the initialization section
+of your plugin:
 ```vim
 if exists('g:syntastic_extra_filetypes')
     call add(g:syntastic_extra_filetypes, '<filetype>')
@@ -285,4 +389,8 @@ else
     let g:syntastic_extra_filetypes = ['<filetype>']
 endif
 ```
-Syntastic won't try to register your checker until it actually has to run it, so normally you shouldn't need to worry about your plugin being loaded before, or after syntastic.
+Syntastic won't try to register your checker until it actually has to
+run it, so normally you shouldn't need to worry about your plugin being
+loaded before, or after syntastic.
+
+[0]: http://phpmd.org/

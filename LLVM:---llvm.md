@@ -1,3 +1,7 @@
 Maintainer:  Andrew Kelley <superjoe30@gmail.com>
 
-__LLVM__ is the intermediate language for the [LLVM compilers](http://llvm.org/).  See the [reference manual](http://llvm.org/docs/LangRef.html) for details.
+__LLVM__ is the intermediate language for the [LLVM compilers][0].
+See the [reference manual][1] for details.
+
+[0]: http://llvm.org/
+[1]: http://llvm.org/docs/LangRef.html

@@ -1,6 +1,6 @@
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
-For details about __cpplint__ see [the project's page](https://code.google.com/p/google-styleguide/).
+For details about __cpplint__ see [the project's page][0].
 
 ## Checker options:
 <dl>
@@ -10,3 +10,4 @@ For details about __cpplint__ see [the project's page](https://code.google.com/p
 <dd>command line options to pass to <b>cpplint</b></dd>
 </dl>
 
+[0]: https://code.google.com/p/google-styleguide/

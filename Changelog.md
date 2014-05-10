@@ -123,10 +123,10 @@
 * Added [[golint|Go:---golint]] checker for Go (@hirochachacha)
 * Added [[cobc|COBOL:---cobc]] checker for COBOL (@lcd047)
 * Split [[puppetlint|Puppet:---puppetlint]] into separate checkers [[puppet|Puppet:---puppet]] and [[puppetlint|Puppet:---puppetlint]] (@lcd047)
-* Made the [[haxe|Haxe:---haxe]] checker aware of [Vaxe](https://github.com/jdonaldson/vaxe) (@jdonaldson)
+* Made the [[haxe|Haxe:---haxe]] checker aware of [Vaxe][1] (@jdonaldson)
 * Improved maven management for the [[javac|Java:---javac]] checher (@jvenant)
 * Improved working with mix projects for [[elixir|Elixir:---elixir]] (@thomas-holmes)
-* Added [[hss|HSS:---hss]] checker for [HSS](http://ncannasse.fr/projects/hss) (@jdonaldson)
+* Added [[hss|HSS:---hss]] checker for [HSS][2] (@jdonaldson)
 * Added [[pylama|Python:---pylama]] checker for Python (@lcd047)
 * Added [[fsc|Scala:---fsc]] checker for Scala (@kongo2002)
 * New options `g:syntastic_html_tidy_blocklevel_tags`, `g:syntastic_html_tidy_inline_tags`, and `g:syntastic_html_tidy_empty_tags` for the [[tidy|HTML:---tidy]] checker (@anshul)
@@ -154,3 +154,5 @@ There have been almost 570 commits since version 2.3.0 so the changes are simply
 * Refactor most checkers to use a new system of makeprg generation. This allows users to override parts of the syntax checker shell command easily. See `:help syntastic-config-makeprg`.
 
 [0]: https://github.com/scrooloose/syntastic/issues/1013
+[1]: https://github.com/jdonaldson/vaxe
+[2]: http://ncannasse.fr/projects/hss
