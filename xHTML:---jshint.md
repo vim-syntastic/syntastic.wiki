@@ -30,7 +30,7 @@ example:
 See [JSHint documentation][2] for more details.
 
 Please note however that setting [indent][1] also triggers the
-indentation checksi in __JSHint__.  If that is undesirable, your only
+indentation checks in __JSHint__.  If that is undesirable, your only
 other option is to leave __JSHint__'s tabstop alone, and change Vim's
 `tabstop` to 4.  To change Vim's `tabstop`, you can add this to your
 `vimrc`:

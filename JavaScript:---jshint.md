@@ -22,7 +22,7 @@ tabstop is 4, while Vim's default `tabstop` is 8.
 
 In order to change __JSHint__'s tabstop you have to change its
 [indent][1] config option.  One way to do that is to put it in a file
-named `.jshintrc` in the current dirrectory, the parent directories, or
+named `.jshintrc` in the current directory, the parent directories, or
 your home directory.  The file is supposed to be in JSON format.  For
 example:
 ```json
@@ -33,7 +33,7 @@ example:
 See [JSHint documentation][2] for more details.
 
 Please note however that setting [indent][1] also triggers the
-indentation checksi in __JSHint__.  If that is undesirable, your only
+indentation checks in __JSHint__.  If that is undesirable, your only
 other option is to leave __JSHint__'s tabstop alone, and change Vim's
 `tabstop` to 4.  To change Vim's `tabstop`, you can add this to your
 `vimrc`:
