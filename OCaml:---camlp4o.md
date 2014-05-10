@@ -10,7 +10,7 @@ You can do that setting this in your .vimrc:
 ```vim
 let g:syntastic_ocaml_use_ocamlc = 1
 ```
-It's possible to use __ocamlc__ in conjuction with Jane Street's __core__. In order
+It's possible to use __ocamlc__ in conjunction with Jane Street's __core__. In order
 to do that, you have to specify something like this in your .vimrc:
 ```vim
 let g:syntastic_ocaml_use_janestreet_core = 1
