@@ -6,19 +6,17 @@ which is inline markup-in-JS used by [React][3].
 See [the project's page][4] for details.
 
 ## Installation:
-The official installation instructions tell you to use `npm`:
+
+Install it with:
 ```sh
 npm install -g jsxhint
 ```
+Only versions v0.4.1 and later of __JSXHint__ are supported.  You also
+need __JSXHint__ v1.1.0 or later.
 
-Only versions v0.4.1 and later of __JSXHint__ are supported.
-You also need __JSXHint__ v1.1.0 or later.
-
-Once jsxhint is installed, you need to configure your linters to use
-it:
-
-```
-let g:syntastic_javascript_checkers=['jsxhint']
+Once installed, you also need to configure syntastic to use it:
+```vim
+let g:syntastic_javascript_checkers = ['jsxhint']
 ```
 
 ## Note:
