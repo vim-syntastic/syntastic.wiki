@@ -1,6 +1,6 @@
 The following checkers are supported by syntastic:
 
-* __ActionScript:__
+* <a name="actionscript">__ActionScript:__
     * [[mxmlc|ActionScript:---mxmlc]]
 * __Ada:__
     * [[gcc|Ada:---gcc]][\*](#nomakeprgbuild)
@@ -9,7 +9,7 @@ The following checkers are supported by syntastic:
 * __AsciiDoc:__
     * [[asciidoc|AsciiDoc:---asciidoc]]
 * __ASM:__
-    * [[gcc|ASM:---gcc]][\*](#nomakeprgbuild) 
+    * [[gcc|ASM:---gcc]][\*](#nomakeprgbuild)
 * __BEMHTML:__
     * [[bemhtmllint|BEMHTML:---bemhtmllint]]
 * __Bro:__
@@ -18,15 +18,15 @@ The following checkers are supported by syntastic:
     * [[avrgcc|C:---avrgcc]]
     * [[checkpatch|C:---checkpatch]]
     * [[cppcheck|C:---cppcheck]]
-    * [[gcc|C:---gcc]][\*](#nomakeprgbuild) 
-    * [[make|C:---make]][\*](#nomakeprgbuild) 
+    * [[gcc|C:---gcc]][\*](#nomakeprgbuild) (GCC and Clang)
+    * [[make|C:---make]][\*](#nomakeprgbuild)
     * [[oclint|C:---oclint]]
     * [[sparse|C:---sparse]]
     * [[splint|C:---splint]]
 * __C++:__
     * [[cppcheck|C++:---cppcheck]]
     * [[cpplint|C++:---cpplint]]
-    * [[gcc|C++:---gcc]][\*](#nomakeprgbuild) 
+    * [[gcc|C++:---gcc]][\*](#nomakeprgbuild) (GCC and Clang)
     * [[oclint|C++:---oclint]]
 * __C#:__
     * [[mcs|C#:---mcs]]
@@ -36,7 +36,7 @@ The following checkers are supported by syntastic:
 * __Chef:__
     * [[foodcritic|Chef:---foodcritic]]
 * __COBOL:__
-    * [[cobc|COBOL:---cobc]][\*](#nomakeprgbuild) 
+    * [[cobc|COBOL:---cobc]][\*](#nomakeprgbuild)
 * __Coco:__
     * [[coco|Coco:---coco]]
 * __Coq:__
@@ -49,9 +49,9 @@ The following checkers are supported by syntastic:
 * __Cucumber:__
     * [[cucumber|Cucumber:---cucumber]]
 * __CUDA:__
-    * [[nvcc|CUDA:---nvcc]][\*](#nomakeprgbuild) 
+    * [[nvcc|CUDA:---nvcc]][\*](#nomakeprgbuild)
 * __D:__
-    * [[dmd|D:---dmd]][\*](#nomakeprgbuild) 
+    * [[dmd|D:---dmd]][\*](#nomakeprgbuild)
 * __Dart:__
     * [[dartanalyzer|Dart:---dartanalyzer]]
 * __DocBook:__
@@ -64,9 +64,9 @@ The following checkers are supported by syntastic:
     * [[escript|Erlang:---escript]]
     * [[syntaxerl|Erlang:---syntaxerl]]
 * __eRuby:__
-    * [[ruby|eRuby:---ruby]][\*](#nomakeprgbuild) 
+    * [[ruby|eRuby:---ruby]][\*](#nomakeprgbuild)
 * __Fortran:__
-    * [[gfortran|Fortran:---gfortran]][\*](#nomakeprgbuild) 
+    * [[gfortran|Fortran:---gfortran]][\*](#nomakeprgbuild)
 * __Gentoo Metadata:__
     * [[xmllint|Gentoo---Metadata:---xmllint]]
 * __GLSL__
@@ -75,8 +75,8 @@ The following checkers are supported by syntastic:
     * [[go|Go:---go]]
     * [[gofmt|Go:---gofmt]]
     * [[golint|Go:---golint]]
-    * [[gotype|Go:---gotype]][\*](#nomakeprgbuild) 
-    * [[govet|Go:---govet]][\*](#nomakeprgbuild) 
+    * [[gotype|Go:---gotype]][\*](#nomakeprgbuild)
+    * [[govet|Go:---govet]][\*](#nomakeprgbuild)
 * __Haml:__
     * [[haml|Haml:---haml]]
     * [[haml_lint|Haml:---haml_lint]]
@@ -94,8 +94,8 @@ The following checkers are supported by syntastic:
 * __HTML:__
     * [[jshint|HTML:---jshint]]
     * [[tidy|HTML:---tidy]]
-    * [[validator|HTML:---validator]][\*](#nomakeprgbuild) 
-    * [[w3|HTML:---w3]][\*](#nomakeprgbuild) 
+    * [[validator|HTML:---validator]][\*](#nomakeprgbuild)
+    * [[w3|HTML:---w3]][\*](#nomakeprgbuild)
 * __Java:__
     * [[checkstyle|Java:---checkstyle]]
     * [[javac|Java:---javac]]
@@ -131,13 +131,13 @@ The following checkers are supported by syntastic:
 * __nroff:__
     * [[mandoc|nroff:---mandoc]]
 * __Objective-C:__
-    * [[gcc|Objective-C:---gcc]][\*](#nomakeprgbuild) 
+    * [[gcc|Objective-C:---gcc]][\*](#nomakeprgbuild) (GCC and Clang)
     * [[oclint|Objective-C:---oclint]]
 * __Objective-C++:__
-    * [[gcc|Objective-C++:---gcc]][\*](#nomakeprgbuild) 
+    * [[gcc|Objective-C++:---gcc]][\*](#nomakeprgbuild) (GCC and Clang)
     * [[oclint|Objective-C++:---oclint]]
 * __OCaml:__
-    * [[camlp4o|OCaml:---camlp4o]][\*](#nomakeprgbuild) 
+    * [[camlp4o|OCaml:---camlp4o]][\*](#nomakeprgbuild)
 * __Perl:__
     * [[perl|Perl:---perl]]
     * [[perlcritic|Perl:---perlcritic]]
@@ -164,8 +164,8 @@ The following checkers are supported by syntastic:
     * [[pylint|Python:---pylint]]
     * [[python|Python:---python]]
 * __R:__
-    * [[lint|R:---lint]][\*](#nomakeprgbuild) 
-    * [[svtools|R:---svtools]][\*](#nomakeprgbuild) 
+    * [[lint|R:---lint]][\*](#nomakeprgbuild)
+    * [[svtools|R:---svtools]][\*](#nomakeprgbuild)
 * __Racket:__
     * [[code-ayatollah|Racket:---code-ayatollah]]
     * [[racket|Racket:---racket]]
@@ -212,11 +212,11 @@ The following checkers are supported by syntastic:
 * __Vala:__
     * [[valac|Vala:---valac]]
 * __Verilog:__
-    * [[verilator|Verilog:---verilator]][\*](#nomakeprgbuild) 
+    * [[verilator|Verilog:---verilator]][\*](#nomakeprgbuild)
 * __VHDL:__
     * [[ghdl|VHDL:---ghdl]]
 * __VimL:__
-    * [[vimlint|VimL:--vimlint]][\*](#nomakeprgbuild) 
+    * [[vimlint|VimL:--vimlint]][\*](#nomakeprgbuild)
 * __xHTML:__
     * [[jshint|xHTML:---jshint]]
     * [[tidy|xHTML:---tidy]]
