@@ -2,6 +2,7 @@
 
 ### Core changes:
 * New option `g:syntastic_sort_aggregated_errors` (@lcd047)
+* New syntax highlight groups `SyntasticStyleError` and `SyntasticStyleWarning` (@kovidgoyal)
 * Various bugs have been fixed.
 
 ### Syntax checker changes:
