@@ -10,14 +10,19 @@ The following checkers are supported by syntastic:
     <a name="applescript">
     * [[osacompile|AppleScript:---osacompile]]
 * __AsciiDoc:__
+    <a name="asciidoc">
     * [[asciidoc|AsciiDoc:---asciidoc]]
 * __ASM:__
+    <a name="asm">
     * [[gcc|ASM:---gcc]][\*](#nomakeprgbuild)
 * __BEMHTML:__
+    <a name="bemhtml">
     * [[bemhtmllint|BEMHTML:---bemhtmllint]]
 * __Bro:__
+    <a name="bro">
     * [[bro|Bro:---bro]]
 * __C:__
+    <a name="c">
     * [[avrgcc|C:---avrgcc]]
     * [[checkpatch|C:---checkpatch]]
     * [[cppcheck|C:---cppcheck]]
@@ -27,82 +32,111 @@ The following checkers are supported by syntastic:
     * [[sparse|C:---sparse]]
     * [[splint|C:---splint]]
 * __C++:__
+    <a name="cpp">
     * [[cppcheck|C++:---cppcheck]]
     * [[cpplint|C++:---cpplint]]
     * [[gcc|C++:---gcc]][\*](#nomakeprgbuild) (GCC and Clang)
     * [[oclint|C++:---oclint]]
 * __C#:__
+    <a name="cs">
     * [[mcs|C#:---mcs]]
 * __CoffeeScript:__
+    <a name="coffee">
     * [[coffee|CoffeeScript:---coffee]]
     * [[coffeelint|CoffeeScript:---coffeelint]]
 * __Chef:__
+    <a name="chef">
     * [[foodcritic|Chef:---foodcritic]]
 * __COBOL:__
+    <a name="cobol">
     * [[cobc|COBOL:---cobc]][\*](#nomakeprgbuild)
 * __Coco:__
+    <a name="co">
     * [[coco|Coco:---coco]]
 * __Coq:__
+    <a name="coq">
     * [[coqtop|Coq:---coqtop]]
 * __CSS:__
+    <a name="css">
     * [[csslint|CSS:---csslint]]
     * [[phpcs|CSS:---phpcs]]
     * [[prettycss|CSS:---prettycss]]
     * [[recess|CSS:---recess]]
 * __Cucumber:__
+    <a name="cucumber">
     * [[cucumber|Cucumber:---cucumber]]
 * __CUDA:__
+    <a name="cuda">
     * [[nvcc|CUDA:---nvcc]][\*](#nomakeprgbuild)
 * __D:__
+    <a name="d">
     * [[dmd|D:---dmd]][\*](#nomakeprgbuild)
 * __Dart:__
+    <a name="dart">
     * [[dartanalyzer|Dart:---dartanalyzer]]
 * __DocBook:__
+    <a name="docbk">
     * [[xmllint|DocBook:---xmllint]]
 * __Dust:__
+    <a name="dustjs">
     * [[swiffer|Dust:---swiffer]]
 * __Elixir:__
+    <a name="elixir">
     * [[elixir|Elixir:---elixir]]
 * __Erlang:__
+    <a name="erlang">
     * [[escript|Erlang:---escript]]
     * [[syntaxerl|Erlang:---syntaxerl]]
 * __eRuby:__
+    <a name="eruby">
     * [[ruby|eRuby:---ruby]][\*](#nomakeprgbuild)
 * __Fortran:__
+    <a name="fortran">
     * [[gfortran|Fortran:---gfortran]][\*](#nomakeprgbuild)
 * __Gentoo Metadata:__
+    <a name="gentoo">
     * [[xmllint|Gentoo---Metadata:---xmllint]]
 * __GLSL__
+    <a name="glsl">
     * [[cgc|GLSL:---cgc]]
 * __Go:__
+    <a name="go">
     * [[go|Go:---go]]
     * [[gofmt|Go:---gofmt]]
     * [[golint|Go:---golint]]
     * [[gotype|Go:---gotype]][\*](#nomakeprgbuild)
     * [[govet|Go:---govet]][\*](#nomakeprgbuild)
 * __Haml:__
+    <a name="haml">
     * [[haml|Haml:---haml]]
     * [[haml_lint|Haml:---haml_lint]]
 * __Handlebars:__
+    <a name="handlebars">
     * [[handlebars|Handlebars:---handlebars]]
 * __Haskell:__
+    <a name="haskell">
     * [[ghc-mod|Haskell:---ghc-mod]]
     * [[hdevtools|Haskell:---hdevtools]]
     * [[hlint|Haskell:---hlint]]
     * [[scan|Haskell:---scan]]
 * __Haxe:__
+    <a name="haxe">
     * [[haxe|Haxe:---haxe]]
 * __HSS:__
+    <a name="hss">
     * [[hss|HSS:---hss]]
 * __HTML:__
+    <a name="html">
     * [[jshint|HTML:---jshint]]
     * [[tidy|HTML:---tidy]]
     * [[validator|HTML:---validator]][\*](#nomakeprgbuild)
     * [[w3|HTML:---w3]][\*](#nomakeprgbuild)
 * __Java:__
+    <a name="java">
     * [[checkstyle|Java:---checkstyle]]
     * [[javac|Java:---javac]]
 * __JavaScript:__
+    <a name="javascript">
     * [[closurecompiler|JavaScript:---closurecompiler]]
     * [[eslint|JavaScript:---eslint]]
     * [[gjslint|JavaScript:---gjslint]] (Closure Linter)
@@ -112,51 +146,70 @@ The following checkers are supported by syntastic:
     * [[jslint|JavaScript:---jslint]]
     * [[jsxhint|JavaScript:---jsxhint]]
 * __JSON:__
+    <a name="json">
     * [[jsonlint|JSON:---jsonlint]]
     * [[jsonval|JSON:---jsonval]]
 * __LESS:__
+    <a name="less">
     * [[lessc|LESS:---lessc]]
     * [[recess|LESS:---recess]]
 * __Lex:__
+    <a name="lex">
     * [[flex|Lex:---flex]]
+* __Limbo__
+    <a name="limbo">
+    * [[limbo|Limbo:---limbo]]
 * __LISP:__
+    <a name="lisp">
     * [[clisp|LISP:---clisp]]
 * __LLVM:__
+    <a name="llvm">
     * [[llvm|LLVM:---llvm]]
-* __Limbo__
-    * [[limbo|Limbo:---limbo]]
 * __Lua:__
+    <a name="lua">
     * [[luac|Lua:---luac]]
 * __MATLAB:__
+    <a name="matlab">
     * [[mlint|MATLAB:---mlint]]
 * __NASM:__
+    <a name="nasm">
     * [[nasm|NASM:---nasm]]
 * __nroff:__
+    <a name="nroff">
     * [[mandoc|nroff:---mandoc]]
 * __Objective-C:__
+    <a name="objc">
     * [[gcc|Objective-C:---gcc]][\*](#nomakeprgbuild) (GCC and Clang)
     * [[oclint|Objective-C:---oclint]]
 * __Objective-C++:__
+    <a name="objcpp">
     * [[gcc|Objective-C++:---gcc]][\*](#nomakeprgbuild) (GCC and Clang)
     * [[oclint|Objective-C++:---oclint]]
 * __OCaml:__
+    <a name="ocaml">
     * [[camlp4o|OCaml:---camlp4o]][\*](#nomakeprgbuild)
 * __Perl:__
+    <a name="perl">
     * [[perl|Perl:---perl]]
     * [[perlcritic|Perl:---perlcritic]]
     * [[podchecker|Perl:---podchecker]]
 * __PHP:__
+    <a name="php">
     * [[php|PHP:---php]]
     * [[phpcs|PHP:---phpcs]]
     * [[phpmd|PHP:---phpmd]]
 * __PO:__
+    <a name="po">
     * [[msgfmt|PO:---msgfmt]]
 * __POD:__
+    <a name="pod">
     * [[podchecker|POD:---podchecker]]
 * __Puppet:__
+    <a name="puppet">
     * [[puppet|Puppet:---puppet]]
     * [[puppetlint|Puppet:---puppetlint]]
 * __Python:__
+    <a name="python">
     * [[flake8|Python:---flake8]]
     * [[frosted|Python:---frosted]]
     * [[pep257|Python:---pep257]]
@@ -167,77 +220,105 @@ The following checkers are supported by syntastic:
     * [[pylint|Python:---pylint]]
     * [[python|Python:---python]]
 * __R:__
+    <a name="r">
     * [[lint|R:---lint]][\*](#nomakeprgbuild)
     * [[svtools|R:---svtools]][\*](#nomakeprgbuild)
 * __Racket:__
+    <a name="racket">
     * [[code-ayatollah|Racket:---code-ayatollah]]
     * [[racket|Racket:---racket]]
 * __reStructuredText:__
+    <a name="rst">
     * [[rst2pseudoxml|reStructuredText:---rst2pseudoxml]]
     * [[rstcheck|reStructuredText:---rstcheck]]
 * __Ruby:__
+    <a name="ruby">
     * [[jruby|Ruby:---jruby]]
     * [[macruby|Ruby:---macruby]]
     * [[mri|Ruby:---mri]]
     * [[rubocop|Ruby:---rubocop]]
     * [[rubylint|Ruby:---rubylint]]
 * __Rust:__
+    <a name="rust">
     * [[rustc|Rust:---rustc]]
 * __SASS:__
+    <a name="sass">
     * [[sass|SASS:---sass]]
 * __Scala:__
+    <a name="scala">
     * [[fsc|Scala:---fsc]]
     * [[scalac|Scala:---scalac]]
 * __SCSS:__
+    <a name="scss">
     * [[sass|SCSS:---sass]]
     * [[scss_lint|SCSS:---scss_lint]]
 * __Sh:__
+    <a name="sh">
     * [[checkbashisms|Sh:---checkbashisms]]
     * [[sh|Sh:---sh]]
     * [[shellcheck|Sh:---shellcheck]]
 * __Slim:__
+    <a name="slim">
     * [[slimrb|Slim:---slimrb]]
 * __Tcl:__
+    <a name="tcl">
     * [[nagelfar|Tcl:---nagelfar]]
 * __TeX:__
+    <a name="tex">
     * [[chktex|TeX:---chktex]]
     * [[lacheck|TeX:---lacheck]]
 * __Texinfo:__
+    <a name="texinfo">
     * [[makeinfo|Texinfo:---makeinfo]]
 * __Text:__
+    <a name="text">
     * [[atdtool|Text:---atdtool]]
     * [[language_check|Text:---language_check]]
 * __Twig:__
+    <a name="twig">
     * [[twiglint|Twig:---twiglint]]
 * __TypeScript:__
+    <a name="typescript">
     * [[tsc|TypeScript:---tsc]]
     * [[tslint|TypeScript:---tslint]]
 * __Vala:__
+    <a name="vala">
     * [[valac|Vala:---valac]]
 * __Verilog:__
+    <a name="verilog">
     * [[verilator|Verilog:---verilator]][\*](#nomakeprgbuild)
 * __VHDL:__
+    <a name="vhdl">
     * [[ghdl|VHDL:---ghdl]]
 * __VimL:__
+    <a name="vim">
     * [[vimlint|VimL:--vimlint]][\*](#nomakeprgbuild)
 * __xHTML:__
+    <a name="xhtml">
     * [[jshint|xHTML:---jshint]]
     * [[tidy|xHTML:---tidy]]
 * __XML:__
+    <a name="xml">
     * [[plutil|XML:---plutil]]
     * [[xmllint|XML:---xmllint]]
 * __XSLT:__
+    <a name="xslt">
     * [[xmllint|XSLT:---xmllint]]
 * __YACC:__
+    <a name="yacc">
     * [[bison|YACC:---bison]]
 * __YAML:__
+    <a name="yaml">
     * [[jsyaml|YAML:---jsyaml]]
     * [[yamlxs|YAML:---yamlxs]]
 * __Z80:__
+    <a name="z80">
     * [[z80syntaxchecker|Z80:---z80syntaxchecker]]
 * __Zope Page Templates:__
+    <a name="zpt">
     * [[zptlint|Zope---Page---Templates:---zptlint]]
 * __Zsh:__
+    <a name="zsh">
     * [[zsh|Zsh:---zsh]]
 
 - - -
