@@ -1,6 +1,6 @@
 The following checkers are supported by syntastic:
 
-* <a name="actionscript">__ActionScript:__
+* __ActionScript:__ <a name="actionscript">
     * [[mxmlc|ActionScript:---mxmlc]]
 * __Ada:__
     * [[gcc|Ada:---gcc]][\*](#nomakeprgbuild)
