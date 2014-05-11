@@ -1,10 +1,13 @@
 The following checkers are supported by syntastic:
 
-* __ActionScript:__ <a name="actionscript">
+* __ActionScript:__
+    <a name="actionscript">
     * [[mxmlc|ActionScript:---mxmlc]]
 * __Ada:__
+    <a name="ada">
     * [[gcc|Ada:---gcc]][\*](#nomakeprgbuild)
 * __AppleScript:__
+    <a name="applescript">
     * [[osacompile|AppleScript:---osacompile]]
 * __AsciiDoc:__
     * [[asciidoc|AsciiDoc:---asciidoc]]
