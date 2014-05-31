@@ -40,6 +40,9 @@ The following checkers are supported by syntastic:
 * __C#:__
     <a name="cs">
     * [[mcs|C#:---mcs]]
+* __Cabal:__
+    <a name="cabal">
+    * [[cabal|Cabal:---cabal]][\*](#nomakeprgbuild)
 * __CoffeeScript:__
     <a name="coffee">
     * [[coffee|CoffeeScript:---coffee]]
