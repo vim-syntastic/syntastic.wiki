@@ -15,6 +15,7 @@
 * Added [[recess|LESS:---recess]] checker for LESS and CSS (@pixelastic)
 * Added [[bro|Bro:---bro]] checker for Bro (@JustinAzoff)
 * Added [[cabal|Cabal:---cabal]] checker for Haskell Cabal files (@ianbollinger)
+* Added [[sassc|SASS:---sassc]] checker for SASS and SCSS (@lcd047)
 * Various bugs have been fixed.
 
 ## 3.4.0

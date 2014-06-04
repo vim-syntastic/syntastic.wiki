@@ -247,6 +247,7 @@ The following checkers are supported by syntastic:
 * __SASS:__
     <a name="sass">
     * [[sass|SASS:---sass]]
+    * [[sassc|SASS:---sassc]]
 * __Scala:__
     <a name="scala">
     * [[fsc|Scala:---fsc]]
@@ -254,6 +255,7 @@ The following checkers are supported by syntastic:
 * __SCSS:__
     <a name="scss">
     * [[sass|SCSS:---sass]]
+    * [[sassc|SCSS:---sassc]]
     * [[scss_lint|SCSS:---scss_lint]]
 * __Sh:__
     <a name="sh">
