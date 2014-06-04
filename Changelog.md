@@ -3,9 +3,10 @@
 ### Core changes:
 * New option `g:syntastic_sort_aggregated_errors` (@lcd047)
 * New syntax highlight groups `SyntasticStyleError` and `SyntasticStyleWarning` (@kovidgoyal)
+* Lazy calls to the `IsAvailable()` functions (@lcd047)
 * Various bugs have been fixed.
 
-### Syntax checker changes:
+### Syntax checker cha nges:
 * Added [[lint|R:---lint]] checker for R (@lcd047)
 * Added [[svtools|R:---svtools]] checker for R (@lcd047)
 * Added [[scan|Haskell:---scan]] checker for Haskell (@lcd047)
@@ -18,7 +19,7 @@
 
 ## 3.4.0
 
-### Core changes:
+### Core changes:                
 * Remove `g:syntastic_delayed_redraws` (@lcd047)
 * New options `*_before` and `*_after` for `makeprgBuild()` (@lcd047)
 * New jump mode for `g:syntastic_auto_jump` (@lcd047)
@@ -40,7 +41,7 @@
 * Added [[syntaxerl|Erlang:---syntaxerl]] checker for Erlang (@locojay)
 * Added [[jsxhint|JavaScript:---jsxhint]] checker for JSX (@thomasboyt)
 * Various bugs have been fixed.
-
+                                
 ## 3.3.0
 
 ### Core changes:
