@@ -1,6 +1,6 @@
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
-For details about perlcritic see:
+For details about __perlcritic__ see:
 
 * [The project's page][0]
 * [Perl::Critic at MetaCPAN][1]
@@ -12,6 +12,13 @@ For details about perlcritic see:
 <dt>g:syntastic_perl_perlcritic_args (string; default: empty)</dt>
 <dd>command line options to pass to perlcritic</dd>
 </dl>
+
+## Note:
+You can also override the format of __perlcritic__ messages, for example:
+```vim
+let g:syntastic_perl_perlcritic_post_args = '--verbose "\%s:\%f:\%l:\%c: \%p: \%m\n"'
+```
+Just make sure to leave alone the leading `\%s:\%f:\%l:\%c:`.
 
 [0]: http://perlcritic.tigris.org/
 [1]: https://metacpan.org/module/Perl::Critic
