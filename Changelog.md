@@ -16,7 +16,7 @@
 * Added [[bro|Bro:---bro]] checker for Bro (@JustinAzoff)
 * Added [[cabal|Cabal:---cabal]] checker for Haskell Cabal files (@ianbollinger)
 * Added [[sassc|SASS:---sassc]] checker for SASS and SCSS (@lcd047)
-* Removed the __rustc__ checker for Rust, as too controvesrial (@lcd047)
+* Removed the __rustc__ checker for Rust, as [too controvesrial](https://github.com/scrooloose/syntastic/pull/1114#issuecomment-45945696) (@lcd047)
 * Various bugs have been fixed.
 
 ## 3.4.0
