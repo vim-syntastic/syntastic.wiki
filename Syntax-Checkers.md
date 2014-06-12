@@ -241,9 +241,6 @@ The following checkers are supported by syntastic:
     * [[mri|Ruby:---mri]]
     * [[rubocop|Ruby:---rubocop]]
     * [[rubylint|Ruby:---rubylint]]
-* __Rust:__
-    <a name="rust">
-    * [[rustc|Rust:---rustc]]
 * __SASS:__
     <a name="sass">
     * [[sass|SASS:---sass]]

@@ -6,7 +6,7 @@
 * Lazy calls to the `IsAvailable()` functions (@lcd047)
 * Various bugs have been fixed.
 
-### Syntax checker cha nges:
+### Syntax checker changes:
 * Added [[lint|R:---lint]] checker for R (@lcd047)
 * Added [[svtools|R:---svtools]] checker for R (@lcd047)
 * Added [[scan|Haskell:---scan]] checker for Haskell (@lcd047)
@@ -16,6 +16,7 @@
 * Added [[bro|Bro:---bro]] checker for Bro (@JustinAzoff)
 * Added [[cabal|Cabal:---cabal]] checker for Haskell Cabal files (@ianbollinger)
 * Added [[sassc|SASS:---sassc]] checker for SASS and SCSS (@lcd047)
+* Removed the __rustc__ checker for Rust, as too controvesrial (@lcd047)
 * Various bugs have been fixed.
 
 ## 3.4.0
