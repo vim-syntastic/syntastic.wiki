@@ -22,11 +22,16 @@ configuration files:
 * [[verilog/verilator|Verilog:---verilator]]
 
 
+<a name="naming"></a>
+
 ## Naming
 Depending on the checker, the filename of the corresponding configuration file
 can be specified by setting either `g:syntastic_<filetype>_config_file` or
 `g:syntastic_<checker>_config_file`.  See the checker's documentation in the
 wiki for the the exact name.
+
+
+<a name="location"></a>
 
 ## Location
 A configuration file is looked up in the directory of the file being checked,
@@ -36,6 +41,9 @@ the right name is found, or when the root of the filesystem is reached.
 Consequently you would normally put a configuration file in the top directory
 of your project, and you would override it when needed with other configuration
 files placed in subdirectories.
+
+
+<a name="format"></a>
 
 ## Format
 The file is expected to contain one option per line.  Empty lines and lines
