@@ -6,3 +6,8 @@ Debian-based systems):
 ```vim
 let g:syntastic_ruby_exec = 'ruby1.9.1'
 ```
+
+If using rvm/rbenv, you can pass in a path directly to the executable for the ruby version you'd prefer to use:
+```vim
+let g:syntastic_ruby_exec = '/usr/local/var/rbenv/versions/2.0.0-p481/bin/ruby'
+```
