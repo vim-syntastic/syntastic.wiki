@@ -13,4 +13,10 @@ This is a syntax checker for YAML 1.1 using the Perl module [`YAML::XS`][0].
 let g:syntastic_perl_lib_path = [ '/usr/local/lib/perl5/auto' ]
 ```
 
+## Note:
+The variable `g:syntastic_perl_interpreter` is shared with the
+[[perl/perl|Perl:---perl]] checker.  If for some reasons you don't want
+to use the same interpreter for both checkers, you can override it
+locally by setting `g:syntastic_yaml_yamlxs_exec`.
+
 [0]: https://metacpan.org/pod/YAML::XS

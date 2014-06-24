@@ -10,12 +10,4 @@ Install it with `npm`:
 npm install -g csslint
 ```
 
-## Checker options:
-
-Specify additional options to __csslint__ with `g:syntastic_csslint_options`. E.g. to disable
-warnings:
-```vim
-let g:syntastic_csslint_options = "--warnings=none"
-```
-
 [0]: http://csslint.net/

@@ -24,4 +24,10 @@ let g:syntastic_enable_perl_checker = 1
 let g:syntastic_perl_lib_path = [ './lib', './lib/auto' ]
 ```
 
+## Note:
+The variable `g:syntastic_perl_interpreter` is shared with the
+[[yaml/yamlxs|YAML:---yamlxs]] checker.  If for some reasons you don't
+want to use the same interpreter for both checkers, you can override it
+locally by setting `g:syntastic_perl_perl_exec`.
+
 [0]: http://perldoc.perl.org/perlrun.html#*-c*

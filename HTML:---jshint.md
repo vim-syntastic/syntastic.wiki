@@ -3,14 +3,6 @@ Maintainer:  LCD 47 <lcd047@gmail.com>
 __JSHint__ can detect JavaScript errors and potential problems in HTML
 files.  See [the project's page][0] for details.
 
-## Checker options:
-<dl>
-<dt>g:syntastic_jshint_exec (string; default: 'jshint')</dt>
-<dd>path to the checker executable</dd>
-<dt>g:syntastic_html_jshint_conf (string; default: unset)</dt>
-<dd>path to a configuration file for <b>JSHint</b>.</dd>
-</dl>
-
 ## Note:
 If you're checking files containing tab characters then __JSHint__'s
 idea of tabstop must match Vim's `tabstop`, otherwise syntastic will

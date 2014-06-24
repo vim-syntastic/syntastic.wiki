@@ -9,6 +9,8 @@ let g:syntastic_ruby_exec = 'ruby1.9.1'
 
 ## Note:
 
-This checker doesn't call the `makeprgBuild()` function, and thus it ignores
-the usual `g:syntastic_eruby_ruby_<option>` variables.  The only exception
-is `g:syntastic_eruby_ruby_exec`, as noted above.
+The variable `g:syntastic_ruby_exec` is also used by the
+[[ruby/mri|Ruby:---mri]] checker, and it can be overriden by
+`g:syntastic_eruby_ruby_exec`.  However, this checker doesn't
+call the `makeprgBuild()` function, and thus it ignores all other
+`g:syntastic_eruby_ruby_<option>` variables.

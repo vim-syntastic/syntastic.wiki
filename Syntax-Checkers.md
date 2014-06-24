@@ -27,7 +27,7 @@ The following checkers are supported by syntastic:
     * [[checkpatch|C:---checkpatch]]
     * [[cppcheck|C:---cppcheck]]
     * [[gcc|C:---gcc]][\*](#nomakeprgbuild) (GCC and Clang)
-    * [[make|C:---make]][\*](#nomakeprgbuild)
+    * [[make|C:---make]]
     * [[oclint|C:---oclint]]
     * [[sparse|C:---sparse]]
     * [[splint|C:---splint]]
