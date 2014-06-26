@@ -16,7 +16,8 @@
 * Added [[bro|Bro:---bro]] checker for Bro (@JustinAzoff)
 * Added [[cabal|Cabal:---cabal]] checker for Haskell Cabal files (@ianbollinger)
 * Added [[sassc|SASS:---sassc]] checker for SASS and SCSS (@lcd047)
-* Removed the __rustc__ checker for Rust, as [too controvesrial](https://github.com/scrooloose/syntastic/pull/1114#issuecomment-45945696) (@lcd047)
+* Removed the __rustc__ checker for Rust, now part of the [Rust compiler package][3] (@lcd047)
+* A number of checker variables have been marked as deprecated (@lcd047)
 * Various bugs have been fixed.
 
 ## 3.4.0
@@ -161,3 +162,4 @@ There have been almost 570 commits since version 2.3.0 so the changes are simply
 [0]: https://github.com/scrooloose/syntastic/issues/1013
 [1]: https://github.com/jdonaldson/vaxe
 [2]: http://ncannasse.fr/projects/hss
+[3]: https://github.com/rust-lang/rust/
