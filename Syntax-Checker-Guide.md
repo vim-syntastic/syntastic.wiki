@@ -56,7 +56,6 @@ endfunction
 
 function! SyntaxCheckers_ruby_mri_GetLocList() dict
     let makeprg = self.makeprgBuild({
-                \ 'exe': 'RUBYOPT= ' . getExecEscaped(),
                 \ 'args': '-w -T1',
                 \ 'args_after': '-c' })
 
@@ -83,7 +82,9 @@ function! SyntaxCheckers_ruby_mri_GetLocList() dict
                 \ '%W%f:%l: %m,' .
                 \ '%-C%.%#'
 
-    let loclist = SyntasticMake({ 'makeprg': makeprg, 'errorformat': errorformat })
+    let env = { 'RUBYOPT': '' }
+
+    let loclist = SyntasticMake({ 'makeprg': makeprg, 'errorformat': errorformat, 'env': env })
 
     call self.setWantSort(1)
 
@@ -217,6 +218,7 @@ call. They are set with :let, so don't escape spaces.
 * `preprocess` - a function to be applied to the checker's output before being parsed by syntastic
 * `postprocess` - a list of functions to be applied to the parsed error list
 * `cwd` - change directory to the given path before running the checker
+* `env` - a dict containing environment variables to set before running the checker
 * `returns` - a list of valid exit codes for the checker
 
 The `defaults` option is useful in situations where e.g. the error
