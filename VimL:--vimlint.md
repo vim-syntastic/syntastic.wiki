@@ -7,6 +7,18 @@ details.
 To install it, you have to install both [vimlint][1] and
 [vimlparser][0].
 
+## Options:
+
+The errors reported by the checkercan be enabled or disabled by setting
+the variable `g:syntastic_vimlint_options` to a dictionary of error
+codes and level values, with the same syntax as `g:vimlint#config`.  For
+example, to disable reports about usused arguments:
+```vim
+let g:syntastic_vimlint_options = { 'EVL103': 1 }
+```
+See `:help g:vimlint#config` and `:help vimlint-errorcode` for more
+details.
+
 ## Note:
 
 This checker doesn't call the `makeprgBuild()` function, and thus it ignores
