@@ -18,7 +18,13 @@ This checker uses [curl][3].
 <dd>sets the <code>nsfilter</code> for the parser; see the <a href="http://wiki.whatwg.org/wiki/Validator.nu_Common_Input_Parameters#nsfilter">wiki</a> for details</dd>
 </dl>
 
-## Note:
+## Notes:
+Non-zero exit codes from `curl` are signaled by syntastic with messages
+such as:
+```
+syntastic: error: checker html/validator returned abnormal status 26
+```
+You can lookup the meaning of these codes in [curl's manual][4].
 
 This checker doesn't call the `makeprgBuild()` function, and thus it ignores
 the usual `g:syntastic_html_validator_<option>` variables.  The only exception
@@ -29,3 +35,4 @@ is `g:syntastic_html_validator_exec`, which can still be used to override
 [1]: http://about.validator.nu/#src
 [2]: http://about.validator.nu/
 [3]: http://curl.haxx.se/
+[4]: http://curl.haxx.se/docs/manpage.html#EXIT

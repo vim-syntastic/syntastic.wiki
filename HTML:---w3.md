@@ -14,7 +14,13 @@ This checker uses [curl][0].
 <dd>URL of the service to use for checking; leave it to the default to run the checks against <code>http://validator.w3.org/</code>, or set it to <code>http://localhost/w3c-validator/check</code> if you're running a local service</dd>
 </dl>
 
-## Note:
+## Notes:
+Non-zero exit codes from `curl` are signaled by syntastic with messages
+such as:
+```
+syntastic: error: checker html/w3 returned abnormal status 26
+```
+You can lookup the meaning of these codes in [curl's manual][1].
 
 This checker doesn't call the `makeprgBuild()` function, and thus it ignores
 the usual `g:syntastic_html_w3_<option>` variables.  The only exception is
@@ -22,3 +28,4 @@ the usual `g:syntastic_html_w3_<option>` variables.  The only exception is
 executable.
 
 [0]: http://curl.haxx.se/
+[1]: http://curl.haxx.se/docs/manpage.html#EXIT
