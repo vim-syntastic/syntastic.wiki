@@ -17,6 +17,7 @@
 * Added [[cabal|Cabal:---cabal]] checker for Haskell Cabal files (@ianbollinger)
 * Added [[sassc|SASS:---sassc]] checker for SASS and SCSS (@lcd047)
 * Removed the __rustc__ checker for Rust, now part of the [Rust compiler package][3] (@lcd047)
+* Added [[avrgcc|Arduino:---avrgcc]] checker for Arduino's `ino` and `pde` files (@lcd047)
 * A number of checker variables have been marked as deprecated (@lcd047)
 * Various bugs have been fixed.
 

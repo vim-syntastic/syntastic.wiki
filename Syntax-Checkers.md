@@ -9,6 +9,9 @@ The following checkers are supported by syntastic:
 * __AppleScript:__
     <a name="applescript">
     * [[osacompile|AppleScript:---osacompile]]
+* __Arduino:__
+    <a name="arduino">
+    * [[avrgcc|Arduino:---avrgcc]]
 * __AsciiDoc:__
     <a name="asciidoc">
     * [[asciidoc|AsciiDoc:---asciidoc]]
