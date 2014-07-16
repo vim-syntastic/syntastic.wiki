@@ -18,6 +18,7 @@
 * Added [[sassc|SASS:---sassc]] checker for SASS and SCSS (@lcd047)
 * Removed the __rustc__ checker for Rust, now part of the [Rust compiler package][3] (@lcd047)
 * Added [[avrgcc|Arduino:---avrgcc]] checker for Arduino's `ino` and `pde` files (@lcd047)
+* Disable the [[elixir|Elixir:---elixir]] checker by default, for [security reasons][4] (lcd047)
 * A number of checker variables have been marked as deprecated (@lcd047)
 * Various bugs have been fixed.
 
@@ -164,3 +165,4 @@ There have been almost 570 commits since version 2.3.0 so the changes are simply
 [1]: https://github.com/jdonaldson/vaxe
 [2]: http://ncannasse.fr/projects/hss
 [3]: https://github.com/rust-lang/rust/
+[4]: https://github.com/scrooloose/syntastic/issues/1141
