@@ -4,6 +4,7 @@
 * New option `g:syntastic_sort_aggregated_errors` (@lcd047)
 * New syntax highlight groups `SyntasticStyleError` and `SyntasticStyleWarning` (@kovidgoyal)
 * Lazy calls to the `IsAvailable()` functions (@lcd047)
+* New option `g:syntastic_cursor_columns` (@lcd047)
 * Various bugs have been fixed.
 
 ### Syntax checker changes:
