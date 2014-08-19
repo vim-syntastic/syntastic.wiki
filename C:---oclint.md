@@ -19,8 +19,7 @@ explicitly, set `g:syntastic_cpp_oclint_post_args` to a space:
 ```vim
 let g:syntastic_c_oclint_post_args = ' '
 ```
-Configuration files pointed to by `g:syntastic_oclint_config_file` are then
-ignored.
+Config files pointed to by `g:syntastic_oclint_config_file` are then ignored.
 
 [0]: http://oclint.org/
 [1]: http://clang.llvm.org/docs/JSONCompilationDatabase.html
