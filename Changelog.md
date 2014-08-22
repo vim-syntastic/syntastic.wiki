@@ -19,14 +19,15 @@
 * Added [[sassc|SASS:---sassc]] checker for SASS and SCSS (@lcd047)
 * Removed the __rustc__ checker for Rust, now part of the [Rust compiler package][3] (@lcd047)
 * Added [[avrgcc|Arduino:---avrgcc]] checker for Arduino's `ino` and `pde` files (@lcd047)
-* Disable the [[elixir|Elixir:---elixir]] checker by default, for [security reasons][4] (lcd047)
+* Disabled the [[elixir|Elixir:---elixir]] checker by default, for [security reasons][4] (lcd047)a
+* Added [[clang_check|C++:---clang_check]] and [[clang_tidy|C++:---clang_tidy]] checkers for C and C++ (@bbannier)
 * A number of checker variables have been marked as deprecated (@lcd047)
 * Various bugs have been fixed.
 
 ## 3.4.0
 
 ### Core changes:                
-* Remove `g:syntastic_delayed_redraws` (@lcd047)
+* Removed `g:syntastic_delayed_redraws` (@lcd047)
 * New options `*_before` and `*_after` for `makeprgBuild()` (@lcd047)
 * New jump mode for `g:syntastic_auto_jump` (@lcd047)
 * New buffer-local user variables `b:syntastic_<filetype>_<checker>_<option>` (@lcd047)
@@ -35,8 +36,8 @@
 * Various bugs have been fixed.
 
 ### Syntax checker changes:
-* Disable the [[perl|Perl:---perl]] checker by default, for [security reasons][0] (lcd047)
-* Remove support for YouCompleteMe (@lcd047)
+* Disabled the [[perl|Perl:---perl]] checker by default, for [security reasons][0] (lcd047)
+* Removed support for YouCompleteMe (@lcd047)
 * Added [[vimlint|VimL:--vimlint]] checker for VimL (@lcd047)
 * Added [[bemhtmllint|BEMHTML:---bemhtmllint]] checker for BEMHTML (@SevInf)
 * Added [[frosted|Python:---frosted]] checker for Python (@sergeybe)

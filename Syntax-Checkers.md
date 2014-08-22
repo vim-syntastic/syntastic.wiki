@@ -28,6 +28,8 @@ The following checkers are supported by syntastic:
     <a name="c">
     * [[avrgcc|C:---avrgcc]]
     * [[checkpatch|C:---checkpatch]]
+    * [[clang_check|C:---clang_check]]
+    * [[clang_tidy|C:---clang_tidy]]
     * [[cppcheck|C:---cppcheck]]
     * [[gcc|C:---gcc]][\*](#nomakeprgbuild) (GCC and Clang)
     * [[make|C:---make]]
@@ -36,6 +38,8 @@ The following checkers are supported by syntastic:
     * [[splint|C:---splint]]
 * __C++:__
     <a name="cpp">
+    * [[clang_check|C++:---clang_check]]
+    * [[clang_tidy|C++:---clang_tidy]]
     * [[cppcheck|C++:---cppcheck]]
     * [[cpplint|C++:---cpplint]]
     * [[gcc|C++:---gcc]][\*](#nomakeprgbuild) (GCC and Clang)
