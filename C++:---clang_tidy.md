@@ -3,6 +3,11 @@ Maintainer:  Benjamin Bannier <bbannier@gmail.com>
 __Clang-Tidy__ is a lint tool based on [Clang][4].  See
 [the project's page][0] for details.
 
+## Installation:
+__Clang-Tidy__ is part of the [Clang][4] project, but it isn't built by default.
+You need to enable compilation of the [Extra Clang Tools][5] to get it.  See
+the [build tutorial][6] for details.
+
 ## Checker options:
 <dl>
 <dt>g:syntastic_clang_tidy_config_file (string; default: '.syntastic_clang_tidy_config')</dt>
@@ -26,3 +31,5 @@ let g:syntastic_cpp_clang_tidy_post_args = ' '
 [2]: http://cmake.org/
 [3]: https://github.com/rizsotto/Bear
 [4]: http://clang.llvm.org/
+[5]: http://clang.llvm.org/docs/ClangTools.html#extra-clang-tools
+[6]: http://clang.llvm.org/docs/LibASTMatchersTutorial.html
