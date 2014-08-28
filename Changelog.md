@@ -21,6 +21,7 @@
 * Added [[avrgcc|Arduino:---avrgcc]] checker for Arduino's `ino` and `pde` files (@lcd047)
 * Disabled the [[elixir|Elixir:---elixir]] checker by default, for [security reasons][4] (lcd047)a
 * Added [[clang_check|C++:---clang_check]] and [[clang_tidy|C++:---clang_tidy]] checkers for C and C++ (@bbannier)
+* Added [[phplint|PHP:---phplint]] checker for PHP (@lcd047)
 * A number of checker variables have been marked as deprecated (@lcd047)
 * Various bugs have been fixed.
 
