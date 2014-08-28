@@ -1,4 +1,4 @@
-## Development version
+## 3.5.0
 
 ### Core changes:
 * New option `g:syntastic_sort_aggregated_errors` (@lcd047)
