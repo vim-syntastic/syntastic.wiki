@@ -1,3 +1,9 @@
+## Development version
+
+### Core changes:
+* New option `g:syntastic_exit_checks` (@lcd047)
+* Various bugs have been fixed.
+
 ## 3.5.0
 
 ### Core changes:
@@ -19,7 +25,7 @@
 * Added [[sassc|SASS:---sassc]] checker for SASS and SCSS (@lcd047)
 * Removed the __rustc__ checker for Rust, now part of the [Rust compiler package][3] (@lcd047)
 * Added [[avrgcc|Arduino:---avrgcc]] checker for Arduino's `ino` and `pde` files (@lcd047)
-* Disabled the [[elixir|Elixir:---elixir]] checker by default, for [security reasons][4] (lcd047)a
+* Disabled the [[elixir|Elixir:---elixir]] checker by default, for [security reasons][4] (lcd047)
 * Added [[clang_check|C++:---clang_check]] and [[clang_tidy|C++:---clang_tidy]] checkers for C and C++ (@bbannier)
 * Added [[phplint|PHP:---phplint]] checker for PHP (@lcd047)
 * A number of checker variables have been marked as deprecated (@lcd047)
