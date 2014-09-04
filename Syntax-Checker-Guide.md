@@ -236,7 +236,9 @@ Currently, the postprocessing functions that can be specified are:
 
 * `compressWhitespace` - replaces runs of whitespace in error text with single blanks
 * `cygwinRemoveCR` - removes carriage return characters from error text
-* `filterForeignErrors` - filters out the errors referencing other files.
+* `decodeXMLEntities` - decodes XML entities in the `text` field
+* `filterForeignErrors` - filters out the errors referencing other files
+* `guards` - makes sure line numbers are not past end of buffers (warning: this is __slow__).
 
 <a name="makeprgbuildoptions"></a>
 

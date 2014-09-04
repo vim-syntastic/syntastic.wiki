@@ -2,6 +2,10 @@
 
 ### Core changes:
 * New option `g:syntastic_exit_checks` (@lcd047)
+* New postprocess function `guards` (@lcd047)
+* Various bugs have been fixed.
+
+### Syntax checker changes:
 * Various bugs have been fixed.
 
 ## 3.5.0
