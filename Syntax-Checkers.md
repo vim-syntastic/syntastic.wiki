@@ -34,6 +34,7 @@ The following checkers are supported by syntastic:
     * [[gcc|C:---gcc]][\*](#nomakeprgbuild) (GCC and Clang)
     * [[make|C:---make]]
     * [[oclint|C:---oclint]]
+    * [[pc_lint|C:---pc_lint]]
     * [[sparse|C:---sparse]]
     * [[splint|C:---splint]]
 * __C++:__
@@ -44,6 +45,7 @@ The following checkers are supported by syntastic:
     * [[cpplint|C++:---cpplint]]
     * [[gcc|C++:---gcc]][\*](#nomakeprgbuild) (GCC and Clang)
     * [[oclint|C++:---oclint]]
+    * [[pc_lint|C++:---pc_lint]]
 * __C#:__
     <a name="cs">
     * [[mcs|C#:---mcs]]

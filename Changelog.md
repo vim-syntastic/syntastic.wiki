@@ -7,6 +7,7 @@
 * Various bugs have been fixed.
 
 ### Syntax checker changes:
+* Added [[pc_lint|C:---pc_lint]] checker for C and C++ (@2sb18)
 * Various bugs have been fixed.
 
 ## 3.5.0
