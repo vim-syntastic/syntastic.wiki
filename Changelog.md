@@ -3,6 +3,7 @@
 ### Core changes:
 * New option `g:syntastic_exit_checks` (@lcd047)
 * New option `b:syntastic_skip_checks` (@lcd047)
+* New options `b:syntastic_<filetype>_<checker>_exec` and `b:syntastic_<checker>_exec` (@lcd047)
 * New postprocess function `guards` (@lcd047)
 * Various bugs have been fixed.
 
