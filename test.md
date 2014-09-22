@@ -1,2 +1,2 @@
 ## Test
-* [[subdir|test/subdir.md]]
+* [[subdir|Test/subdir.md]]
