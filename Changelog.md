@@ -52,7 +52,7 @@
 ### Syntax checker changes:
 * Disabled the [[perl|Perl:---perl]] checker by default, for [security reasons][0] (lcd047)
 * Removed support for YouCompleteMe (@lcd047)
-* Added [[vimlint|VimL:--vimlint]] checker for VimL (@lcd047)
+* Added [[vimlint|VimL:---vimlint]] checker for VimL (@lcd047)
 * Added [[bemhtmllint|BEMHTML:---bemhtmllint]] checker for BEMHTML (@SevInf)
 * Added [[frosted|Python:---frosted]] checker for Python (@sergeybe)
 * Added [[code-ayatollah|Racket:---code-ayatollah]] checker for Racket (@lcd047)

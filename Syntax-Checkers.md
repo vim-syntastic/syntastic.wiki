@@ -304,7 +304,7 @@ The following checkers are supported by syntastic:
     * [[ghdl|VHDL:---ghdl]]
 * __VimL:__
     <a name="vim">
-    * [[vimlint|VimL:--vimlint]][\*](#nomakeprgbuild)
+    * [[vimlint|VimL:---vimlint]][\*](#nomakeprgbuild)
 * __xHTML:__
     <a name="xhtml">
     * [[jshint|xHTML:---jshint]]
