@@ -1,2 +1,2 @@
 ## Subdir test again
-* [sub dir](v310/Foo.markdown)
+* [[sub dir|v310/Foo.markdown]]
