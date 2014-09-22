@@ -1,2 +1,2 @@
 ## Subdir test again
-* [sub dir](3.1.0/Foo)
+* [sub dir](v310/Foo)
