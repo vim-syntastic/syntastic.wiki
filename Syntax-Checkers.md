@@ -259,6 +259,7 @@ The following checkers are supported by syntastic:
     <a name="scala">
     * [[fsc|Scala:---fsc]]
     * [[scalac|Scala:---scalac]]
+    * [[scalastyle|Scala:---scalastyle]]
 * __SCSS:__
     <a name="scss">
     * [[sass|SCSS:---sass]]
