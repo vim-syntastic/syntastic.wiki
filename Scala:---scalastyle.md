@@ -3,7 +3,7 @@ Maintainer:  LCD 47 <lcd047@gmail.com>
 __Scalastyle__ is a style checker for Scala.
 See [the project's page][0] for details.
 
-Syntastic uses the [command line][1] of __Scalastyle__.
+Syntastic uses the [command line version][1] of __Scalastyle__.
 
 ## Checker options:
 <dl>
