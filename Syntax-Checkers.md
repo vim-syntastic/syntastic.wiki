@@ -273,6 +273,9 @@ The following checkers are supported by syntastic:
 * __Slim:__
     <a name="slim">
     * [[slimrb|Slim:---slimrb]]
+* __Spec:__
+    <a name="spec">
+    * [[rpmlint|Spec:---rpmlint]]
 * __Tcl:__
     <a name="tcl">
     * [[nagelfar|Tcl:---nagelfar]]

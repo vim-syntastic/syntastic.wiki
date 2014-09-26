@@ -10,6 +10,7 @@
 ### Syntax checker changes:
 * Added [[pc_lint|C:---pc_lint]] checker for C and C++ (@2sb18)
 * New checker for Scala: [[scalastyle|Scala:---scalastyle]] (@lcd047)
+* New checker for Linux RPM spec files: [[rpmlint|Spec:---rpmlint]] (@lcd047)
 * Various bugs have been fixed.
 
 ## 3.5.0
