@@ -225,6 +225,7 @@ The following checkers are supported by syntastic:
     <a name="python">
     * [[flake8|Python:---flake8]]
     * [[frosted|Python:---frosted]]
+    * [[mypy|Python:---mypy]]
     * [[pep257|Python:---pep257]]
     * [[pep8|Python:---pep8]]
     * [[py3kwarn|Python:---py3kwarn]]

@@ -11,6 +11,7 @@
 * Added [[pc_lint|C:---pc_lint]] checker for C and C++ (@2sb18)
 * New checker for Scala: [[scalastyle|Scala:---scalastyle]] (@lcd047)
 * New checker for Linux RPM spec files: [[rpmlint|Spec:---rpmlint]] (@lcd047)
+* New static type checker for Python: [[mypy|Python:---mypy]] (@RussHewgill)
 * Various bugs have been fixed.
 
 ## 3.5.0
