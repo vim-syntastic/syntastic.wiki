@@ -3,6 +3,7 @@ Maintainer:  Joshua Rahm <joshuarahm@gmail.com>
 Adds checking for assembly using gcc. The plugin supports both the AT&T and Intel dialects.
 
 ## Options
+
 The plugin supports the options:
 
 For extra options to pass to the assembler, set the variable
@@ -38,7 +39,7 @@ There is an optional configuration file that defaults to
 `.syntastic_asm_config` but may be changed with the variable
 `g:syntastic_asm_config_file`. This configuration file is
 expected to contain a single option per line (see
-[[Configuration Files|Configuration-Files]]):
+[Configuration Files](Configuration-Files.md)):
 ```vim
 let g:syntastic_asm_config_file = '.config'
 ```

@@ -309,8 +309,8 @@ syntastic, you should also add it to `s:defaultCheckers` in
 the new filetype in command completions.
 
 Last but not least, write a short description of the checker for the
-[[wiki|Syntax-Checkers]], and include it in your pull request. If your
-checker has non-standard options, make sure to document them too.
+[wiki][1], and include it in your pull request. If your checker has
+non-standard options, make sure to document them too.
 
 <a name="duplicates"></a>
 
@@ -398,3 +398,4 @@ run it, so normally you shouldn't need to worry about your plugin being
 loaded before, or after syntastic.
 
 [0]: http://phpmd.org/
+[1]: https://github.com/scrooloose/syntastic/wiki/Syntax-Checkers
