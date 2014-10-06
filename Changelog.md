@@ -44,7 +44,7 @@
 
 ## 3.4.0
 
-### Core changes:                
+### Core changes:
 * Removed `g:syntastic_delayed_redraws` (@lcd047)
 * New options `*_before` and `*_after` for `makeprgBuild()` (@lcd047)
 * New jump mode for `g:syntastic_auto_jump` (@lcd047)
@@ -61,12 +61,12 @@
 * Added [[frosted|Python:---frosted]] checker for Python (@sergeybe)
 * Added [[code-ayatollah|Racket:---code-ayatollah]] checker for Racket (@lcd047)
 * Added [[makeinfo|Texinfo:---makeinfo]] checker for texinfo (@lcd047)
-* Added [[avrgcc|C:---avrgcc]] checker for AVR sources (@karel-) 
+* Added [[avrgcc|C:---avrgcc]] checker for AVR sources (@karel-)
 * Added [[gcc|ASM:---gcc]] checker for AT&T and Intel assembly files (@jrahm)
 * Added [[syntaxerl|Erlang:---syntaxerl]] checker for Erlang (@locojay)
 * Added [[jsxhint|JavaScript:---jsxhint]] checker for JSX (@thomasboyt)
 * Various bugs have been fixed.
-                                
+
 ## 3.3.0
 
 ### Core changes:
