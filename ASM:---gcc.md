@@ -39,7 +39,7 @@ There is an optional configuration file that defaults to
 `.syntastic_asm_config` but may be changed with the variable
 `g:syntastic_asm_config_file`. This configuration file is
 expected to contain a single option per line (see
-[Configuration Files](Configuration-Files.md)):
+[[Configuration Files|Configuration-Files]]):
 ```vim
 let g:syntastic_asm_config_file = '.config'
 ```
