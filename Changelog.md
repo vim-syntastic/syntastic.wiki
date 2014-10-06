@@ -12,6 +12,7 @@
 * New checker for Scala: [[scalastyle|Scala:---scalastyle]] (@lcd047)
 * New checker for Linux RPM spec files: [[rpmlint|Spec:---rpmlint]] (@lcd047)
 * New static type checker for Python: [[mypy|Python:---mypy]] (@RussHewgill)
+* New style checker for Markdown [[mdl|Markdown:---mdl]] (@eToThePiIPower)
 * Various bugs have been fixed.
 
 ## 3.5.0

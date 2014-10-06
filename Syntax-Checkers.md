@@ -180,6 +180,9 @@ The following checkers are supported by syntastic:
 * __Lua:__
     <a name="lua">
     * [[luac|Lua:---luac]]
+* __Markdown:__
+    <a name="markdown">
+    * [[mdl|Markdown:---mdl]]
 * __MATLAB:__
     <a name="matlab">
     * [[mlint|MATLAB:---mlint]]
