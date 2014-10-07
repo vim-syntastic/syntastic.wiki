@@ -13,6 +13,7 @@
 * New checker for Linux RPM spec files: [[rpmlint|Spec:---rpmlint]] (@lcd047)
 * New static type checker for Python: [[mypy|Python:---mypy]] (@RussHewgill)
 * New style checker for Markdown [[mdl|Markdown:---mdl]] (@eToThePiIPower)
+* New checker from DocBook SGML, nroff, and text: [[igor|DocBook:---igor]] (@lcd047)
 * Various bugs have been fixed.
 
 ## 3.5.0

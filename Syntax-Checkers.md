@@ -88,6 +88,7 @@ The following checkers are supported by syntastic:
     * [[dartanalyzer|Dart:---dartanalyzer]]
 * __DocBook:__
     <a name="docbk">
+    * [[igor|DocBook:---igor]]
     * [[xmllint|DocBook:---xmllint]]
 * __Dust:__
     <a name="dustjs">
@@ -191,6 +192,7 @@ The following checkers are supported by syntastic:
     * [[nasm|NASM:---nasm]]
 * __nroff:__
     <a name="nroff">
+    * [[igor|nroff:---igor]]
     * [[mandoc|nroff:---mandoc]]
 * __Objective-C:__
     <a name="objc">
@@ -293,6 +295,7 @@ The following checkers are supported by syntastic:
 * __Text:__
     <a name="text">
     * [[atdtool|Text:---atdtool]]
+    * [[igor|Text:---igor]]
     * [[language_check|Text:---language_check]]
 * __Twig:__
     <a name="twig">
