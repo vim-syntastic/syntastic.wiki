@@ -3,7 +3,7 @@ Maintainer:  Joshua Rahm <joshuarahm@gmail.com>
 __cgc__ is a compiler that translates Cg or GLSL programs into OpenGL
 or DirectX code.  See the [manual][0] for more details.
 
-## Checker Options:
+## Checker Options
 
 Put the magic comment `// profile:` followed by the profile for cgc to
 use.  For example, use `// profile: glslf` to force the fragment shader

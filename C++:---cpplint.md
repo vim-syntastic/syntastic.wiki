@@ -2,7 +2,8 @@ Maintainer:  LCD 47 <lcd047@gmail.com>
 
 For details about __cpplint__ see [the project's page][0].
 
-## Checker options:
+## Checker options
+
 <dl>
 <dt>g:syntastic_cpp_cpplint_thres (integer; default: 5)</dt>
 <dd>error threshold: policy violations with a severity above this value are highlighted as errors, the others are warnings</dd>

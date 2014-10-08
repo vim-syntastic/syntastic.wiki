@@ -2,7 +2,8 @@ Maintainer:  LCD 47 <lcd047@gmail.com>
 
 This is a syntax checker for YAML 1.1 using the Perl module [`YAML::XS`][0].
 
-## Checker options:
+## Checker options
+
 <dl>
 <dt>g:syntastic_perl_interpreter (string; default: 'perl')</dt>
 <dd>The perl interpreter to use.</dd>
@@ -13,7 +14,8 @@ This is a syntax checker for YAML 1.1 using the Perl module [`YAML::XS`][0].
 let g:syntastic_perl_lib_path = [ '/usr/local/lib/perl5/auto' ]
 ```
 
-## Note:
+## Note
+
 The variable `g:syntastic_perl_interpreter` is shared with the
 [[perl/perl|Perl:---perl]] checker.  If for some reasons you don't want
 to use the same interpreter for both checkers, you can override it

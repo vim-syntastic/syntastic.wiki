@@ -3,13 +3,15 @@ Maintainer:  "UnCO" Lin <undercooled@lavabit.com>
 __OClint__ is a static code analysis tool.  See
 [the official page][0] for details.
 
-## Checker options:
+## Checker options
+
 <dl>
 <dt>g:syntastic_oclint_config_file (string; default: '.syntastic_oclint_config')</dt>
 <dd>file containing compilation flags (such as defines or include directories), [[one option per line|Configuration-Files]]</dd>
 </dl>
 
-## Notes:
+## Notes
+
 By default you can set `oclint` parameters in `g:syntastic_c_oclint_args`, and
 compilation parameters (defines, optimisation flags, etc.) in the config file.
 

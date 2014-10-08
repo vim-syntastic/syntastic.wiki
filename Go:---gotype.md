@@ -1,6 +1,6 @@
 Maintainer:  luz <ne.tetewi@gmail.com>
 
-## Note:
+## Note
 
 This checker doesn't call the `makeprgBuild()` function, and thus it ignores
 the usual `g:syntastic_go_gotype_<option>` variables.  The only exception

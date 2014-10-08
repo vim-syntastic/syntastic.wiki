@@ -5,10 +5,12 @@ install the checker from [sources][1], and tell Syntastic to use the
 local validator.  See [the project's page][2] for more details about
 __validator__.
 
-## Requirement:
+## Requirement
+
 This checker uses [curl][3].
 
-## Checker options:
+## Checker options
+
 <dl>
 <dt>g:syntastic_html_validator_api (string; default: 'http://validator.nu/')</dt>
 <DD>URL of the service to use for checking; leave it to the default to run the checks against <code>http://validator.nu/</code>, or set it to <code>http://localhost:8888/</code> if you're running a local service as per the <a href="http://about.validator.nu/#src">official docs</a></dd>
@@ -18,7 +20,8 @@ This checker uses [curl][3].
 <dd>sets the <code>nsfilter</code> for the parser; see the <a href="http://wiki.whatwg.org/wiki/Validator.nu_Common_Input_Parameters#nsfilter">wiki</a> for details</dd>
 </dl>
 
-## Notes:
+## Notes
+
 Non-zero exit codes from `curl` are signaled by syntastic with messages
 such as:
 ```

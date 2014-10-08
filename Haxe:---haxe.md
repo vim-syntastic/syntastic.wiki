@@ -4,7 +4,7 @@ __Haxe__ is a programming language and compiler that can produce
 applications and source code for multiple different platforms from a
 single code-base.  See the [project's page][0] for details.
 
-## Checker options:
+## Checker options
 
 By default the checker will search parent folders for `hxml` files, and use the
 first one it finds.  You can override that behaviour by pointing `g:vaxe_hxml`

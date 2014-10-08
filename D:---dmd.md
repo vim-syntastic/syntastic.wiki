@@ -1,6 +1,6 @@
 Maintainer:  Alfredo Di Napoli <alfredo.dinapoli@gmail.com>
 
-## Checker options:
+## Checker options
 
 In order to check header files add this to your .vimrc:
 ```vim
@@ -65,7 +65,7 @@ Set your compiler executable with e.g. (defaults to dmd)
 let g:syntastic_d_compiler = 'clang++'
 ```
 
-## Note:
+## Note
 
 This checker doesn't call the `makeprgBuild()` function, and thus it ignores
 the usual `g:syntastic_d_dmd_<option>` variables.  The only exception is

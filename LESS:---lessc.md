@@ -3,7 +3,7 @@ Maintainer:  Julien Blanchard <julien@sideburns.eu>
 __lessc__ is a compiler for LESS.  See [the project's page][0] for
 details.
 
-## Checker options:
+## Checker options
 
 To send additional options to less use the variable `g:syntastic_less_options`.
 The default is

@@ -1,6 +1,6 @@
 Maintainer:  Kocha <kocha.lsifrontend@gmail.com>
 
-## Checker options:
+## Checker options
 
 You can set the buffer local variable `b:syntastic_verilog_cflags`.
 If this variable is set for the current buffer no search for additional
@@ -43,7 +43,7 @@ Set your compiler executable with e.g. (defaults to verilator)
 let g:syntastic_verilog_compiler = 'verilator'
 ```
 
-## Note:
+## Note
 
 This checker doesn't call the `makeprgBuild()` function, and thus it ignores
 the usual `g:syntastic_verilog_verilator_<option>` variables.  The only

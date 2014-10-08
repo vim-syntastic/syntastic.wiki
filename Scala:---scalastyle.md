@@ -5,7 +5,8 @@ See [the project's page][0] for details.
 
 Syntastic uses the [command line version][1] of __Scalastyle__.
 
-## Checker options:
+## Checker options
+
 <dl>
 <dt>g:syntastic_scala_scalastyle_jar (string; default: `scalastyle-batch_2.10.jar`)</dt>
 <dd>path to the <code>scalastyle-batch</code> jar file</dd>

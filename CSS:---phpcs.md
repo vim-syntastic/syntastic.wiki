@@ -7,7 +7,7 @@ Install it with:
 ```sh
 pear install PHP_CodeSniffer
 ```
-## Note:
+## Note
 
 If you're checking files containing tab characters then __PHP_CodeSniffer__'s
 idea of tabstop must match Vim's `tabstop`, otherwise syntastic will highlight

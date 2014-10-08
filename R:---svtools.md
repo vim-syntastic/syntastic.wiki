@@ -4,7 +4,8 @@ This is a checker for [R][0] files, using the __R__ package [svTools][1]
 (which, in turn, delegates most of the work to the `checkUsage()`
 function in the [codetools][2] package).
 
-## Security:
+## Security
+
 This checker __executes__ parts of your file.  This is probably fine if
 you wrote the file yourself, but it can be a problem if you're trying
 to check third party files.  If you are 100% willing to let Vim run the
@@ -14,7 +15,8 @@ your vimrc to enable this checker:
 let g:syntastic_enable_r_svtools_checker = 1
 ```
 
-## Limitations:
+## Limitations
+
 __svTools__ version 0.9-4 (current at the time of this writing) has a
 number of problems that prevents it from checking most sources.  You
 might consider applying [this patch][3] as a workaround.
@@ -31,7 +33,7 @@ should probably add something like this to your vimrc:
 set tabstop=8
 ```
 
-## Note:
+## Note
 
 This checker doesn't call the `makeprgBuild()` function, and thus it ignores
 the usual `g:syntastic_r_svtools_<option>` variables.  The only exception is

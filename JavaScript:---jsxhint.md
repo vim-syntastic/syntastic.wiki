@@ -5,7 +5,7 @@ which is inline markup-in-JS used by [React][3].
 
 See [the project's page][4] for details.
 
-## Installation:
+## Installation
 
 Install it with:
 ```sh
@@ -19,7 +19,8 @@ Once installed, you also need to configure syntastic to use it:
 let g:syntastic_javascript_checkers = ['jsxhint']
 ```
 
-## Note:
+## Note
+
 Since __JSXHint__ is a wrapper around __JSHint__, the following note
 relevant to the latter still applies:
 

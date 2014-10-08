@@ -3,7 +3,8 @@ Maintainer:  LCD 47 <lcd047@gmail.com>
 This is a style checker for [R][0] files, using the __R__ package
 [lint][1].
 
-## Checker option:
+## Checker option
+
 <dl>
 <dt>g:syntastic_r_lint_styles (string; default: "lint.style")</dt>
 <dd>R list of style tests to apply.</dd>
@@ -15,7 +16,8 @@ let g:syntastic_r_lint_styles = 'list(spacing.indentation.notabs, spacing.indent
 ```
 See [lint's manual][2] for possible values.
 
-## Limitations:
+## Limitations
+
 The checker uses column numbers only when running into syntax errors.
 If you're checking files containing tab characters, then Vim's `tabstop`
 must match __R__'s idea of tabstop, otherwise column numbers will be
@@ -30,7 +32,7 @@ the time of this writing, this is not configurable.
 Beware also that the checker is pretty slow when using the default style
 setting of `lint.style`.
 
-## Note:
+## Note
 
 This checker doesn't call the `makeprgBuild()` function, and thus it ignores
 the usual `g:syntastic_r_lint_<option>` variables.  The only exception is

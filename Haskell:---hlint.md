@@ -3,7 +3,8 @@ Maintainer:  Nicolas Wu <nicolas.wu@gmail.com>
 __HLint__ is a linter and style checker for Haskell.
 See [the project's page][0] for details.
 
-## Note:
+## Note
+
 If you're checking files containing tab characters, Vim's `tabstop`
 must match __HLint__'s idea of tabstop, otherwise column numbers will be
 shifted.  At the time of this writing __HLint__'s tabstop is hardcoded

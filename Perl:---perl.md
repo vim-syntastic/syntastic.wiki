@@ -1,8 +1,10 @@
-## Maintainers:
+## Maintainers
+
 * Anthony Carapetis <anthony.carapetis@gmail.com>
 * Eric Harmon <http://eharmon.net>
 
-## Security:
+## Security
+
 This checker runs `perl -c` against your file, which in turn __executes__
 any `BEGIN`, `UNITCHECK`, and `CHECK` blocks, and any `use` statements in
 your file (see [perlrun][0]).  This is probably fine if you wrote the file
@@ -13,7 +15,8 @@ files.  If you are 100% willing to let Vim run the code in your file, set
 let g:syntastic_enable_perl_checker = 1
 ```
 
-## Checker options:
+## Checker options
+
 <dl>
 <dt>g:syntastic_perl_interpreter (string; default: 'perl')</dt>
 <dd>The perl interpreter to use.</dd>
@@ -24,7 +27,8 @@ let g:syntastic_enable_perl_checker = 1
 let g:syntastic_perl_lib_path = [ './lib', './lib/auto' ]
 ```
 
-## Note:
+## Note
+
 The variable `g:syntastic_perl_interpreter` is shared with the
 [[yaml/yamlxs|YAML:---yamlxs]] checker.  If for some reasons you don't
 want to use the same interpreter for both checkers, you can override it

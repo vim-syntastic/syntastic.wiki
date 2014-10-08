@@ -4,7 +4,8 @@ __ghc-mod__ is a backend command to enrich Haskell programming on
 editors including Emacs, Vim, and Sublime.  See [the project's page][0]
 for more information.
 
-## Note:
+## Note
+
 If you work with `.hsc` files you might consider using [this wrapper][1]
 for __ghc-mod__.  Just install it in your $PATH and point syntastic to
 it:

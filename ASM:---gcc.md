@@ -55,7 +55,7 @@ error format:
 let g:syntastic_error_format = '%f:%l: %trror: %m'
 ```
 
-## Note:
+## Note
 
 This checker doesn't call the `makeprgBuild()` function, and thus it ignores
 the usual `g:syntastic_asm_gcc_<option>` variables.  The only exception is

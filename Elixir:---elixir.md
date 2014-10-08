@@ -3,6 +3,7 @@ Maintainer:  Richard Ramsden <rramsden@gmail.com>
 See [the project's page][0] for details.
 
 ## Security
+
 This checker [executes][1] the code in the files it checks.  This is probably
 fine if you wrote the files yourself, but it can be a problem if you're trying
 to check third party files.  If you are 100% willing to let Vim run the code

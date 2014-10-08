@@ -7,7 +7,7 @@ Debian-based systems):
 let g:syntastic_ruby_exec = 'ruby1.9.1'
 ```
 
-## Note:
+## Note
 
 The variable `g:syntastic_ruby_exec` is also used by the
 [[ruby/mri|Ruby:---mri]] checker, and it can be overriden by

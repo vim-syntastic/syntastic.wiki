@@ -2,7 +2,7 @@ Maintainer:  LCD 47 <lcd047@gmail.com>
 
 __Asciidoc__ is a translator for [AsciiDoc][0] documents.
 
-## Note:
+## Note
 
 If you add arguments to __asciidoc__ you need to prepend
 `syntastic#c#GetNullDevice()` to the argument list:

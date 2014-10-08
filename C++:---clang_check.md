@@ -3,13 +3,15 @@ Maintainer:  Benjamin Bannier <bbannier@gmail.com>
 __ClangCheck__ is a wrapper around Clang's [LibTooling][4].  See
 [the official page][0] for details.
 
-## Checker options:
+## Checker options
+
 <dl>
 <dt>g:syntastic_clang_check_config_file (string; default: '.syntastic_clang_check_config')</dt>
 <dd>file containing compilation flags (such as defines or include directories), [[one option per line|Configuration-Files]]</dd>
 </dl>
 
-## Notes:
+## Notes
+
 By default you can set __clang-check__ parameters in `g:syntastic_cpp_clang_check_args`,
 and compilation parameters (defines, optimisation flags, etc.) in the configuration file.
 

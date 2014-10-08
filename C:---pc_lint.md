@@ -4,7 +4,8 @@ __PC-Lint__ is a commercial static code analysis tool for Windows,
 produced by [Gimpel Software][0].  See [the official page][1]
 for details.
 
-## Checker options:
+## Checker options
+
 <dl>
 <dt>g:syntastic_pc_lint_config_file (string; default: 'options.lnt')</dt>
 <dd>name of an indirect (.lnt) file; a file with that name is looked up in the current directory and in parent directories; first such file found is used.</dd>

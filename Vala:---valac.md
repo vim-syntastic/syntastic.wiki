@@ -3,7 +3,7 @@ Maintainer:  Konstantin Stepanov (me@kstep.me)
 __valac__ is a compiler for Vala.  See [the project's page][0] for
 details.
 
-## Notes:
+## Notes
 
 Add special comment line into your vala file starting with `// modules: `
 and containing space delimited list of vala modules, used by the file,

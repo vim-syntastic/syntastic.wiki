@@ -1,6 +1,6 @@
 Maintainer:  Karel <karelishere@gmail.com>
 
-## Checker option:
+## Checker option
 
 Setting `g:syntastic_avrgcc_config_file` allows you to
 define a file that contains additional compiler arguments like include

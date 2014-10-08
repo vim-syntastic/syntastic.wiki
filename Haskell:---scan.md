@@ -3,7 +3,8 @@ Maintainer:  LCD 47 <lcd047@gmail.com>
 __scan__ is a style checker for Haskell.  See [the project's page][0]
 for details.
 
-## Note:
+## Note
+
 If you're checking files containing tab characters, Vim's `tabstop`
 must match __scan__'s idea of tabstop, otherwise column numbers will be
 shifted.  At the time of this writing __scan__'s tabstop is hardcoded

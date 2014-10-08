@@ -3,18 +3,21 @@ Maintainer:  Benjamin Bannier <bbannier@gmail.com>
 __Clang-Tidy__ is a lint tool based on [Clang][4].  See
 [the project's page][0] for details.
 
-## Installation:
+## Installation
+
 __Clang-Tidy__ is part of the [Clang][4] project, but it isn't built by default.
 You need to enable compilation of the [Extra Clang Tools][5] to get it.  See
 the [build tutorial][6] for details.
 
-## Checker options:
+## Checker options
+
 <dl>
 <dt>g:syntastic_clang_tidy_config_file (string; default: '.syntastic_clang_tidy_config')</dt>
 <dd>file containing compilation flags (such as defines or include directories), [[one option per line|Configuration-Files]]</dd>
 </dl>
 
-## Notes:
+## Notes
+
 By default you can set __clang-tidy__ parameters in `g:syntastic_c_clang_tidy_args`,
 and compilation parameters (defines, optimisation flags, etc.) in the configuration file.
 

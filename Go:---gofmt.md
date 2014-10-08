@@ -1,6 +1,6 @@
 Maintainer:  Brandon Thomson <bt@brandonthomson.com>
 
-## Note:
+## Note
 
 This syntax checker does not reformat your source code.
 Use a `BufWritePre` autocommand towards that end:

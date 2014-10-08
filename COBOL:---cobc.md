@@ -2,7 +2,7 @@ Maintainer:  LCD 47 <lcd047@gmail.com>
 
 For details about __cobc__ see [OpenCOBOL][0].
 
-## Checker options:
+## Checker options
 
 You can set the buffer local variable `b:syntastic_cobol_cflags`.
 If this variable is set for the current buffer no search for additional
@@ -45,7 +45,7 @@ Set your compiler executable with e.g. (defaults to cobc)
 let g:syntastic_cobol_compiler = 'cobc'
 ```
 
-## Note:
+## Note
 
 This checker doesn't call the `makeprgBuild()` function, and thus it ignores
 the usual `g:syntastic_cobol_cobc_<option>` variables.  The only exception

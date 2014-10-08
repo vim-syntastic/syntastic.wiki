@@ -1,6 +1,6 @@
 Maintainer:  Gregor Uhlenheuer <kongo2002@gmail.com>
 
-## Checker options:
+## Checker options
 
 In order to check header files add this to your .vimrc:
 ```vim
@@ -67,7 +67,7 @@ if `g++` is not found)
 let g:syntastic_cpp_compiler = 'clang++'
 ```
 
-## Note:
+## Note
 
 This checker doesn't call the `makeprgBuild()` function, and thus it ignores
 the usual `g:syntastic_cpp_gcc_<option>` variables.  The only exception is

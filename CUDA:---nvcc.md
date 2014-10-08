@@ -3,7 +3,7 @@ Author: Hannes Schulz <schulz@ais.uni-bonn.de>
 __NVCC__ is a CUDA Compiler from nVidia.  See [the project's page][0]
 for details.
 
-## Checker options:
+## Checker options
 
 In order to check header files add this to your .vimrc (this creates an empty
 `.syntastic_dummy.cu` file in your source directory):
@@ -19,7 +19,7 @@ to your .vimrc:
 let g:syntastic_cuda_arch = "sm_20"
 ```
 
-## Note:
+## Note
 
 This checker doesn't call the `makeprgBuild()` function, and thus it ignores
 the usual `g:syntastic_cuda_nvcc_<option>` variables.  The only exception is

@@ -2,13 +2,15 @@ Maintainer:  Daniel Walker <dwalker@fifo99.com>
 
 __Sparse__ is a semantic parser for C, see [the official wiki][0] for details.
 
-## Checker options:
+## Checker options
+
 The setting `g:syntastic_sparse_config_file` allows you to define a file that
 contains additional compiler arguments like include directories or CFLAGS. If
 none is given the filename defaults to `.syntastic_sparse_config`. This file
 is expected to contain [[one sparse option per line|Configuration-Files]].
 
-## Notes:
+## Notes
+
 If you're using __sparse__ with __gcc__, you probably want to add something like this to your .vimrc:
 ```vim
 let g:syntastic_c_sparse_post_args='-gcc-base-dir ' .

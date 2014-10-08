@@ -4,12 +4,14 @@ __HTML Tidy__ is a syntax checker and formatter for HTML.  See the [HTML Tidy
 Library Project page][0] for more information about `tidy` and installation
 instructions.
 
-## Note:
+## Note
+
 If you need to check HTML5 sources, you might consider installing [HTML Tidy
 for HTML5][1] instead.  It's a fork of [HTML Tidy][0], and it can be used without
 changes by syntastic.  Just point `g:syntastic_html_tidy_exec` to it.
 
-## Checker options:
+## Checker options
+
 <dl>
 <dt>g:syntastic_html_tidy_ignore_errors (list; default: [])</dt>
 <dd>list of errors to ignore</dd>
@@ -21,7 +23,8 @@ changes by syntastic.  Just point `g:syntastic_html_tidy_exec` to it.
 <dd>list of additional empty tags, to be added to <code><a href="http://tidy.sourceforge.net/docs/quickref.html#new-empty-tags">--new-empty-tags</a></code></dd>
 </dl>
 
-## Example:
+## Example
+
 If __tidy__ produces the error `<input> proprietary attribute "role"`
 and you want to ignore all errors of this specific type, add something
 like this to your vimrc:

@@ -3,7 +3,7 @@ Maintainer:  Karel <karelishere@gmail.com>
 __avr-gcc__ is a checker for [Arduino][0]'s `ino` and `pde` files using
 [avr-gcc][1].
 
-## Checker option:
+## Checker option
 
 Setting `g:syntastic_avrgcc_config_file` allows you to
 define a file that contains additional compiler arguments like include

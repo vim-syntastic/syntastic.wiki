@@ -1,6 +1,6 @@
 Maintainer:  Karl Yngve Lervåg <karl.yngve@lervag.net>
 
-## Checker options:
+## Checker options
 
 You can set the buffer local variable `b:syntastic_fortran_cflags`.
 If this variable is set for the current buffer no search for additional
@@ -43,7 +43,7 @@ Set your compiler executable with e.g. (defaults to gfortran)
 let g:syntastic_fortran_compiler = 'gfortran'
 ```
 
-## Note:
+## Note
 
 This checker doesn't call the `makeprgBuild()` function, and thus it ignores
 the usual `g:syntastic_fortran_gfortran_<option>` variables.  The only

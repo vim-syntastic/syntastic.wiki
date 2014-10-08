@@ -1,13 +1,15 @@
 ## Development version
 
-### Core changes:
+### Core changes
+
 * New option `g:syntastic_exit_checks` (@lcd047)
 * New option `b:syntastic_skip_checks` (@lcd047)
 * New options `b:syntastic_<filetype>_<checker>_exec` and `b:syntastic_<checker>_exec` (@lcd047)
 * New postprocess function `guards` (@lcd047)
 * Various bugs have been fixed.
 
-### Syntax checker changes:
+### Syntax checker changes
+
 * Added [[pc_lint|C:---pc_lint]] checker for C and C++ (@2sb18)
 * New checker for Scala: [[scalastyle|Scala:---scalastyle]] (@lcd047)
 * New checker for Linux RPM spec files: [[rpmlint|Spec:---rpmlint]] (@lcd047)
@@ -18,14 +20,16 @@
 
 ## 3.5.0
 
-### Core changes:
+### Core changes
+
 * New option `g:syntastic_sort_aggregated_errors` (@lcd047)
 * New syntax highlight groups `SyntasticStyleError` and `SyntasticStyleWarning` (@kovidgoyal)
 * Lazy calls to the `IsAvailable()` functions (@lcd047)
 * New option `g:syntastic_cursor_columns` (@lcd047)
 * Various bugs have been fixed.
 
-### Syntax checker changes:
+### Syntax checker changes
+
 * Added [[lint|R:---lint]] checker for R (@lcd047)
 * Added [[svtools|R:---svtools]] checker for R (@lcd047)
 * Added [[scan|Haskell:---scan]] checker for Haskell (@lcd047)
@@ -45,7 +49,8 @@
 
 ## 3.4.0
 
-### Core changes:
+### Core changes
+
 * Removed `g:syntastic_delayed_redraws` (@lcd047)
 * New options `*_before` and `*_after` for `makeprgBuild()` (@lcd047)
 * New jump mode for `g:syntastic_auto_jump` (@lcd047)
@@ -54,7 +59,8 @@
 * Speed optimisations (@lcd047)
 * Various bugs have been fixed.
 
-### Syntax checker changes:
+### Syntax checker changes
+
 * Disabled the [[perl|Perl:---perl]] checker by default, for [security reasons][0] (lcd047)
 * Removed support for YouCompleteMe (@lcd047)
 * Added [[vimlint|VimL:---vimlint]] checker for VimL (@lcd047)
@@ -70,7 +76,8 @@
 
 ## 3.3.0
 
-### Core changes:
+### Core changes
+
 * Overhaul of the checker infrastructure (@lcd047)
 * More detailed debugging (@lcd047)
 * New command `:SyntasticSetLoclist` (@lcd047)
@@ -81,7 +88,8 @@
 * Speed optimisations (@lcd047)
 * Various bugs have been fixed.
 
-### Syntax checker changes:
+### Syntax checker changes
+
 * Added [[cppcheck|C++:---cppcheck]] checker for C/C++ (@lcd047)
 * Added [[eslint|JavaScript:---eslint]] checker for JavaScript (@maksimr)
 * Added [[yamlxs|YAML:---yamlxs]] checker for YAML (@colinmkeith)
@@ -103,14 +111,16 @@
 
 ## 3.2.0
 
-### Core changes:
+### Core changes
+
 * Allow `g:syntastic_filetype_map` to apply to composite filetypes (@lcd047)
 * Re-read `g:syntastic_mode_map` at each attempted check (@lcd047)
 * New config variable `g:syntastic_delayed_redraws` (@lcd047)
 * New config variable `g:syntastic_id_checkers` (@lcd047)
 * Various bugs have been fixed.
 
-### Syntax checker changes:
+### Syntax checker changes
+
 * Added [[swiffer|Dust:---swiffer]] checker for Dust.js (@smfoote)
 * Rework of the `gcc` checkers (@lcd047)
 * Rework of the [[perl|Perl:---perl]] checker (@lcd047)
@@ -123,7 +133,8 @@
 
 ## 3.1.0
 
-### Core changes:
+### Core changes
+
 * Added simple debug message system `:let g:syntastic_debug=1` to activate (@scrooloose)
 * Added `:SyntasticInfo` command (@scrooloose)
 * Refactor notifier mechanisms into notifier classes (@lcd047)
@@ -136,7 +147,8 @@
 * Many optimisations and speed improvements (@lcd047)
 * Many bugs fixed.
 
-### Syntax checker changes:
+### Syntax checker changes
+
 * Added [[govet|Go:---govet]] for google go (@kisielk)
 * Rework of [[w3|HTML:---w3]] (@lcd047)
 * Added [[py3kwarn|Python:---py3kwarn]] for Python 3 (@liamcurry)
@@ -170,14 +182,15 @@
 
 There have been almost 570 commits since version 2.3.0 so the changes are simply too many to list individually. Some highlights:
 
-### Core changes:
+### Core changes
+
 * Massively refactor the core code and the interface to the checkers. Checkers are now objects in the core and many can be loaded per filetype simultaneously.
 * Allow checkers to be chained together - see `:help syntastic-checker-options.`
 * Add a param to `:SyntasticCheck` to allow a specific checker to be called.
 * Don't clobber the location list by default - see `:help syntastic_always_populate_loc_list` to override this.
 * Allow the error signs to be customised - see `:help syntastic_error_symbol`.
 
-### Syntax checker changes:
+### Syntax checker changes
 
 * Many new and updated checkers.
 * Refactor most checkers to use a new system of makeprg generation. This allows users to override parts of the syntax checker shell command easily. See `:help syntastic-config-makeprg`.
