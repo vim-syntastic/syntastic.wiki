@@ -16,6 +16,7 @@
 * New static type checker for Python: [[mypy|Python:---mypy]] (@RussHewgill)
 * New style checker for Markdown [[mdl|Markdown:---mdl]] (@eToThePiIPower)
 * New checker from DocBook SGML, nroff, and text: [[igor|DocBook:---igor]] (@lcd047)
+* New checker for Relax NG: [[rnv|RelaxNG:--rnv]] (@remko)
 * Various bugs have been fixed.
 
 ## 3.5.0

@@ -246,6 +246,9 @@ The following checkers are supported by syntastic:
     <a name="racket">
     * [[code-ayatollah|Racket:---code-ayatollah]]
     * [[racket|Racket:---racket]]
+* __Relax NG:__
+    <a name="rnc">
+    * [[rnv|RelaxNG:--rnv]]
 * __reStructuredText:__
     <a name="rst">
     * [[rst2pseudoxml|reStructuredText:---rst2pseudoxml]]
