@@ -17,6 +17,7 @@
 * New style checker for Markdown [[mdl|Markdown:---mdl]] (@eToThePiIPower)
 * New checker from DocBook SGML, nroff, and text: [[igor|DocBook:---igor]] (@lcd047)
 * New checker for Relax NG: [[rnv|RelaxNG:--rnv]] (@remko)
+* New option for `closurecompiler`: `g:syntastic_javascript_closurecompiler_script` (@bjpbakker)
 * Various bugs have been fixed.
 
 ## 3.5.0

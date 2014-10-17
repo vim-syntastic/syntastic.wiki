@@ -1,12 +1,22 @@
 Maintainer:  Motohiro Takayama <mootoh@gmail.com>
 
-To enable this plugin, edit the .vimrc like this:
-```vim
-let g:syntastic_javascript_checkers = ['closurecompiler']
-```
-and set the path to the Google Closure Compiler:
-```vim
-let g:syntastic_javascript_closurecompiler_path = '/path/to/google-closure-compiler.jar'
-```
-It takes additional options for Google Closure Compiler with the variable
-`g:syntastic_javascript_closurecompiler_args`.
+__Closure Compiler__ is a compiler for JavaScript maintained by Google.
+See [the project's page][0] for details.
+
+## Checker options
+
+<dl>
+<dt>g:syntastic_javascript_closurecompiler_path (string; default: unset)</dt>
+<dd>path to <code>google-closure-compiler.jar</code></dd>
+<dt>g:syntastic_javascript_closurecompiler_script (string; default: unset)</dt>
+<dd>path to a closurecompiler executable script.</dd>
+</dl>
+
+In order to enable the checker you have to set exactly one of
+these options.  If you have a package manager (such as Homebrew)
+that installs a shell script that runs __Closure Compiler__, point
+`g:syntastic_javascript_closurecompiler_script` to that script.
+Otherwise set `g:syntastic_javascript_closurecompiler_path` to point to
+the __Closure Compiler__ jar.
+
+[0]: https://developers.google.com/closure/compiler/
