@@ -1,11 +1,12 @@
 - - -
 
-1\.  [Checker directory structure](#checkerdirectorystructure)  
-2\.  [Checker anatomy](#checkeranatomy)  
-2.1\.  [`IsAvailable()` callback](#isavailablecallback)  
-2.2\.  [`GetLocList()` callback](#getloclistcallback)  
-2.3\.  [`GetHighlightRegex(item)` callback](#gethighlightregexitemcallback)  
-2.4\.  [Call to `g:SyntasticRegistry.CreateAndRegisterChecker()`](#calltosyntasticregistry)  
+1\.  [Checker directory structure](#structure)  
+2\.  [Checker anatomy](#anatomy)  
+2.1\.  [`IsAvailable()` callback (optional)](#isavailable)  
+2.2\.  [`GetLocList()` callback (mandatory)](#getloclist)  
+2.3\.  [`GetHighlightRegex(item)` callback (optional)](#gethighlightregex)  
+2.4\.  [`g:SyntasticRegistry.CreateAndRegisterChecker()`](#createandregisterchecker)  
+2.5\.  [Loclists](#loclists)  
 3\.  [Helper functions](#helperfunctions)  
 3.1\.  [`SyntasticMake(options)`](#syntasticmakeoptions)  
 3.2\.  [`makeprgBuild(options)`](#makeprgbuildoptions)  
@@ -16,7 +17,7 @@
 
 - - -
 
-<a name="checkerdirectorystructure"></a>
+<a name="structure"></a>
 
 ## 1\. Checker directory structure
 
@@ -25,9 +26,44 @@ Checkers go in `syntax_checkers/<filetype>/<checker_name>.vim`
 `<checker_name>` can be essentially anything, but is usually named after
 the checker exe.
 
-<a name="checkeranatomy"></a>
+<a name="anatomy"></a>
 
 ## 2\. Checker anatomy
+
+A checker consists of five parts:
+
+* initalisation code
+* an optional function `IsAvailable()`
+* a mandatory function `GetLocList()`
+* an optional function `GetHighlightRegex()`
+* a mandatory call to register the checker (part of the initialisation code).
+
+The initialisation code can be whatever you want, but it should at the very
+least prevent the checker from being loaded multiple times, reset `cpoptions`
+to the defaults, and call `g:SyntasticRegistry.CreateAndRegisterChecker()`
+to register the checker.  The code is run once, when the parent directory
+(corresponding to the current filetype) is scanned for checkers.  It may use
+file-scoped variables (see `:help s:var`).
+
+The `IsAvailable()` function is a "dictionary" function (see `:help self`) in
+the context of the current checker.  It's called when the checker is about to
+run for the first time, and it's supposed to verify that the external checker
+is installed, and all prerequisites for running it are met.  It should return
+a true or a false value accordingly.  If you omit this function, a default
+is filled in by syntastic, that simply verifies that the external checker is
+executable.  The returned value is cached until Vim exits.
+
+The `GetLocList()` function is also a dictionary function in the context of the
+current checker.  It is called every time a checker is run, and is does the
+main work: sets up the arguments for the external checker, runs it, parses the
+results, make any other adjustments needed (such as shifting column numbers, or
+sorting the errors), and returns the results to syntastic.
+
+The `GetHighlightRegex()` function is called once for each error returned by
+`GetLocList()`, and should return a pattern for highlighting the corresponding
+piece of code in the file being checked.  If you omit it, syntastic does only
+some basic highlighting (it highlights the place of the error, provided that
+column information is available).
 
 We will use a (slightly modified) version of the ruby/mri checker as an
 example:
@@ -103,52 +139,62 @@ unlet s:save_cpo
 ```
 Lets go over the parts of this file in detail.
 
-<a name="isavailablecallback"></a>
+<a name="isavailable"></a>
 
-### 2.1\. `IsAvailable()` callback
+### 2.1\. `IsAvailable()` callback (optional)
 
-This callback is used by the core to determine whether the checker is
-available.  It should verify that the checker exe is installed and that
-any other environment dependencies are met.  The checker exe is set
-by the `exec` attribute in the call to `CreateAndRegisterChecker()`
-(see [below](#calltosyntasticregistry)), and is available here as
-`self.getExec()`.
+This callback is a dictionary function in the context of the current checker.
+It's called by the core to determine whether the external checker is available.
+It should verify that the checker's exe is installed, and that any other
+prerequisites for running it are met.  It should return a true or false value
+accordingly.
 
-If the callback should just check that the checker exe is present, you
+Being a dictionary function, `IsAvailable()` is actually a method in the
+current checker and it can call other methods of the checker.  The methods of
+interest at this point are probably only `self.getExec()`, which returns the
+name of the external checker's binary, and `self.getExecEscaped()`, which is
+the same thing with all special characters escaped for being run in a shell.
+
+The checker exe returned by `self.getExec()` is set by the `exec`
+attribute in the call to `CreateAndRegisterChecker()` (see
+[below](#calltosyntasticregistry)), but it can be overridden by the user with
+the `g:syntastic_<filetype>_<name>_exec` variables.
+
+If the callback should just check that the checker's exe is present, you
 may omit this function: there is a default callback that simply returns
 `executable(self.getExec())`.
 
-The checker exe with all special characters properly escaped for being
-run in a shell is available as `self.getExecEscaped()`.  This is useful
-for example when checking versions:
+The `self.getExecEscaped()` is useful for example for finding out the version
+of the external checker:
 ```vim
 let checker_new = syntastic#util#versionIsAtLeast(syntastic#util#getVersion(
             \ self.getExecEscaped() . ' --version'), [2, 1])
 ```
-Please note that the results of `IsAvailable()` are cached. Thus if you
-install a known checker after syntastic has started, the new checker
-will be picked up by syntastic only the next time you restart Vim.
+Please note that the results of `IsAvailable()` are cached. Thus if you install
+an external checker after syntastic has started, the new checker will be picked
+up by syntastic only the next time you restart Vim.
 
-<a name="getloclistcallback"></a>
+<a name="getloclist"></a>
 
-### 2.2\. `GetLocList()` callback
+### 2.2\. `GetLocList()` callback (mandatory)
 
-This callback should perform the syntax check and return the results in
-the form of a quickfix list. See `:help getqflist()` for details of the
-format.
+This callback is also a dictionary function in the context of the current
+checker.  It is called every time a checker is run, and it should perform the
+syntax check and return the results in the form of a quickfix list, possibly
+augmented with a few additional fields (see [below](#loclists)).
 
 The function usually follows the same format for all checkers:
 
 * Build a `makeprg` (the program that performs the syntax check).
-* Build an `errorformat` string (the string that tells syntastic how to parse the output from the checker program.
+* Build an `errorformat` string (the string that tells syntastic how to parse the output from the checker program).
 * Call `SyntasticMake()` with both of the above.
 
 Notice how unexpected/strange parts of the errorformat string are
 documented on their own. This is good practice for maintenance reasons.
 
-<a name="gethighlightregexitemcallback"></a>
+<a name="gethighlightregex"></a>
 
-### 2.3\. `GetHighlightRegex(item)` callback
+### 2.3\. `GetHighlightRegex(item)` callback (optional)
 
 Syntastic can highlight the erroneous parts of lines, and this callback
 is used to determine what those parts are.
@@ -171,9 +217,9 @@ order to localise the match to the relevant line.
 Please note that, unlike the above callbacks, `GetHighlightRegex()` is
 __not__ a dictionary function.
 
-<a name="calltosyntasticregistry"></a>
+<a name="createandregisterchecker"></a>
 
-### 2.4\. Call to `g:SyntasticRegistry.CreateAndRegisterChecker()`
+### 2.4\. `g:SyntasticRegistry.CreateAndRegisterChecker()` (mandatory)
 
 Every checker needs to call this function to tell syntastic that it
 exists. The parameters that are passed in will determine the filetype
@@ -189,6 +235,10 @@ In the above example, if we had passed in
 then syntastic would use the checker for java files, the checker's
 exe would be `foobar`, and syntastic would look for functions named
 `SyntaxCheckers_java_foobar_GetLocList` etc.
+
+<a name="loclists"></a>
+
+### 2.5\. Loclists
 
 <a name="helperfunctions"></a>
 
@@ -410,3 +460,7 @@ loaded before, or after syntastic.
 
 [0]: http://phpmd.org/
 [1]: https://github.com/scrooloose/syntastic/wiki/Syntax-Checkers
+
+<!--
+vim:tw=79:sw=4:
+-->

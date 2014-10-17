@@ -276,6 +276,7 @@ The following checkers are supported by syntastic:
     * [[scss_lint|SCSS:---scss_lint]]
 * __Sh:__
     <a name="sh">
+    * [[bashate|Sh:---bashate]]
     * [[checkbashisms|Sh:---checkbashisms]]
     * [[sh|Sh:---sh]]
     * [[shellcheck|Sh:---shellcheck]]

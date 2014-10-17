@@ -18,6 +18,7 @@
 * New checker from DocBook SGML, nroff, and text: [[igor|DocBook:---igor]] (@lcd047)
 * New checker for Relax NG: [[rnv|RelaxNG:--rnv]] (@remko)
 * New option for `closurecompiler`: `g:syntastic_javascript_closurecompiler_script` (@bjpbakker)
+* New checker for Bash scripts: [[bashate|Sh:---bashate]] (@aswna)
 * Various bugs have been fixed.
 
 ## 3.5.0
