@@ -19,6 +19,7 @@
 * New checker for Relax NG: [[rnv|RelaxNG:--rnv]] (@remko)
 * New option for `closurecompiler`: `g:syntastic_javascript_closurecompiler_script` (@bjpbakker)
 * New checker for Bash scripts: [[bashate|Sh:---bashate]] (@aswna)
+* New checker for Python projects: [[prospector|Python:---prospector]] (@lcd047)
 * Various bugs have been fixed.
 
 ## 3.5.0
