@@ -7,11 +7,9 @@ Maintainers:
 The following commands become available after your run `javac` checker at least once:
 
 <dl>
-
 <dt>SyntasticJavacEditClasspath</dt>
 <dd>This opens a buffer in a separate window. In this buffer you can specify a classpath (each path on a separate line) or using `:` characters (or `;` on Windows)</dd>
 <dt>SyntasticJavacEditConfig</dt>
-
 <dd>This option is only relevant if you use <code>g:syntastic_java_javac_config_file_enabled</code>. It opens a buffer where you can specify your `javac` config settings which will be saved into <code>.syntastic_javac_config</code> file. Settings are specified in VimL language</dd>
 </dl>
 
