@@ -5,6 +5,10 @@ the functionality of other tools such as [pylint][1], [pyflakes][4],
 [pep8][2], [pep257][3], and [McCabe complexity][5].  See the project's
 [official documentation][0] for details.
 
+## Note
+
+Syntastic supports __Prospector__ version 0.7 or later.
+
 [0]: http://prospector.readthedocs.org/en/latest/
 [1]: http://www.pylint.org/
 [2]: https://github.com/jcrocholl/pep8
