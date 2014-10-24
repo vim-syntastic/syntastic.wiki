@@ -38,6 +38,10 @@ if exists("g:loaded_syntastic_ruby_mri_checker")
 endif
 let g:loaded_syntastic_ruby_mri_checker = 1
 
+if !exists('g:syntastic_ruby_mri_sort')
+    let g:syntastic_ruby_mri_sort = 1
+endif
+
 let s:save_cpo = &cpo
 set cpo&vim
 
@@ -84,11 +88,7 @@ function! SyntaxCheckers_ruby_mri_GetLocList() dict
 
     let env = { 'RUBYOPT': '' }
 
-    let loclist = SyntasticMake({ 'makeprg': makeprg, 'errorformat': errorformat, 'env': env })
-
-    call self.setWantSort(1)
-
-    return loclist
+    return SyntasticMake({ 'makeprg': makeprg, 'errorformat': errorformat, 'env': env })
 endfunction
 
 call g:SyntasticRegistry.CreateAndRegisterChecker({
@@ -286,18 +286,6 @@ elements automatically escaped (using Vim's idea of shell escaping for
 the current shell), then the results are joined, separated by spaces.
 This applies both to the values set inside the checkers, and to the
 values read from user variables, as described above.
-
-<a name="setwantsort"></a>
-
-### 3.3\. `setWantSort(do_sort)`
-
-Use this function to enable sorting of the list of errors returned by
-the checker.
-
-By default, errors are passed along as they are produced by the checker.
-If you enable sorting, they are grouped by file, then sorted by line
-number, then grouped by type (errors take priority over warnings), then
-sorted by column number.
 
 <a name="finalsteps"></a>
 
