@@ -12,16 +12,17 @@
 ### Syntax checker changes
 
 * Added [[pc_lint|C:---pc_lint]] checker for C and C++ (@2sb18)
-* New checker for Scala: [[scalastyle|Scala:---scalastyle]] (@lcd047)
-* New checker for Linux RPM spec files: [[rpmlint|Spec:---rpmlint]] (@lcd047)
-* New static type checker for Python: [[mypy|Python:---mypy]] (@RussHewgill)
-* New style checker for Markdown [[mdl|Markdown:---mdl]] (@eToThePiIPower)
-* New checker from DocBook SGML, nroff, and text: [[igor|DocBook:---igor]] (@lcd047)
-* New checker for Relax NG: [[rnv|RelaxNG:--rnv]] (@remko)
-* New option for `closurecompiler`: `g:syntastic_javascript_closurecompiler_script` (@bjpbakker)
-* New checker for Bash scripts: [[bashate|Sh:---bashate]] (@aswna)
-* New checker for Python projects: [[prospector|Python:---prospector]] (@lcd047)
-* New checker for Ruby: [[reek|Ruby:---reek]] (@mmozuras)
+* Added [[scalastyle|Scala:---scalastyle]] checker for Scala (@lcd047)
+* Added [[rpmlint|Spec:---rpmlint]] checker for Linux RPM spec files (@lcd047)
+* Added [[mypy|Python:---mypy]] static type checker for Python (@RussHewgill)
+* Added [[mdl|Markdown:---mdl]] style checker for Markdown (@eToThePiIPower)
+* Added [[igor|DocBook:---igor]] checker from DocBook SGML, nroff, and text (@lcd047)
+* Added [[rnv|RelaxNG:--rnv]] checker for Relax NG (@remko)
+* Added option for `closurecompiler` `g:syntastic_javascript_closurecompiler_script` (@bjpbakker)
+* Added [[bashate|Sh:---bashate]] checker for Bash scripts (@aswna)
+* Added [[prospector|Python:---prospector]] checker for Python projects (@lcd047)
+* Added [[reek|Ruby:---reek]] checker for Ruby (@mmozuras)
+* Removed the __avrgcc__ checker for Arduino (@lcd047)
 * Various bugs have been fixed.
 
 ## 3.5.0
