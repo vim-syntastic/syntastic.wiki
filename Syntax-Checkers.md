@@ -259,6 +259,7 @@ The following checkers are supported by syntastic:
     * [[jruby|Ruby:---jruby]]
     * [[macruby|Ruby:---macruby]]
     * [[mri|Ruby:---mri]]
+    * [[reek|Ruby:---reek]]
     * [[rubocop|Ruby:---rubocop]]
     * [[rubylint|Ruby:---rubylint]]
 * __SASS:__

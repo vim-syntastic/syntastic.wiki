@@ -21,6 +21,7 @@
 * New option for `closurecompiler`: `g:syntastic_javascript_closurecompiler_script` (@bjpbakker)
 * New checker for Bash scripts: [[bashate|Sh:---bashate]] (@aswna)
 * New checker for Python projects: [[prospector|Python:---prospector]] (@lcd047)
+* New checker for Ruby: [[reek|Ruby:---reek]] (@mmozuras)
 * Various bugs have been fixed.
 
 ## 3.5.0
