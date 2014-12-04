@@ -15,7 +15,7 @@ This checker uses [curl(1)][3].
 
 <dl>
 <dt>g:syntastic_html_validator_api (string; default: 'http://validator.nu/')</dt>
-<dd>URL of the service to use for checking; leave it to the default to run the checks against <code>http://validator.nu/</code>, or set it to <code>http://localhost:8888/</code> if you're running a local service as per the <a href="http://validator.github.io/validator/#standalone">official docs</a></dd>
+<dd>URL of the service to use for checking; leave it to the default to run the checks against <code>http://validator.nu/</code>, or set it to <code>http://localhost:8888/</code> if you have <a href="https://github.com/validator/validator/releases/latest">vnu.jar</a> and you run it as a <a href="http://validator.github.io/validator/#standalone">standalone HTTP server</a></dd>
 <dt>g:syntastic_html_validator_parser (string; default: empty)</dt>
 <dd>parser to use; legal values are: <code>xml</code>, <code>xmldtd</code>, <code>html</code>, <code>html5</code>, <code>html4</code>, <code>html4tr</code>; set it to <code>html5</code> to check HTML5 files;  see the <a href="http://wiki.whatwg.org/wiki/Validator.nu_Common_Input_Parameters#parser">wiki</a> for reference</dd>
 <dt>g:syntastic_html_validator_nsfilter (string; default: empty)</dt>
