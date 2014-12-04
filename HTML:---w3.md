@@ -7,13 +7,15 @@ let g:syntastic_html_checkers = ['w3']
 
 ## Requirement
 
-This checker uses [curl][0].
+This checker uses [curl(1)][0].
 
 ## Checker options
 
 <dl>
 <dt>g:syntastic_html_w3_api (string; default: 'http://validator.w3.org/check')</dt>
 <dd>URL of the service to use for checking; leave it to the default to run the checks against <code>http://validator.w3.org/</code>, or set it to <code>http://localhost/w3c-validator/check</code> if you're running a local service</dd>
+<dt>g:syntastic_html_w3_exec (string; default: 'curl')</dt>
+<dd>path to the `curl` executable; override it with a full path if your [curl(1)][3] is not installed in a standard location</dd>
 </dl>
 
 ## Notes
@@ -25,10 +27,10 @@ syntastic: error: checker html/w3 returned abnormal status 26
 ```
 You can lookup the meaning of these codes in [curl's manual][1].
 
-This checker doesn't call the `makeprgBuild()` function, and thus it ignores
-the usual `g:syntastic_html_w3_<option>` variables.  The only exception is
-`g:syntastic_html_w3_exec`, which can still be used to override `curl`'s
-executable.
+This checker doesn't call the `makeprgBuild()` function, and thus it
+ignores the usual `g:syntastic_html_w3_<option>` variables.  The only
+exception is `g:syntastic_html_w3_exec`, which can be used to override
+the `curl` executable.
 
 [0]: http://curl.haxx.se/
 [1]: http://curl.haxx.se/docs/manpage.html#EXIT
