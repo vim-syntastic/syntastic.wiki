@@ -149,6 +149,7 @@ The following checkers are supported by syntastic:
     <a name="javascript">
     * [[closurecompiler|JavaScript:---closurecompiler]]
     * [[eslint|JavaScript:---eslint]]
+    * [[flow|JavaScript:---flow]]
     * [[gjslint|JavaScript:---gjslint]] (Closure Linter)
     * [[jscs|JavaScript:---jscs]]
     * [[jshint|JavaScript:---jshint]]
