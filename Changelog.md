@@ -8,6 +8,7 @@
 * New postprocess function `guards` (@lcd047)
 * New options `g:syntastic_<filetype>_<checker>_sort` (@lcd047)
 * New option `b:syntastic_mode` (@lcd047)
+* New jump mode for `g:syntastic_auto_jump` (@lcd047)
 * Various bugs have been fixed.
 
 ### Syntax checker changes
