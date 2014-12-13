@@ -50,7 +50,7 @@
 * Added [[cabal|Cabal:---cabal]] checker for Haskell Cabal files (@ianbollinger)
 * Added [[sassc|SASS:---sassc]] checker for SASS and SCSS (@lcd047)
 * Removed the __rustc__ checker for Rust, now part of the [Rust compiler package][3] (@lcd047)
-* Added [[avrgcc|Arduino:---avrgcc]] checker for Arduino's `ino` and `pde` files (@lcd047)
+* Added [[avrgcc|(v3.5.0)---Arduino:---avrgcc]] checker for Arduino's `ino` and `pde` files (@lcd047)
 * Disabled the [[elixir|Elixir:---elixir]] checker by default, for [security reasons][4] (lcd047)
 * Added [[clang_check|C++:---clang_check]] and [[clang_tidy|C++:---clang_tidy]] checkers for C and C++ (@bbannier)
 * Added [[phplint|PHP:---phplint]] checker for PHP (@lcd047)

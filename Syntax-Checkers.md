@@ -1,4 +1,12 @@
-The following checkers are supported by syntastic:
+Checkers that were supported by released versions of syntastic:
+
+* [[Checkers supported by syntastic v3.5.0|(v3.5.0)---Syntax-Checkers]]
+* [[Checkers supported by syntastic v3.4.0|(v3.4.0)---Syntax-Checkers]]
+* [[Checkers supported by syntastic v3.3.0|(v3.3.0)---Syntax-Checkers]]
+* [[Checkers supported by syntastic v3.2.0|(v3.2.0)---Syntax-Checkers]]
+* [[Checkers supported by syntastic v3.1.0|(v3.1.0)---Syntax-Checkers]]
+
+The following checkers are currently supported by the development version of syntastic:
 
 * __ActionScript:__
     <a name="actionscript">
