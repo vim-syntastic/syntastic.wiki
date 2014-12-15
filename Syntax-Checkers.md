@@ -187,6 +187,7 @@ The following checkers are currently supported by the development version of syn
 * __Lua:__
     <a name="lua">
     * [[luac|Lua:---luac]]
+    * [[luacheck|Lua:---luacheck]]
 * __Markdown:__
     <a name="markdown">
     * [[mdl|Markdown:---mdl]]
