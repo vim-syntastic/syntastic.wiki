@@ -25,6 +25,7 @@
 * Added [[prospector|Python:---prospector]] checker for Python projects (@lcd047)
 * Added [[reek|Ruby:---reek]] checker for Ruby (@mmozuras)
 * Added [[flow|JavaScript:---flow]] checker for JavaScript (@faceleg)
+* Added [[luacheck|Lua:---luacheck]] checker for Lua (@tbastos)
 * Removed the __avrgcc__ checker for Arduino (@lcd047)
 * Various bugs have been fixed.
 
