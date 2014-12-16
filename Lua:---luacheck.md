@@ -1,8 +1,8 @@
 Maintainer:  Thiago Bastos <tbastos@tbastos.com>
 
-[Luacheck][0] is a tool for static analysis of Lua code. In contrast to
-[luac][1] which only flags syntax errors, this checker only flags code
-smells, so you probably want to enable both.
+[Luacheck][0] is a tool for static analysis of Lua code. In contrast
+to [luac][1] which only flags syntax errors, this checker detects code
+smells, so you probably want to enable both when available.
 
 Here are some sensible options:
 ```vim
