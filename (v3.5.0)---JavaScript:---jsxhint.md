@@ -12,7 +12,7 @@ Install it with:
 npm install -g jsxhint
 ```
 Only versions v0.4.1 and later of __JSXHint__ are supported.  You also
-need __JSXHint__ v1.1.0 or later.
+need __JSHint__ v1.1.0 or later.
 
 Once installed, you also need to configure syntastic to use it:
 ```vim
