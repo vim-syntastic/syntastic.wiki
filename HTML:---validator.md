@@ -21,7 +21,7 @@ This checker uses [curl(1)][3].
 <dt>g:syntastic_html_validator_nsfilter (string; default: empty)</dt>
 <dd>sets the <code>nsfilter</code> for the parser; see the <a href="http://wiki.whatwg.org/wiki/Validator.nu_Common_Input_Parameters#nsfilter">wiki</a> for details</dd>
 <dt>g:syntastic_html_validator_exec (string; default: 'curl')</dt>
-<dd>path to the `curl` executable; override it with a full path if your <a href="http://curl.haxx.se/">curl(1)</a> is not installed in a standard location</dd>
+<dd>path to the <code>curl</code> executable; override it with a full path if your <a href="http://curl.haxx.se/">curl(1)</a> is not installed in a standard location</dd>
 </dl>
 
 ## Notes

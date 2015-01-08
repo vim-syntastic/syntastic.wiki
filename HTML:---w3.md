@@ -15,7 +15,7 @@ This checker uses [curl(1)][0].
 <dt>g:syntastic_html_w3_api (string; default: 'http://validator.w3.org/check')</dt>
 <dd>URL of the service to use for checking; leave it to the default to run the checks against <code>http://validator.w3.org/</code>, or set it to <code>http://localhost/w3c-validator/check</code> if you're running a local service</dd>
 <dt>g:syntastic_html_w3_exec (string; default: 'curl')</dt>
-<dd>path to the `curl` executable; override it with a full path if your <a href="http://curl.haxx.se/">curl(1)</a> is not installed in a standard location</dd>
+<dd>path to the <code>curl</code> executable; override it with a full path if your <a href="http://curl.haxx.se/">curl(1)</a> is not installed in a standard location</dd>
 </dl>
 
 ## Notes
