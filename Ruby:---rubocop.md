@@ -7,7 +7,7 @@ for details.
 
 1. Most issues returned by __rubocop__ are warnings, so for best results
     your `g:syntastic_quiet_messages` should not filter out warnings.
-2. Only __rubocop__ versions 0.9.0 and later are supported.
+2. Only __rubocop__ versions 0.12.0 and later are supported.
 3. Running __rubocop__ under development versions of `ruby` is not supported.
 4. If the rubocop checker is not getting enabled by Syntastic, try
     running `rubocop --version` from the shell and take note of any
