@@ -26,8 +26,6 @@ The following commands become available after your run `javac` checker at least 
 <dd><b>javac</b> classpath; it can be changed by running the <code>SyntasticJavacEditClasspath</code> command</dd>
 <dt>g:syntastic_java_javac_delete_output (Default: 1)</dt>
 <dd>if set, the checker will delete the <code>.class</code> file created by <b>javac</b></dd>
-<dt>g:syntastic_java_javac_temp_dir (Default: set automatically based on OS)</dt>
-<dd>temporary directory used for <code>.class</code> file output; this directory is automatically cleaned after running the checker</dd>
 <dt>g:syntastic_java_javac_autoload_maven_classpath (Default: 1)</dt>
 <dd>if enabled, and a file <code>pom.xml</code> is found in the current working directory, <b>maven</b> is used to load Maven project's classpath</dd>
 <dt>g:syntastic_java_javac_config_file_enabled (Default: 0)</dt>

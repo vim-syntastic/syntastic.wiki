@@ -26,8 +26,9 @@
 * Added [[reek|Ruby:---reek]] checker for Ruby (@mmozuras)
 * Added [[flow|JavaScript:---flow]] checker for JavaScript (@faceleg)
 * Added [[luacheck|Lua:---luacheck]] checker for Lua (@tbastos)
+* Added option for [[python|Python:---python]]: `g:syntastic_python_python_use_codec` (@delfick)
 * Removed the __avrgcc__ checker for Arduino (@lcd047)
-* Added option for `python`: `g:syntastic_python_python_use_codec` (@delfick)
+* Removed the `g:syntastic_java_javac_temp_dir option` from [[javac|Java:---javac]] (@lcd047)
 * Various bugs have been fixed.
 
 ## 3.5.0
