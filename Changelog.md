@@ -20,13 +20,14 @@
 * Added [[mdl|Markdown:---mdl]] style checker for Markdown (@eToThePiIPower)
 * Added [[igor|DocBook:---igor]] checker from DocBook SGML, nroff, and text (@lcd047)
 * Added [[rnv|RelaxNG:--rnv]] checker for Relax NG (@remko)
-* Added option for `closurecompiler` `g:syntastic_javascript_closurecompiler_script` (@bjpbakker)
+* Added option for `closurecompiler`: `g:syntastic_javascript_closurecompiler_script` (@bjpbakker)
 * Added [[bashate|Sh:---bashate]] checker for Bash scripts (@aswna)
 * Added [[prospector|Python:---prospector]] checker for Python projects (@lcd047)
 * Added [[reek|Ruby:---reek]] checker for Ruby (@mmozuras)
 * Added [[flow|JavaScript:---flow]] checker for JavaScript (@faceleg)
 * Added [[luacheck|Lua:---luacheck]] checker for Lua (@tbastos)
 * Removed the __avrgcc__ checker for Arduino (@lcd047)
+* Added option for `python`: `g:syntastic_python_python_use_codec` (@delfick)
 * Various bugs have been fixed.
 
 ## 3.5.0
