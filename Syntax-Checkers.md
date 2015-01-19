@@ -1,11 +1,11 @@
 Checkers that were supported by released versions of syntastic:
 
-* [[Checkers supported by syntastic v3.6.0|(v3.6.0)---Syntax-Checkers]]
-* [[Checkers supported by syntastic v3.5.0|(v3.5.0)---Syntax-Checkers]]
-* [[Checkers supported by syntastic v3.4.0|(v3.4.0)---Syntax-Checkers]]
-* [[Checkers supported by syntastic v3.3.0|(v3.3.0)---Syntax-Checkers]]
-* [[Checkers supported by syntastic v3.2.0|(v3.2.0)---Syntax-Checkers]]
-* [[Checkers supported by syntastic v3.1.0|(v3.1.0)---Syntax-Checkers]]
+* [[Checkers supported by syntastic 3.6.0|(v3.6.0)---Syntax-Checkers]]
+* [[Checkers supported by syntastic 3.5.0|(v3.5.0)---Syntax-Checkers]]
+* [[Checkers supported by syntastic 3.4.0|(v3.4.0)---Syntax-Checkers]]
+* [[Checkers supported by syntastic 3.3.0|(v3.3.0)---Syntax-Checkers]]
+* [[Checkers supported by syntastic 3.2.0|(v3.2.0)---Syntax-Checkers]]
+* [[Checkers supported by syntastic 3.1.0|(v3.1.0)---Syntax-Checkers]]
 
 The following checkers are currently supported by the development version of syntastic:
 
