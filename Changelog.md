@@ -1,4 +1,4 @@
-## Development version
+## 3.6.0
 
 ### Core changes
 
@@ -19,7 +19,7 @@
 * Added [[mypy|Python:---mypy]] static type checker for Python (@RussHewgill)
 * Added [[mdl|Markdown:---mdl]] style checker for Markdown (@eToThePiIPower)
 * Added [[igor|DocBook:---igor]] checker from DocBook SGML, nroff, and text (@lcd047)
-* Added [[rnv|RelaxNG:--rnv]] checker for Relax NG (@remko)
+* Added [[rnv|RelaxNG:---rnv]] checker for Relax NG (@remko)
 * Added option for `closurecompiler`: `g:syntastic_javascript_closurecompiler_script` (@bjpbakker)
 * Added [[bashate|Sh:---bashate]] checker for Bash scripts (@aswna)
 * Added [[prospector|Python:---prospector]] checker for Python projects (@lcd047)

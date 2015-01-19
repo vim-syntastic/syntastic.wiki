@@ -1,6 +1,7 @@
 ## Syntax Checkers
 
 * [[Development version|Syntax-Checkers]]
+* [[syntastic 3.6.0|(v3.6.0)---Syntax-Checkers]]
 * [[syntastic 3.5.0|(v3.5.0)---Syntax-Checkers]]
 * [[syntastic 3.4.0|(v3.4.0)---Syntax-Checkers]]
 * [[syntastic 3.3.0|(v3.3.0)---Syntax-Checkers]]

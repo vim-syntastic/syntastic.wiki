@@ -1,5 +1,6 @@
 Checkers that were supported by released versions of syntastic:
 
+* [[Checkers supported by syntastic v3.6.0|(v3.6.0)---Syntax-Checkers]]
 * [[Checkers supported by syntastic v3.5.0|(v3.5.0)---Syntax-Checkers]]
 * [[Checkers supported by syntastic v3.4.0|(v3.4.0)---Syntax-Checkers]]
 * [[Checkers supported by syntastic v3.3.0|(v3.3.0)---Syntax-Checkers]]
@@ -256,7 +257,7 @@ The following checkers are currently supported by the development version of syn
     * [[racket|Racket:---racket]]
 * __Relax NG:__
     <a name="rnc">
-    * [[rnv|RelaxNG:--rnv]]
+    * [[rnv|RelaxNG:---rnv]]
 * __reStructuredText:__
     <a name="rst">
     * [[rst2pseudoxml|reStructuredText:---rst2pseudoxml]]
