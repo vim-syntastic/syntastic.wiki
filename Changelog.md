@@ -1,3 +1,15 @@
+## Development version:
+
+### Core changes
+
+* Cleaner handling of checker versions
+* Various bugs have been fixed.
+
+### Syntax checker changes
+
+* Added [[xcrun|Swift:---xcrun]] checker for Swift (@tomfogg)
+* Various bugs have been fixed.
+
 ## 3.6.0
 
 ### Core changes
