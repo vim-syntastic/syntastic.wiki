@@ -1,4 +1,4 @@
-## Development version:
+## Development version
 
 ### Core changes
 
