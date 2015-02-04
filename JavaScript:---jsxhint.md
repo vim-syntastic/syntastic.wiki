@@ -50,6 +50,10 @@ other option is to leave __JSHint__'s tabstop alone, and change Vim's
 set tabstop=4
 ```
 
+## Alternative
+
+JSXHint will not show JSX-related errors in Syntastic, because failed JSX compiles will result in the uncompiled data being passed to JSHint. See [this issue](https://github.com/STRML/JSXHint/issues/45). To get around this, [Syntastic-React](https://github.com/jaxbot/syntastic-react) can be used as a replacement for JSXHint.
+
 [0]: http://jshint.com/
 [1]: http://jshint.com/docs/options/#indent
 [2]: http://jshint.com/docs/
