@@ -52,7 +52,10 @@ set tabstop=4
 
 ## Alternative
 
-JSXHint will not show JSX-related errors in Syntastic, because failed JSX compiles will result in the uncompiled data being passed to JSHint. See [this issue](https://github.com/STRML/JSXHint/issues/45). To get around this, [Syntastic-React](https://github.com/jaxbot/syntastic-react) can be used as a replacement for JSXHint.
+__JSXHint__ will not show JSX-related errors in Syntastic, because failed JSX
+compiles will result in the uncompiled data being passed to __JSHint__.  See
+[this issue][6].  To get around this, [Syntastic-React][7] can be used as a
+replacement for __JSXHint__.
 
 [0]: http://jshint.com/
 [1]: http://jshint.com/docs/options/#indent
@@ -60,3 +63,5 @@ JSXHint will not show JSX-related errors in Syntastic, because failed JSX compil
 [3]: http://facebook.github.io/react/docs/getting-started.html
 [4]: https://github.com/strml/jsxhint
 [5]: https://github.com/CondeNast/JSXHint
+[6]: https://github.com/STRML/JSXHint/issues/45
+[7]: https://github.com/jaxbot/syntastic-react
