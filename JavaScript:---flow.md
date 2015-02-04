@@ -5,8 +5,20 @@ See [the project's page][0] for details.
 
 ## Note
 
-Do read the [docs][1] to find out how to convince __flow__ to check your
-projects.  It won't work out of the box.
+To use flow with your projects, you must:
+
+- [Install it][flow-bin]
+- Configure your project
+```
+~$ flow init
+```
+- Configure syntastic
+```
+let g:syntastic_javascript_checkers=['flow']
+```
+
+Do read the [docs][1] to find out more.
 
 [0]: http://flowtype.org/
 [1]: http://flowtype.org/docs/existing.html
+[flow-bin]: https://github.com/sindresorhus/flow-bin
