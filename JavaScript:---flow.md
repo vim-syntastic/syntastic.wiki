@@ -7,18 +7,14 @@ See [the project's page][0] for details.
 
 To use flow with your projects, you must:
 
-- [Install it][flow-bin]
-- Configure your project
+- [Install it][1]
+- Configure your project:
+```sh
+cd /path/to/your/project
+flow init
 ```
-~$ flow init
-```
-- Configure syntastic
-```
-let g:syntastic_javascript_checkers=['flow']
-```
-
-Do read the [docs][1] to find out more.
+- Read the [docs][2] to find out more.  It won't work out of the box.
 
 [0]: http://flowtype.org/
-[1]: http://flowtype.org/docs/existing.html
-[flow-bin]: https://github.com/sindresorhus/flow-bin
+[1]: https://github.com/sindresorhus/flow-bin
+[2]: http://flowtype.org/docs/existing.html
