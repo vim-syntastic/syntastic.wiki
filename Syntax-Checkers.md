@@ -165,6 +165,7 @@ The following checkers are currently supported by the development version of syn
     * [[jsl|JavaScript:---jsl]]
     * [[jslint|JavaScript:---jslint]]
     * [[jsxhint|JavaScript:---jsxhint]]
+    * [[standard|JavaScript:---standard]]
 * __JSON:__
     <a name="json">
     * [[jsonlint|JSON:---jsonlint]]
