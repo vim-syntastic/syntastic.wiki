@@ -3,7 +3,7 @@ Maintainer:  Martin Grenfell <martin.grenfell@gmail.com>
 __JSLint__ is a code quality checker for JavaScript.
 See [the program's page][0] for details.
 
-## Note
+## Checker Options
 
 By default the checker calls `jslint` with these options:
 

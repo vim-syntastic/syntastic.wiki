@@ -1,20 +1,20 @@
 Maintainer:  Joshua Rahm <joshuarahm@gmail.com>
 
-Adds checking for assembly using gcc. The plugin supports both the AT&T and Intel dialects.
+Adds checking for assembly using __gcc__. The plugin supports both the AT&T and Intel dialects.
 
-## Options
+## Checker Options
 
-The plugin supports the options:
+The following options are supported:
 
-For extra options to pass to the assembler, set the variable
-`g:syntastic_asm_compiler_options`:
-```vim
-let g:syntastic_asm_compiler_options = '-mtune=native'
-```
 To be able to set the assembler, say in a cross compiler setup, you can
 set the variable `g:syntastic_asm_compiler`:
 ```vim
 let g:syntastic_asm_compiler = 'mipsel-linux-gcc'
+```
+For extra options to pass to the assembler, set the variable
+`g:syntastic_asm_compiler_options`:
+```vim
+let g:syntastic_asm_compiler_options = '-mtune=native'
 ```
 To manually specify the dialect to use for the checking, set the
 variable `g:syntastic_asm_dialect` to either `att` or `intel`. By

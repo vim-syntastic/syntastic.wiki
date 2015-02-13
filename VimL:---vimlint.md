@@ -5,7 +5,7 @@ Nakadaira's [vimlparser][0].  See [the project's page][1] for details.
 
 To install it you have to install both [vimlint][1] and [vimlparser][0].
 
-## Options
+## Checker Options
 
 The errors reported by __Vimlint__ are configurable by setting the variable
 `g:syntastic_vimlint_options` to a dictionary of error codes and level
