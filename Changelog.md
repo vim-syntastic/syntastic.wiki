@@ -9,6 +9,7 @@
 
 * Added [[xcrun|Swift:---xcrun]] checker for Swift (@tomfogg)
 * Added [[standard|JavaScript:---standard]] checker for JavaScript (@lcd047)
+* Disabled the [[xcrun|Swift:---xcrun]] checker by default, for [security reasons][5] (lcd047)
 * Various bugs have been fixed.
 
 ## 3.6.0
@@ -226,3 +227,4 @@ There have been almost 570 commits since version 2.3.0 so the changes are simply
 [2]: http://ncannasse.fr/projects/hss
 [3]: https://github.com/rust-lang/rust/
 [4]: https://github.com/scrooloose/syntastic/issues/1141
+[5]: https://github.com/scrooloose/syntastic/issues/1326
