@@ -8,7 +8,6 @@
 
 ### Syntax checker changes
 
-* Added [[xcrun|Swift:---xcrun]] checker for Swift (@tomfogg)
 * Added [[standard|JavaScript:---standard]] checker for JavaScript (@lcd047)
 * Disabled the [[xcrun|Swift:---xcrun]] checker by default, for [security reasons][5] (lcd047)
 * Various bugs have been fixed.
