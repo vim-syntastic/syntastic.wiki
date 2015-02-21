@@ -297,9 +297,6 @@ The following checkers are currently supported by the development version of syn
 * __Spec:__
     <a name="spec">
     * [[rpmlint|Spec:---rpmlint]]
-* __Swift:__
-    <a name="swift">
-    * [[xcrun|Swift:---xcrun]]
 * __Tcl:__
     <a name="tcl">
     * [[nagelfar|Tcl:---nagelfar]]
