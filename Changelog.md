@@ -9,6 +9,7 @@
 ### Syntax checker changes
 
 * Added [[standard|JavaScript:---standard]] checker for JavaScript (@lcd047)
+* Added [[smlnj|SML:---smlnj]] checker for Standard ML '97 (@lcd047)
 * Disabled the [[xcrun|Swift:---xcrun]] checker by default, for [security reasons][5] (lcd047)
 * Various bugs have been fixed.
 

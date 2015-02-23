@@ -294,6 +294,9 @@ The following checkers are currently supported by the development version of syn
 * __Slim:__
     <a name="slim">
     * [[slimrb|Slim:---slimrb]]
+* __SML:__
+    <a name="sml">
+    * [[smlnj|SML:---smlnj]]
 * __Spec:__
     <a name="spec">
     * [[rpmlint|Spec:---rpmlint]]
