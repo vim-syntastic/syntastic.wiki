@@ -334,6 +334,7 @@ The following checkers are currently supported by the development version of syn
 * __VimL:__
     <a name="vim">
     * [[vimlint|VimL:---vimlint]][\*](#nomakeprgbuild)
+    * [[vint|VimL:---vint]]
 * __xHTML:__
     <a name="xhtml">
     * [[jshint|xHTML:---jshint]]
