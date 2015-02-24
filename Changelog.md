@@ -11,6 +11,7 @@
 * Added [[standard|JavaScript:---standard]] checker for JavaScript (@lcd047)
 * Added [[smlnj|SML:---smlnj]] checker for Standard ML '97 (@lcd047)
 * Added [[vint|VimL:---vint]] checker for VimL (@lcd047)
+* Added [[snowcrash|API---Blueprint:---snowcrash]] checker for API Blueprint (@lcd047)
 * Various bugs have been fixed.
 
 ## 3.6.0
