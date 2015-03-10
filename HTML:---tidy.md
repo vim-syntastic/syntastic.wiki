@@ -8,7 +8,10 @@ instructions.
 
 If you need to check HTML5 sources, you might consider installing [HTML Tidy
 for HTML5][1] instead.  It's a fork of [HTML Tidy][0], and it can be used without
-changes by syntastic.  Just point `g:syntastic_html_tidy_exec` to it.
+changes by syntastic.  Just point `g:syntastic_html_tidy_exec` to it:
+```vim
+let g:syntastic_html_tidy_exec = 'tidy5'
+```
 
 ## Checker options
 
@@ -36,4 +39,4 @@ case-sensitive, and are matched as substrings (not regular expressions)
 against the error messages.
 
 [0]: http://tidy.sourceforge.net/
-[1]: http://w3c.github.io/tidy-html5/
+[1]: http://www.htacg.org/tidy-html5/
