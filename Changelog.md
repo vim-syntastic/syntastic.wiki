@@ -4,6 +4,7 @@
 
 * Cleaner handling of checker versions
 * Allow user to re-define `g:syntastic_<filetype>_<checker>_exec` if the checker has already been used (@lcd047)
+* New option `g:syntastic_shell` (@lcd047)
 * Various bugs have been fixed.
 
 ### Syntax checker changes
