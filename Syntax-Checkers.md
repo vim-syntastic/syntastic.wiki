@@ -199,6 +199,9 @@ The following checkers are currently supported by the development version of syn
 * __MATLAB:__
     <a name="matlab">
     * [[mlint|MATLAB:---mlint]]
+* __Mercury:__
+    <a name="mercury">
+    * [[mmc|Mercury:---mmc]]
 * __NASM:__
     <a name="nasm">
     * [[nasm|NASM:---nasm]]
