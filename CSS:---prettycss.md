@@ -9,6 +9,7 @@ npm install -g PrettyCSS
 ```
 
 For more details see:
+
 * [PrettyCSS Demo][0]
 * [The project's page at GitHub][1]
 

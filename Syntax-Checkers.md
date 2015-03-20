@@ -10,31 +10,31 @@ Checkers that were supported by released versions of syntastic:
 The following checkers are currently supported by the development version of syntastic:
 
 * __ActionScript:__
-    <a name="actionscript">
+    <a name="actionscript"></a>
     * [[mxmlc|ActionScript:---mxmlc]]
 * __Ada:__
-    <a name="ada">
+    <a name="ada"></a>
     * [[gcc|Ada:---gcc]][\*](#nomakeprgbuild)
 * __API Blueprint:__
-    <a name="apiblueprint">
+    <a name="apiblueprint"></a>
     * [[snowcrash|API---Blueprint:---snowcrash]]
 * __AppleScript:__
-    <a name="applescript">
+    <a name="applescript"></a>
     * [[osacompile|AppleScript:---osacompile]]
 * __AsciiDoc:__
-    <a name="asciidoc">
+    <a name="asciidoc"></a>
     * [[asciidoc|AsciiDoc:---asciidoc]]
 * __ASM:__
-    <a name="asm">
+    <a name="asm"></a>
     * [[gcc|ASM:---gcc]][\*](#nomakeprgbuild)
 * __BEMHTML:__
-    <a name="bemhtml">
+    <a name="bemhtml"></a>
     * [[bemhtmllint|BEMHTML:---bemhtmllint]]
 * __Bro:__
-    <a name="bro">
+    <a name="bro"></a>
     * [[bro|Bro:---bro]]
 * __C:__
-    <a name="c">
+    <a name="c"></a>
     * [[avrgcc|C:---avrgcc]]
     * [[checkpatch|C:---checkpatch]]
     * [[clang_check|C:---clang_check]]
@@ -47,7 +47,7 @@ The following checkers are currently supported by the development version of syn
     * [[sparse|C:---sparse]]
     * [[splint|C:---splint]]
 * __C++:__
-    <a name="cpp">
+    <a name="cpp"></a>
     * [[clang_check|C++:---clang_check]]
     * [[clang_tidy|C++:---clang_tidy]]
     * [[cppcheck|C++:---cppcheck]]
@@ -56,109 +56,109 @@ The following checkers are currently supported by the development version of syn
     * [[oclint|C++:---oclint]]
     * [[pc_lint|C++:---pc_lint]]
 * __C#:__
-    <a name="cs">
+    <a name="cs"></a>
     * [[mcs|C#:---mcs]]
 * __Cabal:__
-    <a name="cabal">
+    <a name="cabal"></a>
     * [[cabal|Cabal:---cabal]][\*](#nomakeprgbuild)
 * __CoffeeScript:__
-    <a name="coffee">
+    <a name="coffee"></a>
     * [[coffee|CoffeeScript:---coffee]]
     * [[coffeelint|CoffeeScript:---coffeelint]]
 * __Chef:__
-    <a name="chef">
+    <a name="chef"></a>
     * [[foodcritic|Chef:---foodcritic]]
 * __COBOL:__
-    <a name="cobol">
+    <a name="cobol"></a>
     * [[cobc|COBOL:---cobc]][\*](#nomakeprgbuild)
 * __Coco:__
-    <a name="co">
+    <a name="co"></a>
     * [[coco|Coco:---coco]]
 * __Coq:__
-    <a name="coq">
+    <a name="coq"></a>
     * [[coqtop|Coq:---coqtop]]
 * __CSS:__
-    <a name="css">
+    <a name="css"></a>
     * [[csslint|CSS:---csslint]]
     * [[phpcs|CSS:---phpcs]]
     * [[prettycss|CSS:---prettycss]]
     * [[recess|CSS:---recess]]
 * __Cucumber:__
-    <a name="cucumber">
+    <a name="cucumber"></a>
     * [[cucumber|Cucumber:---cucumber]]
 * __CUDA:__
-    <a name="cuda">
+    <a name="cuda"></a>
     * [[nvcc|CUDA:---nvcc]][\*](#nomakeprgbuild)
 * __D:__
-    <a name="d">
+    <a name="d"></a>
     * [[dmd|D:---dmd]][\*](#nomakeprgbuild)
 * __Dart:__
-    <a name="dart">
+    <a name="dart"></a>
     * [[dartanalyzer|Dart:---dartanalyzer]]
 * __DocBook:__
-    <a name="docbk">
+    <a name="docbk"></a>
     * [[igor|DocBook:---igor]]
     * [[xmllint|DocBook:---xmllint]]
 * __Dust:__
-    <a name="dustjs">
+    <a name="dustjs"></a>
     * [[swiffer|Dust:---swiffer]]
 * __Elixir:__
-    <a name="elixir">
+    <a name="elixir"></a>
     * [[elixir|Elixir:---elixir]]
 * __Erlang:__
-    <a name="erlang">
+    <a name="erlang"></a>
     * [[escript|Erlang:---escript]]
     * [[syntaxerl|Erlang:---syntaxerl]]
 * __eRuby:__
-    <a name="eruby">
+    <a name="eruby"></a>
     * [[ruby|eRuby:---ruby]][\*](#nomakeprgbuild)
 * __Fortran:__
-    <a name="fortran">
+    <a name="fortran"></a>
     * [[gfortran|Fortran:---gfortran]][\*](#nomakeprgbuild)
 * __Gentoo Metadata:__
-    <a name="gentoo">
+    <a name="gentoo"></a>
     * [[xmllint|Gentoo---Metadata:---xmllint]]
 * __GLSL__
-    <a name="glsl">
+    <a name="glsl"></a>
     * [[cgc|GLSL:---cgc]]
 * __Go:__
-    <a name="go">
+    <a name="go"></a>
     * [[go|Go:---go]]
     * [[gofmt|Go:---gofmt]]
     * [[golint|Go:---golint]]
     * [[gotype|Go:---gotype]][\*](#nomakeprgbuild)
     * [[govet|Go:---govet]][\*](#nomakeprgbuild)
 * __Haml:__
-    <a name="haml">
+    <a name="haml"></a>
     * [[haml|Haml:---haml]]
     * [[haml_lint|Haml:---haml_lint]]
 * __Handlebars:__
-    <a name="handlebars">
+    <a name="handlebars"></a>
     * [[handlebars|Handlebars:---handlebars]]
 * __Haskell:__
-    <a name="haskell">
+    <a name="haskell"></a>
     * [[ghc-mod|Haskell:---ghc-mod]]
     * [[hdevtools|Haskell:---hdevtools]]
     * [[hlint|Haskell:---hlint]]
     * [[scan|Haskell:---scan]]
 * __Haxe:__
-    <a name="haxe">
+    <a name="haxe"></a>
     * [[haxe|Haxe:---haxe]]
 * __HSS:__
-    <a name="hss">
+    <a name="hss"></a>
     * [[hss|HSS:---hss]]
 * __HTML:__
-    <a name="html">
+    <a name="html"></a>
     * [[jshint|HTML:---jshint]]
     * [[tidy|HTML:---tidy]]
     * [[validator|HTML:---validator]][\*](#nomakeprgbuild)
     * [[w3|HTML:---w3]][\*](#nomakeprgbuild)
 * __Java:__
-    <a name="java">
+    <a name="java"></a>
     * [[checkstyle|Java:---checkstyle]]
     * [[javac|Java:---javac]]
 * __JavaScript:__
-    <a name="javascript">
+    <a name="javascript"></a>
     * [[closurecompiler|JavaScript:---closurecompiler]]
     * [[eslint|JavaScript:---eslint]]
     * [[flow|JavaScript:---flow]]
@@ -170,79 +170,79 @@ The following checkers are currently supported by the development version of syn
     * [[jsxhint|JavaScript:---jsxhint]]
     * [[standard|JavaScript:---standard]]
 * __JSON:__
-    <a name="json">
+    <a name="json"></a>
     * [[jsonlint|JSON:---jsonlint]]
     * [[jsonval|JSON:---jsonval]]
 * __LESS:__
-    <a name="less">
+    <a name="less"></a>
     * [[lessc|LESS:---lessc]]
     * [[recess|LESS:---recess]]
 * __Lex:__
-    <a name="lex">
+    <a name="lex"></a>
     * [[flex|Lex:---flex]]
 * __Limbo__
-    <a name="limbo">
+    <a name="limbo"></a>
     * [[limbo|Limbo:---limbo]]
 * __LISP:__
-    <a name="lisp">
+    <a name="lisp"></a>
     * [[clisp|LISP:---clisp]]
 * __LLVM:__
-    <a name="llvm">
+    <a name="llvm"></a>
     * [[llvm|LLVM:---llvm]]
 * __Lua:__
-    <a name="lua">
+    <a name="lua"></a>
     * [[luac|Lua:---luac]]
     * [[luacheck|Lua:---luacheck]]
 * __Markdown:__
-    <a name="markdown">
+    <a name="markdown"></a>
     * [[mdl|Markdown:---mdl]]
 * __MATLAB:__
-    <a name="matlab">
+    <a name="matlab"></a>
     * [[mlint|MATLAB:---mlint]]
 * __Mercury:__
-    <a name="mercury">
+    <a name="mercury"></a>
     * [[mmc|Mercury:---mmc]]
 * __NASM:__
-    <a name="nasm">
+    <a name="nasm"></a>
     * [[nasm|NASM:---nasm]]
 * __nroff:__
-    <a name="nroff">
+    <a name="nroff"></a>
     * [[igor|nroff:---igor]]
     * [[mandoc|nroff:---mandoc]]
 * __Objective-C:__
-    <a name="objc">
+    <a name="objc"></a>
     * [[gcc|Objective-C:---gcc]][\*](#nomakeprgbuild) (GCC and Clang)
     * [[oclint|Objective-C:---oclint]]
 * __Objective-C++:__
-    <a name="objcpp">
+    <a name="objcpp"></a>
     * [[gcc|Objective-C++:---gcc]][\*](#nomakeprgbuild) (GCC and Clang)
     * [[oclint|Objective-C++:---oclint]]
 * __OCaml:__
-    <a name="ocaml">
+    <a name="ocaml"></a>
     * [[camlp4o|OCaml:---camlp4o]][\*](#nomakeprgbuild)
 * __Perl:__
-    <a name="perl">
+    <a name="perl"></a>
     * [[perl|Perl:---perl]]
     * [[perlcritic|Perl:---perlcritic]]
     * [[podchecker|Perl:---podchecker]]
 * __PHP:__
-    <a name="php">
+    <a name="php"></a>
     * [[php|PHP:---php]]
     * [[phpcs|PHP:---phpcs]]
     * [[phplint|PHP:---phplint]]
     * [[phpmd|PHP:---phpmd]]
 * __PO:__
-    <a name="po">
+    <a name="po"></a>
     * [[msgfmt|PO:---msgfmt]]
 * __POD:__
-    <a name="pod">
+    <a name="pod"></a>
     * [[podchecker|POD:---podchecker]]
 * __Puppet:__
-    <a name="puppet">
+    <a name="puppet"></a>
     * [[puppet|Puppet:---puppet]]
     * [[puppetlint|Puppet:---puppetlint]]
 * __Python:__
-    <a name="python">
+    <a name="python"></a>
     * [[flake8|Python:---flake8]]
     * [[frosted|Python:---frosted]]
     * [[mypy|Python:---mypy]]
@@ -255,22 +255,22 @@ The following checkers are currently supported by the development version of syn
     * [[pylint|Python:---pylint]]
     * [[python|Python:---python]]
 * __R:__
-    <a name="r">
+    <a name="r"></a>
     * [[lint|R:---lint]][\*](#nomakeprgbuild)
     * [[svtools|R:---svtools]][\*](#nomakeprgbuild)
 * __Racket:__
-    <a name="racket">
+    <a name="racket"></a>
     * [[code-ayatollah|Racket:---code-ayatollah]]
     * [[racket|Racket:---racket]]
 * __Relax NG:__
-    <a name="rnc">
+    <a name="rnc"></a>
     * [[rnv|RelaxNG:---rnv]]
 * __reStructuredText:__
-    <a name="rst">
+    <a name="rst"></a>
     * [[rst2pseudoxml|reStructuredText:---rst2pseudoxml]]
     * [[rstcheck|reStructuredText:---rstcheck]]
 * __Ruby:__
-    <a name="ruby">
+    <a name="ruby"></a>
     * [[jruby|Ruby:---jruby]]
     * [[macruby|Ruby:---macruby]]
     * [[mri|Ruby:---mri]]
@@ -278,100 +278,100 @@ The following checkers are currently supported by the development version of syn
     * [[rubocop|Ruby:---rubocop]]
     * [[rubylint|Ruby:---rubylint]]
 * __SASS:__
-    <a name="sass">
+    <a name="sass"></a>
     * [[sass|SASS:---sass]]
     * [[sassc|SASS:---sassc]]
 * __Scala:__
-    <a name="scala">
+    <a name="scala"></a>
     * [[fsc|Scala:---fsc]]
     * [[scalac|Scala:---scalac]]
     * [[scalastyle|Scala:---scalastyle]]
 * __SCSS:__
-    <a name="scss">
+    <a name="scss"></a>
     * [[sass|SCSS:---sass]]
     * [[sassc|SCSS:---sassc]]
     * [[scss_lint|SCSS:---scss_lint]]
 * __Sh:__
-    <a name="sh">
+    <a name="sh"></a>
     * [[bashate|Sh:---bashate]]
     * [[checkbashisms|Sh:---checkbashisms]]
     * [[sh|Sh:---sh]]
     * [[shellcheck|Sh:---shellcheck]]
 * __Slim:__
-    <a name="slim">
+    <a name="slim"></a>
     * [[slimrb|Slim:---slimrb]]
 * __SML:__
-    <a name="sml">
+    <a name="sml"></a>
     * [[smlnj|SML:---smlnj]]
 * __Spec:__
-    <a name="spec">
+    <a name="spec"></a>
     * [[rpmlint|Spec:---rpmlint]]
 * __Tcl:__
-    <a name="tcl">
+    <a name="tcl"></a>
     * [[nagelfar|Tcl:---nagelfar]]
 * __TeX:__
-    <a name="tex">
+    <a name="tex"></a>
     * [[chktex|TeX:---chktex]]
     * [[lacheck|TeX:---lacheck]]
 * __Texinfo:__
-    <a name="texinfo">
+    <a name="texinfo"></a>
     * [[makeinfo|Texinfo:---makeinfo]]
 * __Text:__
-    <a name="text">
+    <a name="text"></a>
     * [[atdtool|Text:---atdtool]]
     * [[igor|Text:---igor]]
     * [[language_check|Text:---language_check]]
 * __Twig:__
-    <a name="twig">
+    <a name="twig"></a>
     * [[twiglint|Twig:---twiglint]]
 * __TypeScript:__
-    <a name="typescript">
+    <a name="typescript"></a>
     * [[tsc|TypeScript:---tsc]]
     * [[tslint|TypeScript:---tslint]]
 * __Vala:__
-    <a name="vala">
+    <a name="vala"></a>
     * [[valac|Vala:---valac]]
 * __Verilog:__
-    <a name="verilog">
+    <a name="verilog"></a>
     * [[verilator|Verilog:---verilator]][\*](#nomakeprgbuild)
 * __VHDL:__
-    <a name="vhdl">
+    <a name="vhdl"></a>
     * [[ghdl|VHDL:---ghdl]]
 * __VimL:__
-    <a name="vim">
+    <a name="vim"></a>
     * [[vimlint|VimL:---vimlint]][\*](#nomakeprgbuild)
     * [[vint|VimL:---vint]]
 * __xHTML:__
-    <a name="xhtml">
+    <a name="xhtml"></a>
     * [[jshint|xHTML:---jshint]]
     * [[tidy|xHTML:---tidy]]
 * __XML:__
-    <a name="xml">
+    <a name="xml"></a>
     * [[plutil|XML:---plutil]]
     * [[xmllint|XML:---xmllint]]
 * __XSLT:__
-    <a name="xslt">
+    <a name="xslt"></a>
     * [[xmllint|XSLT:---xmllint]]
 * __YACC:__
-    <a name="yacc">
+    <a name="yacc"></a>
     * [[bison|YACC:---bison]]
 * __YAML:__
-    <a name="yaml">
+    <a name="yaml"></a>
     * [[jsyaml|YAML:---jsyaml]]
     * [[yamlxs|YAML:---yamlxs]]
 * __Z80:__
-    <a name="z80">
+    <a name="z80"></a>
     * [[z80syntaxchecker|Z80:---z80syntaxchecker]]
 * __Zope Page Templates:__
-    <a name="zpt">
+    <a name="zpt"></a>
     * [[zptlint|Zope---Page---Templates:---zptlint]]
 * __Zsh:__
-    <a name="zsh">
+    <a name="zsh"></a>
     * [[zsh|Zsh:---zsh]]
 
 - - -
 
-<a name="nomakeprgbuild">
+<a name="nomakeprgbuild"></a>
 
 __\*__ This checker doesn't use the `makeprgBuild()` function, and thus it
 can't be configured with the usual `g:syntastic_<filetype>_<checker>_<option>`
