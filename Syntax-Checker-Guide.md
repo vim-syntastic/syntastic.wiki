@@ -33,7 +33,7 @@ We will use a (slightly modified) version of the ruby/mri checker as an
 example:
 
 ```vim
-if exists("g:loaded_syntastic_ruby_mri_checker")
+if exists('g:loaded_syntastic_ruby_mri_checker')
     finish
 endif
 let g:loaded_syntastic_ruby_mri_checker = 1
