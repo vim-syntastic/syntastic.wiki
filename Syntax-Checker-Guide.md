@@ -291,19 +291,19 @@ values read from user variables, as described above.
 
 ## 4\. Final steps
 
-If your new checker handles a filetype previously unknown to
-syntastic, you should also add it to `s:defaultCheckers` in
-`plugin/syntastic/registry.vim`.  If you don't, syntastic won't suggest
-the new filetype in command completions.
+If your new checker handles a filetype previously unknown to syntastic, you
+should also add it to `s:defaultCheckers` in `plugin/syntastic/registry.vim`.
+If you don't, syntastic won't suggest the new filetype in command completions.
 
-Last but not least, write a short description of the checker for the
-[wiki][1], and include it in your pull request.  Don't update the wiki before
-your changes are merged though.
+Last but not least, write a short description of the checker and include it in
+the message announcing your pull request (this information will eventually be
+added to the [wiki][1]).  If your checker has non-standard options, or if it
+needs special installation steps, a non-obvious workflow, special Vim options,
+etc., make sure to document those too.  Please avoid duplicating information
+that can be easily found in the checker's official manual though.
 
-If your checker has non-standard options, or if it needs special installation
-steps, or a special Vim configuration, make sure to document those too, but
-please avoid duplicating information that can be easily found in the checker's
-official manual.
+Also please avoid updating the [wiki][1] before your pull request is actually
+merged.
 
 <a name="duplicates"></a>
 
