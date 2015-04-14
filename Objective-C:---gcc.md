@@ -2,6 +2,8 @@ Maintainer:  Gregor Uhlenheuer <kongo2002@gmail.com>
 
 ## Checker options
 
+The following options are supported:
+
 In order to check header files add this to your .vimrc:
 (this usually creates a .gch file in your source directory)
 ```vim
@@ -19,12 +21,14 @@ let g:syntastic_objc_no_default_include_dirs = 1
 ```
 To enable header files being re-checked on every file write add the following
 line to your .vimrc. Otherwise the header files are checked only one time on
-initially loading the file.  In order to force syntastic to refresh the header
-includes simply unlet `b:syntastic_objc_includes`. Then the header files are
-being re-checked on the next file write.
+initially loading the file.
 ```vim
 let g:syntastic_objc_auto_refresh_includes = 1
 ```
+In order to force syntastic to refresh the header includes simply unlet
+`b:syntastic_objc_includes`. Then the header files are being re-checked on the
+next file write.
+
 Alternatively you can set the buffer local variable `b:syntastic_objc_cflags`.
 If this variable is set for the current buffer no search for additional
 libraries is done. I.e. set the variable like this:
