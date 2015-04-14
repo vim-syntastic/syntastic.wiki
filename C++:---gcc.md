@@ -4,70 +4,38 @@ Maintainer:  Gregor Uhlenheuer <kongo2002@gmail.com>
 
 The following options are supported:
 
-In order to check header files add this to your .vimrc:
-```vim
-let g:syntastic_cpp_check_header = 1
-```
-To disable the search of included header files after special
-libraries like gtk and glib add this line to your .vimrc:
-```vim
-let g:syntastic_cpp_no_include_search = 1
-```
-To disable the include of the default include dirs (such as /usr/include)
-add this line to your .vimrc:
-```vim
-let g:syntastic_cpp_no_default_include_dirs = 1
-```
-To enable header files being re-checked on every file write add the
-following line to your .vimrc. Otherwise the header files are checked only
-one time on initially loading the file.
-```vim
-let g:syntastic_cpp_auto_refresh_includes = 1
-```
-In order to force syntastic to refresh the header includes simply
-unlet `b:syntastic_cpp_includes`. Then the header files are being re-checked
-on the next file write.
+<dl>
+<dt>g:syntastic_cpp_compiler (string; default: 'g++', or 'clang++' if GCC is not found)</dt>
+<dd>Compiler executable.</dd>
+<dt>g:syntastic_cpp_errorformat (string; default: unset)</dt>
+<dd>Override for the default <code>errorformat</code>.</dd>
+<dt>g:syntastic_cpp_remove_include_errors (boolean; default: 0)</dt>
+<dd>By default, errors in files included from the file being checked are shown.  Set this variable to 1 to remove messages about errors in included files.  Please note that this means syntastic will silently abort checks if there is are fatal errors in one of the included file.</dd>
+<dt>g:syntastic_cpp_compiler_options (string; default: unset)</dt>
+<dd>Compilation flags (such as defines or include directories) to be passed to the checker.</dd>
+<dt>g:syntastic_cpp_config_file (string; default: '.syntastic_cpp_config')</dt>
+<dd>File containing additional compilation flags to be passed to the checker, [[one option per line|Configuration-Files]].</dd>
+<dt>g:syntastic_cpp_include_dirs (array of strings; default: [])</dt>
+<dd>Include directories to be passed to the checker, in addition to the above compilation flags.  You can set this to something like <code>['includes', 'headers']</code>, and the corresponding <code>-Iincludes -Iheaders</code> will be added to the compilation flags.</dd>
+<dt>g:syntastic_cpp_no_default_include_dirs (boolean; default: 0)</dt>
+<dd>By default syntastic adds a number of common include directories to the compilation flags, namely <code>-I. -I.. -Iinclude -Iincludes -I../include -I../includes</code>.  You can disable this behaviour by setting the above variable to 1.</dd>
+<dt>g:syntastic_cpp_no_include_search (boolean; default: 0)</dt>
+<dd>By default syntastic looks at the first 100 lines of the file being checked, and tries to determine if it needs to include headers for some common libraries, such as glib or gtk.  It then tries to add the corresponding include directories to the compilation flags.  You can disable this behaviour by setting the above variable to 1.</dd>
+<dt>g:syntastic_cpp_auto_refresh_includes (boolean; default: 0)</dt>
+<dd>Used only if <code>g:syntastic_cpp_no_include_search</code> is set to a false value.  By default syntastic searches for common libraries only the first time the current file is checked.  Setting the above variable to 1 instructs syntastic to refresh the list of common libraries every time the current file is checked.  You can also force a refresh even when the above variable is 0, by <code>unlet</code>-ing the buffer variable <code>b:syntastic_cpp_includes</code>.</dd>
+<dt>b:syntastic_c_cflags (string; default: unset)</dt>
+<dd>Buffer-local variable.  When set, no search for common libraries is performed, and the contents of the variable are added to the compilation flags.</dd>
+<dt>g:syntastic_cpp_check_header (boolean; default: 0)</dt>
+<dd>If the current file is a header (namely if its extension is <code>h</code>, <code>hpp</code>, or <code>hh</code>), all checks are silently skipped.  You can force syntastic to check header files by setting the above variable to 1.</dd>
+</dl>
+
+The following options are supported:
 
 Alternatively you can set the buffer local variable `b:syntastic_cpp_cflags`.
 If this variable is set for the current buffer no search for additional
 libraries is done. I.e. set the variable like this:
 ```vim
 let b:syntastic_cpp_cflags = '-I/usr/include/libsoup-2.4'
-```
-In order to add some custom include directories that should be added to the
-gcc command line you can add those to the global variable
-`g:syntastic_cpp_include_dirs`. This list can be used like this:
-```vim
-let g:syntastic_cpp_include_dirs = [ 'includes', 'headers' ]
-```
-Moreover it is possible to add additional compiler options to the syntax
-checking execution via the variable `g:syntastic_cpp_compiler_options`:
-```vim
-let g:syntastic_cpp_compiler_options = '-std=c++0x'
-```
-Additionally the setting `g:syntastic_cpp_config_file` allows you to
-define a file that contains additional compiler arguments like include
-directories or CFLAGS. The file is expected to contain
-[[one option per line|Configuration-Files]]. If no filename is given,
-it defaults to `.syntastic_cpp_config`:
-```vim
-let g:syntastic_cpp_config_file = '.config'
-```
-Using the global variable `g:syntastic_cpp_remove_include_errors` you can
-specify whether errors of files included via the
-`g:syntastic_cpp_include_dirs` setting are removed from the result set:
-```vim
-let g:syntastic_cpp_remove_include_errors = 1
-```
-Use the variable `g:syntastic_cpp_errorformat` to override the default error
-format:
-```vim
-let g:syntastic_cpp_errorformat = '%f:%l:%c: %trror: %m'
-```
-Set your compiler executable with e.g. (defaults to `g++`, or `clang++`
-if `g++` is not found)
-```vim
-let g:syntastic_cpp_compiler = 'clang++'
 ```
 
 ## Note

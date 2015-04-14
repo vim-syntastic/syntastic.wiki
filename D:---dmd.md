@@ -2,68 +2,24 @@ Maintainer:  Alfredo Di Napoli <alfredo.dinapoli@gmail.com>
 
 ## Checker options
 
-In order to check header files add this to your .vimrc:
-```vim
-let g:syntastic_d_check_header = 1
-```
-To disable the search of included header files after special
-libraries like gtk and glib add this line to your .vimrc:
-```vim
-let g:syntastic_d_no_include_search = 1
-```
-To disable the include of the default include dirs (such as /usr/include)
-add this line to your .vimrc:
-```vim
-let g:syntastic_d_no_default_include_dirs = 1
-```
-To enable header files being re-checked on every file write add the following
-line to your .vimrc. Otherwise the header files are checked only one time on
-initially loading the file.  In order to force syntastic to refresh the header
-includes simply unlet `g:syntastic_d_includes`. Then the header files are
-being re-checked on the next file write.
-```vim
-let g:syntastic_d_auto_refresh_includes = 1
-```
-Alternatively you can set the buffer local variable `b:syntastic_d_cflags`.
-If this variable is set for the current buffer no search for additional
-libraries is done. I.e. set the variable like this:
-```vim
-let b:syntastic_d_cflags = '-I/usr/include/libsoup-2.4'
-```
-In order to add some custom include directories that should be added to the
-dmd command line you can add those to the global variable
-`g:syntastic_d_include_dirs`. This list can be used like this:
-```vim
-let g:syntastic_d_include_dirs = [ 'includes', 'headers' ]
-```
-Moreover it is possible to add additional compiler options to the syntax
-checking execution via the variable `g:syntastic_d_compiler_options`:
-```vim
-let g:syntastic_d_compiler_options = '-std=c++0x'
-```
-Additionally the setting `g:syntastic_d_config_file` allows you to
-define a file that contains additional compiler arguments like include
-directories or CFLAGS. The file is expected to contain
-[[one option per line|Configuration-Files]]. If none is given the
-filename defaults to `.syntastic_d_config`:
-```vim
-let g:syntastic_d_config_file = '.config'
-```
-Using the global variable `g:syntastic_d_remove_include_errors` you can
-specify whether errors of files included via the
-`g:syntastic_d_include_dirs` setting are removed from the result set:
-```vim
-let g:syntastic_d_remove_include_errors = 1
-```
-Use the variable `g:syntastic_d_errorformat` to override the default error
-format:
-```vim
-let g:syntastic_d_errorformat = '%f:%l:%c: %trror: %m'
-```
-Set your compiler executable with e.g. (defaults to dmd)
-```vim
-let g:syntastic_d_compiler = 'clang++'
-```
+The following options are supported:
+
+<dl>
+<dt>g:syntastic_d_compiler (string; default: 'dmd')</dt>
+<dd>Compiler executable.</dd>
+<dt>g:syntastic_d_errorformat (string; default: unset)</dt>
+<dd>Override for the default <code>errorformat</code>.</dd>
+<dt>g:syntastic_d_remove_include_errors (boolean; default: 0)</dt>
+<dd>By default, errors in files included from the file being checked are shown.  Set this variable to 1 to remove messages about errors in included files.  Please note that this means syntastic will silently abort checks if there is are fatal errors in one of the included file.</dd>
+<dt>g:syntastic_d_compiler_options (string; default: unset)</dt>
+<dd>Compilation flags (such as defines or include directories) to be passed to the checker.</dd>
+<dt>g:syntastic_d_config_file (string; default: '.syntastic_d_config')</dt>
+<dd>File containing additional compilation flags to be passed to the checker, [[one option per line|Configuration-Files]].</dd>
+<dt>g:syntastic_d_include_dirs (array of strings; default: inferred from <code>.dub/packages</code>)</dt>
+<dd>Include directories to be passed to the checker, in addition to the above compilation flags.  You can set this to something like <code>['includes', 'headers']</code>, and the corresponding <code>-Iincludes -Iheaders</code> will be added to the compilation flags.</dd>
+<dt>g:syntastic_d_check_header (boolean; default: 0)</dt>
+<dd>If the current file is a header (namely if its extension is <code>di</code>), all checks are silently skipped.  You can force syntastic to check header files by setting the above variable to 1.</dd>
+</dl>
 
 ## Note
 
