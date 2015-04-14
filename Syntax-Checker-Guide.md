@@ -297,8 +297,13 @@ syntastic, you should also add it to `s:defaultCheckers` in
 the new filetype in command completions.
 
 Last but not least, write a short description of the checker for the
-[wiki][1], and include it in your pull request. If your checker has
-non-standard options, make sure to document them too.
+[wiki][1], and include it in your pull request.  Don't update the wiki before
+your changes are merged though.
+
+If your checker has non-standard options, or if it needs special installation
+steps, or a special Vim configuration, make sure to document those too, but
+please avoid duplicating information that can be easily found in the checker's
+official manual.
 
 <a name="duplicates"></a>
 
