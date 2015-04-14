@@ -10,7 +10,7 @@ The following options are supported:
 <dt>g:syntastic_d_errorformat (string; default: unset)</dt>
 <dd>Override for the default <code>errorformat</code>.</dd>
 <dt>g:syntastic_d_remove_include_errors (boolean; default: 0)</dt>
-<dd>By default, errors in files included from the file being checked are shown.  Set this variable to 1 to remove messages about errors in included files.  Please note that this means syntastic will silently abort checks if there is are fatal errors in one of the included file.</dd>
+<dd>By default, errors in files included from the file being checked are shown.  Set this variable to 1 to remove messages about errors in included files.  Please note that this means syntastic will silently abort checks if there is are fatal errors in one of the included files.</dd>
 <dt>g:syntastic_d_compiler_options (string; default: unset)</dt>
 <dd>Compilation flags (such as defines or include directories) to be passed to the checker.</dd>
 <dt>g:syntastic_d_config_file (string; default: '.syntastic_d_config')</dt>
