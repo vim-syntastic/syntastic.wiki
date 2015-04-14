@@ -153,7 +153,6 @@ The following checkers are currently supported by the development version of syn
     * [[tidy|HTML:---tidy]]
     * [[validator|HTML:---validator]][\*](#nomakeprgbuild)
     * [[w3|HTML:---w3]][\*](#nomakeprgbuild)
-    * [[htmlhint|HTML:---htmlhint]]
 * __Java:__
     <a name="java"></a>
     * [[checkstyle|Java:---checkstyle]]
