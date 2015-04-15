@@ -9,7 +9,7 @@ The following options are supported:
 
 <dl>
 <dt>g:syntastic_fortran_compiler (string; default: 'gfortran')</dt>
-<dd>Compiler executable.  Set this to either <code>'gfortran'</code> (to use [GNU Fortran][0]), or to <code>'ifort'</code> (for [Intel Fortran][1]).</dd>
+<dd>Compiler executable.  Set this to either <code>'gfortran'</code> (to use <a href="https://gcc.gnu.org/fortran/">GNU Fortran</a>), or to <code>'ifort'</code> (for <a href="https://software.intel.com/en-us/fortran-compilers">Intel Fortran</a>).</dd>
 <dt>g:syntastic_fortran_errorformat (string; default: unset)</dt>
 <dd>Override for the default <code>errorformat</code>.</dd>
 <dt>g:syntastic_fortran_remove_include_errors (boolean; default: 0)</dt>
