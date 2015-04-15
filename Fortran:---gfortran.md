@@ -1,12 +1,15 @@
 Maintainer:  Karl Yngve Lervåg <karl.yngve@lervag.net>
 
+__gfortran__ is a checker for Fortran files using either [GNU Fortran][0] or
+[Intel Fortran Compilers][1].
+
 ## Checker options
 
 The following options are supported:
 
 <dl>
 <dt>g:syntastic_fortran_compiler (string; default: 'gfortran')</dt>
-<dd>Compiler executable.</dd>
+<dd>Compiler executable.  Set this to either <code>'gfortran'</code> (to use [GNU Fortran][0]), or to <code>'ifort'</code> (for [Intel Fortran][1]).</dd>
 <dt>g:syntastic_fortran_errorformat (string; default: unset)</dt>
 <dd>Override for the default <code>errorformat</code>.</dd>
 <dt>g:syntastic_fortran_remove_include_errors (boolean; default: 0)</dt>
@@ -27,3 +30,6 @@ This checker doesn't call the `makeprgBuild()` function, and thus it ignores
 the usual `g:syntastic_fortran_gfortran_<option>` variables.  The only
 exception is `g:syntastic_fortran_gfortran_exec`, which can still be used to
 override the checker's executable.
+
+[0]: https://gcc.gnu.org/fortran/
+[1]: https://software.intel.com/en-us/fortran-compilers

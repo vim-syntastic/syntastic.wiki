@@ -114,7 +114,7 @@ The following checkers are currently supported by the development version of syn
     * [[ruby|eRuby:---ruby]][\*](#nomakeprgbuild)
 * __Fortran:__
     <a name="fortran"></a>
-    * [[gfortran|Fortran:---gfortran]][\*](#nomakeprgbuild)
+    * [[gfortran|Fortran:---gfortran]][\*](#nomakeprgbuild) (GNU Fortran and Intel Fortran)
 * __Gentoo Metadata:__
     <a name="gentoo"></a>
     * [[xmllint|Gentoo---Metadata:---xmllint]]
