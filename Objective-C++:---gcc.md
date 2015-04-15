@@ -19,6 +19,8 @@ The following options are supported:
 <dd>Include directories to be passed to the checker, in addition to the above compilation flags.  You can set this to something like <code>['includes', 'headers']</code>, and the corresponding <code>-Iincludes -Iheaders</code> will be added to the compilation flags.</dd>
 <dt>g:syntastic_objcpp_no_default_include_dirs (boolean; default: 0)</dt>
 <dd>By default syntastic adds a number of common include directories to the compilation flags, namely <code>-I. -I.. -Iinclude -Iincludes -I../include -I../includes</code>.  You can disable this behaviour by setting the above variable to 1.</dd>
+<dt>b:syntastic_objcpp_cflags (string; default: unset)</dt>
+<dd>Buffer-local variable.  Additional compilation flags specific to the current buffer.</dd>
 <dt>g:syntastic_objcpp_check_header (boolean; default: 0)</dt>
 <dd>If the current file is a header (namely if its extension is <code>h</code>), all checks are silently skipped.  You can force syntastic to check header files by setting the above variable to 1.</dd>
 </dl>

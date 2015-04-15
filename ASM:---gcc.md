@@ -6,54 +6,24 @@ Adds checking for assembly using __gcc__. The plugin supports both the AT&T and 
 
 The following options are supported:
 
-To be able to set the assembler, say in a cross compiler setup, you can
-set the variable `g:syntastic_asm_compiler`:
-```vim
-let g:syntastic_asm_compiler = 'mipsel-linux-gcc'
-```
-For extra options to pass to the assembler, set the variable
-`g:syntastic_asm_compiler_options`:
-```vim
-let g:syntastic_asm_compiler_options = '-mtune=native'
-```
-To manually specify the dialect to use for the checking, set the
-variable `g:syntastic_asm_dialect` to either `att` or `intel`. By
-default, the checker will select the dialect by the file extension
-(AT&T for `.s`, Intel for `.asm`). This option overrides the automatic
-choice:
-```vim
-let g:syntastic_asm_dialect = 'intel'
-```
-To specify more options to the assembler specific to the current buffer,
-set the variable `b:syntastic_asm_cflags`:
-```vim
-let b:syntastic_asm_cflags = '-g'
-```
-To add additional include directories that should be added to
-the syntax checking command line, you can set the variable
-`g:syntastic_asm_include_dirs` to a list as such:
-```vim
-let g:syntastic_asm_include_dirs = ["inc","asm/src/include"]
-```
-There is an optional configuration file that defaults to
-`.syntastic_asm_config` but may be changed with the variable
-`g:syntastic_asm_config_file`. This configuration file is
-expected to contain a single option per line (see
-[[Configuration Files|Configuration-Files]]):
-```vim
-let g:syntastic_asm_config_file = '.config'
-```
-Use the global variable `g:syntastic_asm_remove_include_errors` to
-remove the errors of files included in one of the folder specified by
-`g:syntastic_asm_include_dirs` should be removed from the results set:
-```vim
-let g:syntastic_asm_remove_include_errors = 1
-```
-Use the variable `g:syntastic_error_format` to override the default
-error format:
-```vim
-let g:syntastic_error_format = '%f:%l: %trror: %m'
-```
+<dl>
+<dt>g:syntastic_asm_compiler (string; default: 'gcc')</dt>
+<dd>Compiler executable.  Set it to something like <code>'mipsel-linux-gcc'</code>.</dd>
+<dt>g:syntastic_asm_errorformat (string; default: unset)</dt>
+<dd>Override for the default <code>errorformat</code>.</dd>
+<dt>g:syntastic_asm_dialect (string; default: unset)</dt>
+<dd>Normally the assembler will select the dialect to use for checking based on the file extension (AT&T for <code>.s</code>, Intel for <code>.asm</code>).  If you want to override the automatic choice set this variable to either <code>'att'</code> or <code>'intel'</code>.</dd>
+<dt>g:syntastic_asm_remove_include_errors (boolean; default: 0)</dt>
+<dd>By default, errors in files included from the file being checked are shown.  Set this variable to 1 to remove messages about errors in included files.  Please note that this means syntastic will silently abort checks if there is are fatal errors in one of the included files.</dd>
+<dt>g:syntastic_asm_compiler_options (string; default: unset)</dt>
+<dd>Compilation flags (such as defines or include directories) to be passed to the assembler.  Set it to something like <code>'-mtune=native'</code>.</dd>
+<dt>g:syntastic_asm_config_file (string; default: '.syntastic_asm_config')</dt>
+<dd>File containing additional compilation flags to be passed to the assembler, [[one option per line|Configuration-Files]].</dd>
+<dt>g:syntastic_asm_include_dirs (array of strings; default: [])</dt>
+<dd>Include directories to be passed to the assembler, in addition to the above compilation flags.  You can set this to something like <code>['inc', 'asm/src/include']</code>, and the corresponding <code>-Iinc -Iasm/src/include</code> will be added to the compilation flags.</dd>
+<dt>b:syntastic_asm_cflags (string; default: unset)</dt>
+<dd>Buffer-local variable.  Additional compilation flags specific to the current buffer.</dd>
+</dl>
 
 ## Note
 

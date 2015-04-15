@@ -2,46 +2,24 @@ Maintainer:  Kocha <kocha.lsifrontend@gmail.com>
 
 ## Checker options
 
-You can set the buffer local variable `b:syntastic_verilog_cflags`.
-If this variable is set for the current buffer no search for additional
-libraries is done. I.e. set the variable like this:
-```vim
-let b:syntastic_verilog_cflags = '-I/usr/include/libsoup-2.4'
-```
-In order to add some custom include directories that should be added to the
-verilator command line you can add those to the global variable
-`g:syntastic_verilog_include_dirs`. This list can be used like this:
-```vim
-let g:syntastic_verilog_include_dirs = [ 'includes', 'headers' ]
-```
-Moreover it is possible to add additional compiler options to the syntax
-checking execution via the variable `g:syntastic_verilog_compiler_options`:
-```vim
-let g:syntastic_verilog_compiler_options = '-Wall'
-```
-Additionally the setting `g:syntastic_verilog_config_file` allows you to
-define a file that contains additional compiler arguments like include
-directories or CFLAGS. The file is expected to contain
-[[one option per line|Configuration-Files]]. If none is given the filename
-defaults to `.syntastic_verilog_config`:
-```vim
-let g:syntastic_verilog_config_file = '.config'
-```
-Using the global variable `g:syntastic_verilog_remove_include_errors` you can
-specify whether errors of files included via the
-`g:syntastic_verilog_include_dirs` setting are removed from the result set:
-```vim
-let g:syntastic_verilog_remove_include_errors = 1
-```
-Use the variable `g:syntastic_verilog_errorformat` to override the default error
-format:
-```vim
-let g:syntastic_verilog_errorformat = '%f:%l: %trror: %m'
-```
-Set your compiler executable with e.g. (defaults to verilator)
-```vim
-let g:syntastic_verilog_compiler = 'verilator'
-```
+The following options are supported:
+
+<dl>
+<dt>g:syntastic_verilog_compiler (string; default: 'verilator')</dt>
+<dd>Compiler executable.</dd>
+<dt>g:syntastic_verilog_errorformat (string; default: unset)</dt>
+<dd>Override for the default <code>errorformat</code>.</dd>
+<dt>g:syntastic_verilog_remove_include_errors (boolean; default: 0)</dt>
+<dd>By default, errors in files included from the file being checked are shown.  Set this variable to 1 to remove messages about errors in included files.  Please note that this means syntastic will silently abort checks if there is are fatal errors in one of the included files.</dd>
+<dt>g:syntastic_verilog_compiler_options (string; default: unset)</dt>
+<dd>Compilation flags (such as defines or include directories) to be passed to the checker.</dd>
+<dt>g:syntastic_verilog_config_file (string; default: '.syntastic_verilog_config')</dt>
+<dd>File containing additional compilation flags to be passed to the checker, [[one option per line|Configuration-Files]].</dd>
+<dt>g:syntastic_verilog_include_dirs (array of strings; default: [])</dt>
+<dd>Include directories to be passed to the checker, in addition to the above compilation flags.  You can set this to something like <code>['includes', 'headers']</code>, and the corresponding <code>-Iincludes -Iheaders</code> will be added to the compilation flags.</dd>
+<dt>b:syntastic_verilog_cflags (string; default: unset)</dt>
+<dd>Buffer-local variable.  Additional compilation flags specific to the current buffer.</dd>
+</dl>
 
 ## Note
 
