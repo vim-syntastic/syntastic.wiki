@@ -10,7 +10,7 @@ for details.
 2. Only __rubocop__ versions 0.12.0 and later are supported.
 3. Running __rubocop__ under development versions of `ruby` is not supported,
    sorry.
-4. If the rubocop checker is not enabled automatically by Syntastic,
+4. If the `rubocop` checker is not enabled automatically by Syntastic,
    try running `rubocop --version` from the shell.  If you get warnings
    about [parser][1] expecting a different version of `ruby` than you are
    running, you can either install [this wrapper script][2] and point
