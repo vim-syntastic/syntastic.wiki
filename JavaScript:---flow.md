@@ -5,7 +5,9 @@ See [the project's page][0] for details.
 
 ## Note
 
-To use flow with your projects, you must:
+Only __flow__ versions 0.6 and later are supported.
+
+To use __flow__ with your projects, you must:
 
 - [Install it][1]
 - Configure your project:
