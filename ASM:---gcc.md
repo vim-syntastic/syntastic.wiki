@@ -14,7 +14,7 @@ The following options are supported:
 <dt>g:syntastic_asm_dialect (string; default: unset)</dt>
 <dd>Normally the assembler will select the dialect to use for checking based on the file extension (AT&T for <code>.s</code>, Intel for <code>.asm</code>).  If you want to override the automatic choice set this variable to either <code>'att'</code> or <code>'intel'</code>.</dd>
 <dt>g:syntastic_asm_remove_include_errors (boolean; default: 0)</dt>
-<dd>By default, errors in files included from the file being checked are shown.  Set this variable to 1 to remove messages about errors in included files.  Please note that this means syntastic will silently abort checks if there is are fatal errors in one of the included files.</dd>
+<dd>By default, errors in files included from the file being checked are shown.  Set this variable to 1 to remove messages about errors in included files.  Please note that this means syntastic will silently abort checks if there are fatal errors in one of the included files.</dd>
 <dt>g:syntastic_asm_compiler_options (string; default: unset)</dt>
 <dd>Compilation flags (such as defines or include directories) to be passed to the assembler.  Set it to something like <code>'-mtune=native'</code>.</dd>
 <dt>g:syntastic_asm_config_file (string; default: '.syntastic_asm_config')</dt>
