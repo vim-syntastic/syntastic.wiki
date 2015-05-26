@@ -17,6 +17,7 @@ configuration files:
 * [[cpp/cppcheck|C++:---cppcheck]]
 * [[cpp/gcc|C++:---gcc]]
 * [[cpp/oclint|C++:---oclint]]
+* [[cpp/verapp|C++:---vera++]]
 * [[d/dmd|D:---dmd]]
 * [[fortran/gfortran|Fortran:---gfortran]]
 * [[objc/gcc|Objective-C:---gcc]]
