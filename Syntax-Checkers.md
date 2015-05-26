@@ -55,6 +55,7 @@ The following checkers are currently supported by the development version of syn
     * [[gcc|C++:---gcc]][\*](#nomakeprgbuild) (GCC and Clang)
     * [[oclint|C++:---oclint]]
     * [[pc_lint|C++:---pc_lint]]
+    * [[vera++|C++:---vera++]]
 * __C#:__
     <a name="cs"></a>
     * [[mcs|C#:---mcs]]
