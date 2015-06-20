@@ -206,6 +206,9 @@ The following checkers are currently supported by the development version of syn
 * __NASM:__
     <a name="nasm"></a>
     * [[nasm|NASM:---nasm]]
+* __Nix:__
+    <a name="nix"></a>
+    * [[nix|Nix:---nix]]
 * __nroff:__
     <a name="nroff"></a>
     * [[igor|nroff:---igor]]
