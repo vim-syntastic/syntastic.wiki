@@ -19,14 +19,14 @@ different version of `ruby`:
 $ rbenv version
 2.1.3 (set by /usr/local/var/rbenv/version)
 
-$ rubylint --verrsion
+$ ruby-lint --version
 warning: parser/current is loading parser/ruby21, which recognizes
 warning: 2.1.2-compliant syntax, but you are running 2.1.3.
 ruby-lint v2.0.4 on ruby 2.1.3 [i486-linux]
 
 $ rbenv shell 2.1.2
 
-$ rubylint --verrsion
+$ ruby-lint --version
 ruby-lint v2.0.4 on ruby 2.1.2 [i486-linux]
 ```
 
