@@ -34,7 +34,7 @@ The following commands become available after your run `javac` checker at least 
 <dd>name of the configuration file used by <b>javac</b> (you probably don't need to change this)</dd>
 <dt>g:syntastic_java_javac_custom_classpath_command (Default: '')</dt>
 <dd>when specified will execute a custom command to get a classpath; the command classpath output can
-be in traditional Java form, or specified on separate lines</dd>
+be in traditional Java form, or specified on separate lines; `%FILE_PATH%`, `%FILE_NAME%`, and `%FILE_DIR%` are expanded to the current file's full path, filename, and base directory respectively before running the command.</dd>
 </dl>
 
 ## Using Ant
