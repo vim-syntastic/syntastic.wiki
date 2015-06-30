@@ -14,6 +14,8 @@ your vimrc to enable this checker:
 ```vim
 let g:syntastic_enable_r_svtools_checker = 1
 ```
+There is also a buffer-local version of this variable, that takes precedence
+over it in the buffers where it is defined.
 
 ## Limitations
 

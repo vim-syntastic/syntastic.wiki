@@ -12,6 +12,8 @@ enable this checker:
 ```vim
 let g:syntastic_enable_elixir_checker = 1
 ```
+There is also a buffer-local version of this variable, that takes precedence
+over it in the buffers where it is defined.
 
 [0]: http://elixir-lang.org/
 [1]: https://github.com/scrooloose/syntastic/issues/1141

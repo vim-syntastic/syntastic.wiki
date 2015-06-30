@@ -14,6 +14,8 @@ files.  If you are 100% willing to let Vim run the code in your file, set
 ```vim
 let g:syntastic_enable_perl_checker = 1
 ```
+There is also a buffer-local version of this variable, that takes precedence
+over it in the buffers where it is defined.
 
 ## Checker options
 
