@@ -12,7 +12,8 @@
 3.3\.  [`setWantSort(do_sort)`](#setwantsort)  
 4\.  [Final steps](#finalsteps)  
 5\.  [Duplicate checkers](#duplicates)  
-6\.  [External checkers](#external)  
+6\.  [Checkers disabled for security reasons](#disabled)  
+7\.  [External checkers](#external)  
 
 - - -
 
@@ -359,9 +360,29 @@ a redirection to it.  Options `g:syntastic_c_cppcheck_args` and
 only to the corresponding filetypes), but the internal `args_after` is
 still the same for both checkers (namely `'-q --enable=style'`).
 
+<a name="disabled"></a>
+
+## 6\. Checkers disabled for security reasons
+
+Some checkers have to be disabled by default for security reasons (this is
+the case for example for checkers that executes the code being checked),
+and the user has to enable these checkers explicitly by setting a variable
+to 1 in order to run them.  From the point of view of the checker registry
+this is accomplished by adding an attribute `'enable': '<variable-name>'` to
+`CreateAndRegisterChecker()`:
+```vim
+call g:SyntasticRegistry.CreateAndRegisterChecker({
+    \ 'filetype': 'perl',
+    \ 'name': 'perl',
+    \ 'enable': 'enable_perl_checker'})
+```
+If you do this, the variable `g:syntastic_<variable-name>` has to be set to 1
+for the checker to run.  This variable also has a buffer-local version, that
+takes precedence over it in the buffers where it is defined.
+
 <a name="external"></a>
 
-## 6\. External checkers
+## 7\. External checkers
 
 Syntastic can use checkers located in foreign plugins,
 outside syntastic's tree.  To create such a checker, write
