@@ -17,6 +17,10 @@ let g:syntastic_enable_perl_checker = 1
 There is also a buffer-local version of this variable, that takes precedence
 over it in the buffers where it is defined.
 
+Please note that setting this variable doesn't automatically enable the
+checker, you still need to add it to `g:syntastic_perl_checkers` if you want
+to use it.
+
 ## Checker options
 
 <dl>

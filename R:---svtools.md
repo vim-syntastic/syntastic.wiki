@@ -17,6 +17,10 @@ let g:syntastic_enable_r_svtools_checker = 1
 There is also a buffer-local version of this variable, that takes precedence
 over it in the buffers where it is defined.
 
+Please note that setting this variable doesn't automatically enable the
+checker, you still need to add `svtools` to `g:syntastic_r_checkers` if you
+want to use it.
+
 ## Limitations
 
 __svTools__ version 0.9-4 (current at the time of this writing) has a
