@@ -17,6 +17,7 @@
 * Added [[vera++|C++:---vera++]] checker for C++ (@Phyks)
 * Added [[nix|Nix:---nix]] checker for Nix (@gfxmonk)
 * Added [[sphinx|reStructuredText:---sphinx]] checker for Sphinx (@bukzor)
+* Added [[sqlint|SQL:---sqlint]] checker for SQL (@purcell)
 * The [[gfortran|Fortran:---gfortran]] checker now supports Intel Fortran (@omni-vi)
 * Removed the __shellcheck__ checker for zsh (@srstevenson)
 * Various bugs have been fixed.

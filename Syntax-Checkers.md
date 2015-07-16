@@ -311,6 +311,9 @@ The following checkers are currently supported by the development version of syn
 * __Spec:__
     <a name="spec"></a>
     * [[rpmlint|Spec:---rpmlint]]
+* __SQL:__
+    <a name="sql"></a>
+    * [[sqlint|SQL:---sqlint]]
 * __Tcl:__
     <a name="tcl"></a>
     * [[nagelfar|Tcl:---nagelfar]]
