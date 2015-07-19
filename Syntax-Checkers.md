@@ -276,6 +276,7 @@ The following checkers are currently supported by the development version of syn
     * [[sphinx|reStructuredText:---sphinx]]
 * __Ruby:__
     <a name="ruby"></a>
+    * [[flog|Ruby:---flog]]
     * [[jruby|Ruby:---jruby]]
     * [[macruby|Ruby:---macruby]]
     * [[mri|Ruby:---mri]]
