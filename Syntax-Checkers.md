@@ -315,6 +315,9 @@ The following checkers are currently supported by the development version of syn
 * __SQL:__
     <a name="sql"></a>
     * [[sqlint|SQL:---sqlint]]
+* __Stylus:__
+    <a name="stylus"></a>
+    * [[stylint|Stylus:---stylint]]
 * __Tcl:__
     <a name="tcl"></a>
     * [[nagelfar|Tcl:---nagelfar]]
