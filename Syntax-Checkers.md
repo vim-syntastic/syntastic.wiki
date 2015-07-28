@@ -258,6 +258,9 @@ The following checkers are currently supported by the development version of syn
     * [[pylama|Python:---pylama]]
     * [[pylint|Python:---pylint]]
     * [[python|Python:---python]]
+* __QML:__
+    <a name="qml"></a>
+    * [[qmllint|QML:---qmllint]]
 * __R:__
     <a name="r"></a>
     * [[lint|R:---lint]][\*](#nomakeprgbuild)
