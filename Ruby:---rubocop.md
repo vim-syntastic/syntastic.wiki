@@ -14,8 +14,8 @@ for details.
    try running `rubocop --version` from the shell.  If you get warnings
    about [parser][1] expecting a different version of `ruby` than you are
    running, you can either install [this wrapper script][2] and point
-   `g:syntastic_ruby_rubocop_exec` to it, or use `rbenv` to switch to a
-   different version of `ruby`:
+   `g:syntastic_ruby_rubocop_exec` to it, or use `rbenv` or `rvm` to switch
+   to a different version of `ruby`:
 
 ```sh
 $ rbenv version
