@@ -126,7 +126,7 @@ for example when checking versions:
 let checker_new = syntastic#util#versionIsAtLeast(syntastic#util#getVersion(
             \ self.getExecEscaped() . ' --version'), [2, 1])
 ```
-Please note that the results of `IsAvailable()` are cached. Thus if you
+Please note that the results of `IsAvailable()` are cached. Thus, if you
 install a known checker after syntastic has started, the new checker
 will be picked up by syntastic only the next time you restart Vim.
 
@@ -267,7 +267,7 @@ All arguments are optional. Each `<option>` can be overridden
 by the user at runtime by setting global variables
 `g:syntastic_<filetype>_<checker-name>_<option>`.  In contrast,
 `<option_before>` and `<option_after>` are internal to the checker, and
-can't be changed by the user.  Thus in the example above, `-w -T1` can be
+can't be changed by the user.  Thus, in the example above, `-w -T1` can be
 overridden by the runtime variable `g:syntastic_ruby_mri_args`, but `-c`
 is always included in the final `makeprg`.
 
@@ -303,19 +303,18 @@ needs special installation steps, a non-obvious workflow, special Vim options,
 etc., make sure to document those too.  Please avoid duplicating information
 that can be easily found in the checker's official manual though.
 
-Also please avoid updating the [wiki][1] before your pull request is actually
+Also, please avoid updating the [wiki][1] before your pull request is actually
 merged.
 
 <a name="duplicates"></a>
 
 ## 5\. Duplicate checkers
 
-Sometimes a checker can handle several different filetypes.  The
-preferred way to deal with this situation is to write the code for a
-single filetype, then add redirections to it from the other filetypes,
-rather than copying the code and changing the names.  To make a
-redirection, just add an attribute
-`'redirect': '<target-filetype>/<target-checker>'` to
+Sometimes a checker can handle several filetypes.  The preferred way to
+deal with this situation is to write the code for a single filetype,
+then add redirections to it from the other filetypes, rather than
+copying the code and changing the names.  To make a redirection, just
+add an attribute `'redirect': '<target-filetype>/<target-checker>'` to
 `CreateAndRegisterChecker()`, and add the files in the home directory of
 the target filetype to `runtimepath`.  For example:
 ```vim

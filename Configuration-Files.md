@@ -33,7 +33,7 @@ configuration files:
 Depending on the checker, the filename of the corresponding configuration file
 can be specified by setting either `g:syntastic_<filetype>_config_file` or
 `g:syntastic_<checker>_config_file`.  See the checker's documentation in the
-wiki for the the exact name.
+wiki for the exact name.
 
 <a name="location"></a>
 
@@ -43,7 +43,7 @@ A configuration file is looked up in the directory of the file being checked,
 then upwards in parent directories.  The search stops either when a file with
 the right name is found, or when the root of the filesystem is reached.
 
-Consequently you would normally put a configuration file in the top directory
+Consequently, you would normally put a configuration file in the top directory
 of your project, and you would override it when needed with other configuration
 files placed in subdirectories.
 
@@ -57,7 +57,7 @@ also removed.  Each option is then escaped, so you don't have to worry about
 special characters.
 
 Lines starting with `-I` are assumed to be include paths, and are handled
-specially.  If the path following a `-I` is relative, it's treated as
+specially.  If the path following an `-I` is relative, it's treated as
 being relative to the current configuration file, and is replaced by the
 corresponding absolute path.  If the path is absolute to begin with, it is
 left unchanged.
@@ -71,6 +71,6 @@ a single string, which is probably not what you mean:
 -aux-info
 filename
 ```
-In the same vein, `=` in options not special in any way.  As stated above,
-everything on a line (with the exception of lines starting with `-I`, as
-noted) is considered an "option" and escaped.
+In the same vein, `=` in options not special in any way.  As stated
+above, everything on a line (except lines starting with `-I`, as noted)
+is considered an "option" and escaped.
