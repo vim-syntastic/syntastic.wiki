@@ -10,13 +10,20 @@ for details.
 2. Only __rubocop__ versions 0.12.0 and later are supported.
 3. Running __rubocop__ under development versions of `ruby` is not supported,
    sorry.
-4. If the `rubocop` checker is not enabled automatically by Syntastic,
-   try running `rubocop --version` from the shell.  If you get warnings
-   about [parser][1] expecting a different version of `ruby` than you are
-   running, you can either install [this wrapper script][2] and point
-   `g:syntastic_ruby_rubocop_exec` to it, or use `rbenv` or `rvm` to switch
-   to a different version of `ruby`:
+4. Mixing different versions of `ruby` is not supported either.  If the
+   `rubocop` checker is not enabled automatically by Syntastic, try running
+   `rubocop --version` from the shell.  If it complains about [parser][1]
+   expecting a different version of `ruby` than you are running, your
+   configuration is not directly supported by syntastic.  While [passing
+   around the blame][5] for this does have a certain entertaining value, the
+   problem is real, since `ruby` syntax _did_ change between versions.  The
+   solution is to run a system such as [`rbenv`][3] or [`rvm`][4], that allows
+   you to run multiple versions of `ruby` without conflicts.
 
+   Alternatively, if you absolutely must do it the wrong way, you can also
+   install [this wrapper script][2] and point `g:syntastic_ruby_rubocop_exec`
+   to it.  However, doing that voids your guarantee.  Don't bother reporting
+   any problems if you do it.
 ```sh
 $ rbenv version
 2.1.3 (set by /usr/local/var/rbenv/version)
@@ -35,3 +42,6 @@ $ rubocop --version
 [0]: https://github.com/bbatsov/rubocop
 [1]: https://github.com/whitequark/parser
 [2]: https://gist.github.com/lcd047/96138909015f2f8d2d36
+[3]: http://rbenv.org/
+[4]: https://rvm.io/
+[5]: https://github.com/bbatsov/rubocop/issues/1819
