@@ -52,7 +52,7 @@ set tabstop=4
 
 ## Alternative
 
-__JSXHint__ will not show JSX-related errors in Syntastic, because failed JSX
+__JSXHint__ will not show JSX-related errors in syntastic, because failed JSX
 compiles will result in the uncompiled data being passed to __JSHint__.  See
 [this issue][6].  To get around this, [Syntastic-React][7] can be used as a
 replacement for __JSXHint__.

@@ -11,7 +11,7 @@ for details.
 3. Running __rubocop__ under development versions of `ruby` is not supported,
    sorry.
 4. Mixing different versions of `ruby` is not supported either.  If the
-   `rubocop` checker is not enabled automatically by Syntastic, try running
+   `rubocop` checker is not enabled automatically by syntastic, try running
    `rubocop --version` from the shell.  If it complains about [parser][1]
    expecting a different version of `ruby` than you are running, your
    configuration is not directly supported by syntastic.  While [passing
