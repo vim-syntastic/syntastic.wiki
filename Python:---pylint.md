@@ -13,7 +13,7 @@ LC_CTYPE=en_US.UTF-8
 export LC_CTYPE
 ```
 
-* Several people expressed interest in showing the old message IDs
+* Several people have expressed interest in showing the old message IDs
 along with the error messages.  You can override the message format in
 `g:syntastic_python_pylint_post_args`.  Please note that the new format
 __must__ start with `{path}:{line}:{column}:{C}: `, otherwise syntastic will
