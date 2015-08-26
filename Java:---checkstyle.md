@@ -19,5 +19,6 @@ If you're using it with version 5.6 you should
 [remove DoubleCheckedLocking](http://stackoverflow.com/a/12798807/1658042)
 from your configuration file.
 2. At the time of this writing, the __checkstyle__ checker doesn't distinguish between error severity levels.  All messages are treated as errors, regardless of their severity defined in the __checkstyle__ config file.
+3. Add `let g:syntastic_java_checkstyle_post_args = ['-p', 'path/to/checkstyle.properties']` to your configuration if you need to use a property file.
 
 [0]: http://checkstyle.sourceforge.net/
