@@ -8,8 +8,8 @@ autocmd FileType go autocmd BufWritePre <buffer> Fmt
 ## Checker options
 
 <dl>
-<dt>g:syntastic_go_go_build_args (string; default: empty)</dt>
+<dt>g:syntastic_go_go_build_args (string; default: '-buildmode=archive')</dt>
 <dd>arguments passed to <code>go build</code></dd>
-<dt>g:syntastic_go_go_test_args (string; default: empty)</dt>
+<dt>g:syntastic_go_go_test_args (string; default: '-buildmode=archive')</dt>
 <dd>arguments passed to <code>go test</code>.</dd>
 </dl>
