@@ -127,7 +127,7 @@ The following checkers are currently supported by the development version of syn
     * [[go|Go:---go]]
     * [[gofmt|Go:---gofmt]]
     * [[golint|Go:---golint]]
-    * [[gotype|Go:---gotype]][\*](#nomakeprgbuild)
+    * [[gotype|Go:---gotype]]
     * [[govet|Go:---govet]][\*](#nomakeprgbuild)
 * __Haml:__
     <a name="haml"></a>
