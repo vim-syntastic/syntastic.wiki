@@ -21,6 +21,7 @@
 * Added [[flog|Ruby:---flog]] checker for Ruby (@pixelastic)
 * Added [[stylint|Stylus:---stylint]] checker for Stylus (@lcd047)
 * Added [[qmllint|QML:---qmllint]] checker for QML (@Lekensteyn)
+* Added [[jade_lint|Jade:---jade_lint]] checker for Jade (@benjaminparnell)
 * The [[gfortran|Fortran:---gfortran]] checker now supports Intel Fortran (@omni-vi)
 * Removed the __shellcheck__ checker for zsh (@srstevenson)
 * Various bugs have been fixed.
