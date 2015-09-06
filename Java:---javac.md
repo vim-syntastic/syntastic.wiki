@@ -48,4 +48,10 @@ let g:syntastic_java_javac_custom_classpath_command =
     \ "ant -q path | grep echo | cut -f2- -d] | tr -d ' ' | tr ':' '\n'"
 ```
 
+## Using Gradle
+
+With [Gradle][1] projects where the default <code>java</code> plugin is used, apply [gradle-syntastic-plugin][2]. This will output the classpath to a .syntastic_javac_config file.
+
 [0]: http://ant.apache.org/
+[1]: http://gradle.org/
+[2]: https://github.com/Scuilion/gradle-syntastic-plugin
