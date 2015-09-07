@@ -4,13 +4,13 @@ Maintainers:
 
 ## Commands
 
-The following commands become available after your run `javac` checker at least once:
+The following commands are available:
 
 <dl>
 <dt>SyntasticJavacEditClasspath</dt>
-<dd>This opens a buffer in a separate window. In this buffer you can specify a classpath (each path on a separate line) or using <code>:</code> characters (or <code>;</code> on Windows)</dd>
+<dd>This opens a new window where you can specify a classpath. Individual paths may be specified one per line, or separated by colons <code>:</code> on UNIX, or by semicolons <code>;</code> on Windows.</dd>
 <dt>SyntasticJavacEditConfig</dt>
-<dd>This option is only relevant if you use <code>g:syntastic_java_javac_config_file_enabled</code>. It opens a buffer where you can specify your <code>javac</code> config settings which will be saved into <code>.syntastic_javac_config</code> file. Settings are specified in VimL language</dd>
+<dd>This command is only relevant if <code>g:syntastic_java_javac_config_file_enabled</code> is set. It opens a buffer where you can specify project-specific options from the list below.  These options will be saved in a file pointed to by <code>g:syntastic_java_javac_config_file</code> (<code>.syntastic_javac_config</code> by default). The settings have to be specified in VimL language.</dd>
 </dl>
 
 ## Checker options
@@ -39,10 +39,10 @@ be in traditional Java form, or specified on separate lines; `%FILE_PATH%`, `%FI
 
 ## Using Ant
 
-When using [ant][0], you can have custom build target (named for example
+When using [ant][0], you can have a custom build target (named for example
 `'path'`) that will output your project's classpath. You can then use
-`:SyntasticJavacEditConfig` and add the following line to use it with
-javac checker:
+`:SyntasticJavacEditConfig` and add the following line to use it with `javac`
+checker:
 ```vim
 let g:syntastic_java_javac_custom_classpath_command =
     \ "ant -q path | grep echo | cut -f2- -d] | tr -d ' ' | tr ':' '\n'"
@@ -50,7 +50,9 @@ let g:syntastic_java_javac_custom_classpath_command =
 
 ## Using Gradle
 
-With [Gradle][1] projects where the default <code>java</code> plugin is used, apply [gradle-syntastic-plugin][2]. This will output the classpath to a .syntastic_javac_config file.
+With [Gradle][1] projects where the default <code>java</code> plugin is used,
+you can apply [gradle-syntastic-plugin][2].  This will output the classpath to
+a `.syntastic_javac_config` file.
 
 [0]: http://ant.apache.org/
 [1]: http://gradle.org/
