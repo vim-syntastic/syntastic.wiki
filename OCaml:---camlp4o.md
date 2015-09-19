@@ -1,3 +1,5 @@
+A better Syntastic plugin which gives type errors and lets you use packages outside core is included as part of Merlin: https://github.com/the-lambda-church/merlin
+
 Maintainer:  Török Edwin <edwintorok@gmail.com>
 
 __ocamlc__ is a compiler for Caml.  See [the project's page][0] for
