@@ -7,8 +7,8 @@ instructions.
 ## Note
 
 If you need to check HTML5 sources, you might consider installing [HTML Tidy
-for HTML5][1] instead.  It's a fork of [HTML Tidy][0], and it can be used without
-changes by syntastic.  Just point `g:syntastic_html_tidy_exec` to it:
+for HTML5][1] instead.  It's a fork of [HTML Tidy][0], and it can be used
+without changes by syntastic.  Just point `g:syntastic_html_tidy_exec` to it:
 ```vim
 let g:syntastic_html_tidy_exec = 'tidy5'
 ```
@@ -26,6 +26,14 @@ let g:syntastic_html_tidy_exec = 'tidy5'
 <dd>list of additional empty tags, to be added to <code><a href="http://tidy.sourceforge.net/docs/quickref.html#new-empty-tags">--new-empty-tags</a></code></dd>
 </dl>
 
+The patterns in `g:syntastic_html_tidy_ignore_errors` are case-sensitive,
+and are matched as substrings (not regular expressions) against the error
+messages.
+
+Alternatively, you can ignore messages using the general mechanisms of
+`g:syntastic_quiet_messages` and `g:syntastic_html_tidy_quiet_messages`.
+See `:help 'syntastic_quiet_messages'` for details.
+
 ## Example
 
 If __tidy__ produces the error `<input> proprietary attribute "role"`
@@ -34,9 +42,6 @@ like this to your vimrc:
 ```vim
 let g:syntastic_html_tidy_ignore_errors = [ '<input> proprietary attribute "role"' ]
 ```
-The patterns in `g:syntastic_html_tidy_ignore_errors` are
-case-sensitive, and are matched as substrings (not regular expressions)
-against the error messages.
 
 [0]: http://tidy.sourceforge.net/
 [1]: http://www.htacg.org/tidy-html5/
