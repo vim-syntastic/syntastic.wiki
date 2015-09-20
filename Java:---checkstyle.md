@@ -25,7 +25,9 @@ of their severity defined in the __checkstyle__ config file.
 to your configuration if you need to use a property file.
 4. You probably want to [download][3] the ["fat jar" `checkstyle-*-all.jar`][2]
 and point `g:syntastic_java_checkstyle_classpath` to it.  Current builds at
-[Maven Central][4] do not package __checkstyles__ with its dependencies. g:syntastic_java_checkstyle_classpath accepts multiple files if you want to include checkstyle jar and all of its dependencies.
+[Maven Central][4] do not package __checkstyles__ with its dependencies.
+`g:syntastic_java_checkstyle_classpath` accepts multiple files if you want to
+include the __checkstyle__ jar and all of its dependencies.
 
 [0]: http://checkstyle.sourceforge.net/
 [1]: http://stackoverflow.com/a/12798807/1658042
