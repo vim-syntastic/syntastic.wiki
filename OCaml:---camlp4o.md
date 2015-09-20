@@ -1,5 +1,3 @@
-A better Syntastic plugin which gives type errors and lets you use packages outside core is included as part of Merlin: https://github.com/the-lambda-church/merlin
-
 Maintainer:  Török Edwin <edwintorok@gmail.com>
 
 __ocamlc__ is a compiler for Caml.  See [the project's page][0] for
@@ -45,9 +43,12 @@ to enable this flag and get syntax / type checks through syntastic.
 For best results your current directory should be the project root
 (same situation if you want useful output from `:make`).
 
-## Note
+## Notes
 
-This checker doesn't call the `makeprgBuild()` function, and thus it ignores
-the usual `g:syntastic_ocaml_camlp4o_<option>` variables.
+* You might consider using the checkers packaged with [Merlin][1] instead of
+  this one.  They provide type errors and let you use packages outside core.
+* This checker doesn't call the `makeprgBuild()` function, and thus it ignores
+  the usual `g:syntastic_ocaml_camlp4o_<option>` variables.
 
 [0]: http://caml.inria.fr/
+[1]: https://github.com/the-lambda-church/merlin
