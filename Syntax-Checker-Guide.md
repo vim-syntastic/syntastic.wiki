@@ -106,7 +106,7 @@ Lets go over the parts of this file in detail.
 
 <a name="isavailablecallback"></a>
 
-### 2.1\. `IsAvailable()` callback
+### 2.1\. `IsAvailable()` callback (optional)
 
 This callback is used by the core to determine whether the checker is
 available.  It should verify that the checker exe is installed and that
@@ -132,7 +132,7 @@ will be picked up by syntastic only the next time you restart Vim.
 
 <a name="getloclistcallback"></a>
 
-### 2.2\. `GetLocList()` callback
+### 2.2\. `GetLocList()` callback (mandatory)
 
 This callback should perform the syntax check and return the results in
 the form of a quickfix list. See `:help getqflist()` for details of the
@@ -149,7 +149,7 @@ documented on their own. This is good practice for maintenance reasons.
 
 <a name="gethighlightregexitemcallback"></a>
 
-### 2.3\. `GetHighlightRegex(item)` callback
+### 2.3\. `GetHighlightRegex(item)` callback (optional)
 
 Syntastic can highlight the erroneous parts of lines, and this callback
 is used to determine what those parts are.
@@ -174,7 +174,7 @@ __not__ a dictionary function.
 
 <a name="calltosyntasticregistry"></a>
 
-### 2.4\. Call to `g:SyntasticRegistry.CreateAndRegisterChecker()`
+### 2.4\. Call to `g:SyntasticRegistry.CreateAndRegisterChecker()` (mandatory)
 
 Every checker needs to call this function to tell syntastic that it
 exists. The parameters that are passed in will determine the filetype
@@ -196,6 +196,9 @@ exe would be `foobar`, and syntastic would look for functions named
 ## 3\. Helper functions
 
 <a name="syntasticmakeoptions"></a>
+
+There are also a number of functions provided by syntastic's API that you
+might find useful.  The main ones are:
 
 ### 3.1\. `SyntasticMake(options)`
 
@@ -246,7 +249,7 @@ Currently, the postprocessing functions that can be specified are:
 ### 3.2\. `makeprgBuild(options)`
 
 Use this function to build a `makeprg`.  This function is preferable
-over manually building the makeprg string, as it allows users to
+over manually building the `makeprg` string, as it allows users to
 override parts of it as they like.
 
 The argument `a:options` can contain the following keys:
