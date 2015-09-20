@@ -213,7 +213,7 @@ The argument `a:options` can contain the following keys:
 * `errorformat`
 
 The corresponding options are set for the duration of the function
-call. They are set with :let, so don't escape spaces.
+call. They are set with `:let`, so don't escape spaces.
 
 `a:options` may also contain:
 
