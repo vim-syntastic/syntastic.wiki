@@ -7,7 +7,7 @@ See [the project's page][0] for details.
 
 <dl>
 <dt>g:syntastic_java_checkstyle_classpath (string; default: `checkstyle-6.10.1-all.jar`)</dt>
-<dd><a href="http://docs.oracle.com/javase/8/docs/technotes/tools/windows/classpath.html#sthref10">CLASSPATH</a> to use</dd>
+<dd><a href="http://docs.oracle.com/javase/8/docs/technotes/tools/windows/classpath.html#sthref10">CLASSPATH</a> to use. Allows for multiple files.</dd>
 <dt>g:syntastic_java_checkstyle_conf_file (string; default: `sun_checks.xml`)</dt>
 <dd>path to the configuration file for the <a href="http://checkstyle.sourceforge.net/cmdline.html#Command_line_usage"><code>-c</code> option</a>.</dd>
 </dl>
@@ -25,7 +25,7 @@ of their severity defined in the __checkstyle__ config file.
 to your configuration if you need to use a property file.
 4. You probably want to [download][3] the ["fat jar" `checkstyle-*-all.jar`][2]
 and point `g:syntastic_java_checkstyle_classpath` to it.  Current builds at
-[Maven Central][4] do not package __checkstyles__ with its dependencies.
+[Maven Central][4] do not package __checkstyles__ with its dependencies. g:syntastic_java_checkstyle_classpath accepts multiple files if you want to include checkstyle jar and all of its dependencies.
 
 [0]: http://checkstyle.sourceforge.net/
 [1]: http://stackoverflow.com/a/12798807/1658042
