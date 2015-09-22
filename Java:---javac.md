@@ -6,12 +6,12 @@ Maintainers:
 
 This plugin runs javac in the same process as vim, blocking the user interface for usually at least a few seconds. For this reason you might want to consider running it in passive mode like so:
 
-<code>
+```
 let g:syntastic_mode_map = {
     \ "mode": "active",
     \ "active_filetypes": [],
     \ "passive_filetypes": ["java"] }
-</code
+```
 
 ## Commands
 
