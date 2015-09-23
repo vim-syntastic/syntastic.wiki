@@ -2,17 +2,6 @@ Maintainers:
 * Jochen Keil <jochen.keil@gmail.com>
 * Dmitry Geurkov <d.geurkov@gmail.com>
 
-## Configuration
-
-This plugin runs javac in the same process as vim, blocking the user interface for usually at least a few seconds. For this reason you might want to consider running it in passive mode like so:
-
-```
-let g:syntastic_mode_map = {
-    \ "mode": "active",
-    \ "active_filetypes": [],
-    \ "passive_filetypes": ["java"] }
-```
-
 ## Commands
 
 The following commands are available:
