@@ -17,7 +17,7 @@ The following checkers are currently supported by the development version of syn
     * [[gcc|Ada:---gcc]][\*](#nomakeprgbuild)
 * __API Blueprint:__
     <a name="apiblueprint"></a>
-    * [[snowcrash|API---Blueprint:---snowcrash]]
+    * [[snowcrash|API---Blueprint:---drafter]]
 * __AppleScript:__
     <a name="applescript"></a>
     * [[osacompile|AppleScript:---osacompile]]

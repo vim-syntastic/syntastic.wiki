@@ -25,6 +25,7 @@
 * Added [[jade_lint|Jade:---jade_lint]] checker for Jade (@benjaminparnell)
 * Added [[gometalinter|Go:---gometalinter]] checker for Go (@joshuarubin)
 * The [[gfortran|Fortran:---gfortran]] checker now supports Intel Fortran (@omni-vi)
+* The `snowcrash` checker for API Blueprint has been replaced by [[drafter|API---Blueprint:---drafter]] (@kylef)
 * Removed the __shellcheck__ checker for zsh (@srstevenson)
 * Various bugs have been fixed.
 
