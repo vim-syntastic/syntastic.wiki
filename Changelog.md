@@ -13,7 +13,7 @@
 * Added [[standard|JavaScript:---standard]] checker for JavaScript (@lcd047)
 * Added [[smlnj|SML:---smlnj]] checker for Standard ML '97 (@lcd047)
 * Added [[vint|VimL:---vint]] checker for VimL (@lcd047)
-* Added [[snowcrash|API---Blueprint:---snowcrash]] checker for API Blueprint (@lcd047)
+* Added [[drafter|API---Blueprint:---drafter]] checker for API Blueprint (@lcd047)
 * Added [[mmc|Mercury:---mmc]] checker for Mercury (@jrahm)
 * Added [[vera++|C++:---vera++]] checker for C++ (@Phyks)
 * Added [[nix|Nix:---nix]] checker for Nix (@gfxmonk)
@@ -25,7 +25,6 @@
 * Added [[jade_lint|Jade:---jade_lint]] checker for Jade (@benjaminparnell)
 * Added [[gometalinter|Go:---gometalinter]] checker for Go (@joshuarubin)
 * The [[gfortran|Fortran:---gfortran]] checker now supports Intel Fortran (@omni-vi)
-* The `snowcrash` checker for API Blueprint has been replaced by [[drafter|API---Blueprint:---drafter]] (@kylef)
 * Removed the __shellcheck__ checker for zsh (@srstevenson)
 * Various bugs have been fixed.
 
