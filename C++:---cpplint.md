@@ -11,4 +11,13 @@ For details about __cpplint__ see [the project's page][0].
 <dd>command line options to pass to <b>cpplint</b></dd>
 </dl>
 
+## Note
+
+By default syntastic expects the __cpplint__ script to be named `cpplint.py`.
+However, if your __cpplint__ was installed with `pip`, the script's name is
+`cpplint`, and you need to set `g:syntastic_cpp_cpplint_exec` accordingly:
+```vim
+let g:syntastic_cpp_cpplint_exec = 'cpplint'
+```
+
 [0]: https://code.google.com/p/google-styleguide/
