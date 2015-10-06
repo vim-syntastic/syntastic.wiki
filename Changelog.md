@@ -1,4 +1,4 @@
-## Development version
+## 3.7.0
 
 ### Core changes
 
@@ -10,21 +10,21 @@
 
 ### Syntax checker changes
 
-* Added [[standard|JavaScript:---standard]] checker for JavaScript (@lcd047)
-* Added [[smlnj|SML:---smlnj]] checker for Standard ML '97 (@lcd047)
-* Added [[vint|VimL:---vint]] checker for VimL (@lcd047)
-* Added [[drafter|API---Blueprint:---drafter]] checker for API Blueprint (@lcd047)
-* Added [[mmc|Mercury:---mmc]] checker for Mercury (@jrahm)
-* Added [[vera++|C++:---vera++]] checker for C++ (@Phyks)
-* Added [[nix|Nix:---nix]] checker for Nix (@gfxmonk)
-* Added [[sphinx|reStructuredText:---sphinx]] checker for Sphinx (@bukzor)
-* Added [[sqlint|SQL:---sqlint]] checker for SQL (@purcell)
-* Added [[flog|Ruby:---flog]] checker for Ruby (@pixelastic)
-* Added [[stylint|Stylus:---stylint]] checker for Stylus (@lcd047)
-* Added [[qmllint|QML:---qmllint]] checker for QML (@Lekensteyn)
-* Added [[jade_lint|Jade:---jade_lint]] checker for Jade (@benjaminparnell)
-* Added [[gometalinter|Go:---gometalinter]] checker for Go (@joshuarubin)
-* The [[gfortran|Fortran:---gfortran]] checker now supports Intel Fortran (@omni-vi)
+* Added [[standard|(v3.7.0)---JavaScript:---standard]] checker for JavaScript (@lcd047)
+* Added [[smlnj|(v3.7.0)---SML:---smlnj]] checker for Standard ML '97 (@lcd047)
+* Added [[vint|(v3.7.0)---VimL:---vint]] checker for VimL (@lcd047)
+* Added [[drafter|(v3.7.0)---API---Blueprint:---drafter]] checker for API Blueprint (@lcd047)
+* Added [[mmc|(v3.7.0)---Mercury:---mmc]] checker for Mercury (@jrahm)
+* Added [[vera++|(v3.7.0)---C++:---vera++]] checker for C++ (@Phyks)
+* Added [[nix|(v3.7.0)---Nix:---nix]] checker for Nix (@gfxmonk)
+* Added [[sphinx|(v3.7.0)---reStructuredText:---sphinx]] checker for Sphinx (@bukzor)
+* Added [[sqlint|(v3.7.0)---SQL:---sqlint]] checker for SQL (@purcell)
+* Added [[flog|(v3.7.0)---Ruby:---flog]] checker for Ruby (@pixelastic)
+* Added [[stylint|(v3.7.0)---Stylus:---stylint]] checker for Stylus (@lcd047)
+* Added [[qmllint|(v3.7.0)---QML:---qmllint]] checker for QML (@Lekensteyn)
+* Added [[jade_lint|(v3.7.0)---Jade:---jade_lint]] checker for Jade (@benjaminparnell)
+* Added [[gometalinter|(v3.7.0)---Go:---gometalinter]] checker for Go (@joshuarubin)
+* The [[gfortran|(v3.7.0)---Fortran:---gfortran]] checker now supports Intel Fortran (@omni-vi)
 * Removed the __shellcheck__ checker for zsh (@srstevenson)
 * Various bugs have been fixed.
 
