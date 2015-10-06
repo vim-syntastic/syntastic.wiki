@@ -1,5 +1,6 @@
 Checkers that were supported by released versions of syntastic:
 
+* [[Checkers supported by syntastic 3.7.0|(v3.7.0)---Syntax-Checkers]]
 * [[Checkers supported by syntastic 3.6.0|(v3.6.0)---Syntax-Checkers]]
 * [[Checkers supported by syntastic 3.5.0|(v3.5.0)---Syntax-Checkers]]
 * [[Checkers supported by syntastic 3.4.0|(v3.4.0)---Syntax-Checkers]]
