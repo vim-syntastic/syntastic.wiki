@@ -1,3 +1,10 @@
+## Development version
+
+### Syntax checker changes
+
+* Dropped support for [[ghc-mod|Haskell:---ghc-mod]] versions 5.4.0 and later (@lcd047)
+* Various bugs have been fixed.
+
 ## 3.7.0
 
 ### Core changes
