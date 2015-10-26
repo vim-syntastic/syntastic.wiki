@@ -2,6 +2,7 @@
 
 ### Syntax checker changes
 
+* Added [[XQuery:---basex]] checker for XQuert (@james-jw)
 * Dropped support for [[ghc-mod|Haskell:---ghc-mod]] versions 5.4.0 and later (@lcd047)
 * Various bugs have been fixed.
 
