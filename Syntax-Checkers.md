@@ -353,6 +353,7 @@ The following checkers are currently supported by the development version of syn
     * [[valac|Vala:---valac]]
 * __Verilog:__
     <a name="verilog"></a>
+    * [[iverilog|Verilog:---iverilog]]
     * [[verilator|Verilog:---verilator]][\*](#nomakeprgbuild)
 * __VHDL:__
     <a name="vhdl"></a>
