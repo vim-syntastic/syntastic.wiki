@@ -371,7 +371,7 @@ The following checkers are currently supported by the development version of syn
     * [[xmllint|XML:---xmllint]]
 * __XQuery:__
     <a name="xquery"></a>
-    * [[XQuery:---basex]]
+    * [[basex|XQuery:---basex]]
 * __XSLT:__
     <a name="xslt"></a>
     * [[xmllint|XSLT:---xmllint]]
