@@ -85,6 +85,7 @@ The following checkers are currently supported by the development version of syn
     * [[phpcs|CSS:---phpcs]]
     * [[prettycss|CSS:---prettycss]]
     * [[recess|CSS:---recess]]
+    * [[stylelint|CSS:---stylelint]]
 * __Cucumber:__
     <a name="cucumber"></a>
     * [[cucumber|Cucumber:---cucumber]]
