@@ -359,6 +359,7 @@ The following checkers are currently supported by the development version of syn
 * __VHDL:__
     <a name="vhdl"></a>
     * [[ghdl|VHDL:---ghdl]]
+    * [[vcom|VHDL:---vcom]]
 * __VimL:__
     <a name="vim"></a>
     * [[vimlint|VimL:---vimlint]][\*](#nomakeprgbuild)
