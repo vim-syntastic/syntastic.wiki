@@ -1,5 +1,10 @@
 ## Development version
 
+### Core changes
+
+* New option `g:syntastic_nested_autocommands` (@lcd047)
+* Various bugs have been fixed.
+
 ### Syntax checker changes
 
 * Added [[basex|XQuery:---basex]] checker for XQuery (@james-jw)
