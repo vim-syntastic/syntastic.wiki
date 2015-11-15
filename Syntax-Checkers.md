@@ -16,6 +16,9 @@ The following checkers are currently supported by the development version of syn
 * __Ada:__
     <a name="ada"></a>
     * [[gcc|Ada:---gcc]][\*](#nomakeprgbuild)
+* __Ansible:__
+    <a name="ansible"></a>
+    * [[ansible_lint|Ansible:---ansible_lint]]
 * __API Blueprint:__
     <a name="apiblueprint"></a>
     * [[drafter|API---Blueprint:---drafter]]
