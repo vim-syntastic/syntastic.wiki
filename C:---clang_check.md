@@ -23,14 +23,6 @@ let g:syntastic_c_clang_check_post_args = ""
 ```
 (configuration files pointed to by `g:syntastic_clang_check_config_file` are then ignored).
 
-Should the compilation database be located in a directory separate from
-the source tree, then you can pass the `-p=PATH` option. If the compile
-commands contain `-fcolor-diagnostics`, then these must be turned off
-or you will get no diagnostics:
-```vim
-let g:syntastic_c_clang_check_post_args = "-p=/tmp/builddir -extra-arg=-fno-color-diagnostics"
-```
-
 [0]: http://clang.llvm.org/docs/ClangCheck.html
 [1]: http://clang.llvm.org/docs/JSONCompilationDatabase.html
 [2]: http://cmake.org/
