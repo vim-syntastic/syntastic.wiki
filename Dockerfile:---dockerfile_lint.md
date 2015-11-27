@@ -1,6 +1,6 @@
 Maintainer:  Tim Carry <tim@pixelastic.com>
 
-**dockerfile_lint** is a linter for [Dockerfiles][0]
+**dockerfile_lint** is a linter for [Dockerfiles][0].
 See [the project's page at GitHub][1] for details.
 
 ## Installation
