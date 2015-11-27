@@ -12,6 +12,7 @@
 * Added [[stylelint|CSS:---stylelint]] checker for CSS (@pixelastic)
 * Added [[vcom|VHDL:---vcom]] checker for VHDL (@jevogel)
 * Added [[ansible_lint|Ansible:---ansible_lint]] checker for Ansible playbooks (@erikzaadi)
+* Added [[dockerfile_lint|Dockerfile:---dockerfile_lint]] checker for Dockerfile (@pixelastic)
 * Dropped support for [[ghc-mod|Haskell:---ghc-mod]] versions 5.4.0 and later (@lcd047)
 * Various bugs have been fixed.
 

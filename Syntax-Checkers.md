@@ -105,6 +105,9 @@ The following checkers are currently supported by the development version of syn
     <a name="docbk"></a>
     * [[igor|DocBook:---igor]]
     * [[xmllint|DocBook:---xmllint]]
+* __Dockerfile:__
+    <a name="dockerfile"></a>
+    * [[dockerfile_lint|Dockerfile:---dockerfile_lint]]
 * __Dust:__
     <a name="dustjs"></a>
     * [[swiffer|Dust:---swiffer]]
