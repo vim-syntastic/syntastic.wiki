@@ -13,6 +13,7 @@
 * Added [[vcom|VHDL:---vcom]] checker for VHDL (@jevogel)
 * Added [[ansible_lint|Ansible:---ansible_lint]] checker for Ansible playbooks (@erikzaadi)
 * Added [[dockerfile_lint|Dockerfile:---dockerfile_lint]] checker for Dockerfile (@pixelastic)
+* Added [[slim_lint|Slim:---slim_lint]] style checker for Slim (@justCxx)
 * Dropped support for [[ghc-mod|Haskell:---ghc-mod]] versions 5.4.0 and later (@lcd047)
 * Various bugs have been fixed.
 

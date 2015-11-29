@@ -320,6 +320,7 @@ The following checkers are currently supported by the development version of syn
     * [[shellcheck|Sh:---shellcheck]]
 * __Slim:__
     <a name="slim"></a>
+    * [[slim_lint|Slim:---slim_lint]]
     * [[slimrb|Slim:---slimrb]]
 * __SML:__
     <a name="sml"></a>
