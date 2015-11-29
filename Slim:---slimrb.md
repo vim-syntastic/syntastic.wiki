@@ -1,7 +1,7 @@
-Maintainer:  Vasily Kolesnikov <re.vkolesnikov@gmail.com>
+Maintainer:  Martin Grenfell <martin.grenfell@gmail.com>
 
-__Slim-Lint__ is a style checker for [Slim][1] files.
-See [the project's page at GitHub][0] for details.
+__Slimrb__ is a processor for the template language [Slim][1].
+See [the project's page][0] for details.
 
-[0]: https://github.com/sds/slim-lint
+[0]: https://github.com/slim-template/slim
 [1]: http://slim-lang.com/
