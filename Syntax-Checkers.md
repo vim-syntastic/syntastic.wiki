@@ -354,6 +354,7 @@ The following checkers are currently supported by the development version of syn
     * [[twiglint|Twig:---twiglint]]
 * __TypeScript:__
     <a name="typescript"></a>
+    * [[eslint|TypeScript:---eslint]]
     * [[tsc|TypeScript:---tsc]]
     * [[tslint|TypeScript:---tslint]]
 * __Vala:__
