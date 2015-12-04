@@ -318,15 +318,12 @@ deal with this situation is to write the code for a single filetype,
 then add redirections to it from the other filetypes, rather than
 copying the code and changing the names.  To make a redirection, just
 add an attribute `'redirect': '<target-filetype>/<target-checker>'` to
-`CreateAndRegisterChecker()`, and add the files in the home directory of
-the target filetype to `runtimepath`.  For example:
+`CreateAndRegisterChecker()`.  For example:
 ```vim
 if exists('g:loaded_syntastic_cpp_cppcheck_checker')
     finish
 endif
 let g:loaded_syntastic_cpp_cppcheck_checker = 1
-
-runtime! syntax_checkers/c/*.vim
 
 call g:SyntasticRegistry.CreateAndRegisterChecker({
     \ 'filetype': 'cpp',
