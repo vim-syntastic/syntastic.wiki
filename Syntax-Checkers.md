@@ -75,6 +75,7 @@ languages:
 * [[Python|Python]]
 * [[QML|QML]]
 * [[R|R]]
+* [[R Markdown|R---Markdown]]
 * [[Racket|Racket]]
 * [[Relax NG|Relax---NG]]
 * [[reStructuredText|reStructuredText]]

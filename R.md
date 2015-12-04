@@ -1,4 +1,5 @@
 * [[lint|R:---lint]][\*](#nomakeprgbuild)
+* [[lintr|R:---lintr]][\*](#nomakeprgbuild)
 * [[svtools|R:---svtools]][\*](#nomakeprgbuild)
 
 - - -
