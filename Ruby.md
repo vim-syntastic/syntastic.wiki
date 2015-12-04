@@ -1,0 +1,7 @@
+* [[flog|Ruby:---flog]]
+* [[jruby|Ruby:---jruby]]
+* [[macruby|Ruby:---macruby]]
+* [[mri|Ruby:---mri]]
+* [[reek|Ruby:---reek]]
+* [[rubocop|Ruby:---rubocop]]
+* [[rubylint|Ruby:---rubylint]]
