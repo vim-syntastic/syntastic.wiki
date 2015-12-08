@@ -26,9 +26,9 @@ The following options are supported:
 
 <dl>
 <dt>g:syntastic_r_lintr_linters (string; default: 'default_linters')</dt>
-<dd></dd>
+<dd>Linters to use.</dd>
 <dt>g:syntastic_r_lintr_cache (string; default: 'FALSE')</dt>
-<dd></dd>
+<dd>Toggle caching of lint results.</dd>
 </dl>
 
 ## Note
