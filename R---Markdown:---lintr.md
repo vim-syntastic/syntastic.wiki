@@ -26,9 +26,9 @@ The following options are supported:
 
 <dl>
 <dt>g:syntastic_r_lintr_linters (string; default: 'default_linters')</dt>
-<dd>Linters to use.</dd>
+<dd>Which [lintr][1] linters to apply to your code.</dd>
 <dt>g:syntastic_r_lintr_cache (string; default: 'FALSE')</dt>
-<dd>Toggle caching of lint results.</dd>
+<dd>Whether to use the lintr cache. This speeds up linting time, but can introduce false positives in some cases.</dd>
 </dl>
 
 ## Note
