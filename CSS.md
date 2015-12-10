@@ -1,4 +1,5 @@
 * [[csslint|CSS:---csslint]]
+* [[mixedindentlint|CSS:---mixedindentlint]]
 * [[phpcs|CSS:---phpcs]]
 * [[prettycss|CSS:---prettycss]]
 * [[recess|CSS:---recess]]

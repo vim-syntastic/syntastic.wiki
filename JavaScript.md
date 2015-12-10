@@ -7,4 +7,5 @@
 * [[jsl|JavaScript:---jsl]]
 * [[jslint|JavaScript:---jslint]]
 * [[jsxhint|JavaScript:---jsxhint]]
+* [[mixedindentlint|JavaScript:---mixedindentlint]]
 * [[standard|JavaScript:---standard]]
