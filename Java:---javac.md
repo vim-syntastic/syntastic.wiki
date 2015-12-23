@@ -39,7 +39,7 @@ be in traditional Java form, or specified on separate lines; `%FILE_PATH%`, `%FI
 
 ## Using Ant
 
-When using [ant][0], you can have a custom build target (named for example
+When using [ant][0] you can have a custom build target (named for example
 `'path'`) that will output your project's classpath. You can then use
 `:SyntasticJavacEditConfig` and add the following line to use it with `javac`
 checker:
@@ -50,9 +50,8 @@ let g:syntastic_java_javac_custom_classpath_command =
 
 ## Using Gradle
 
-With [Gradle][1] projects where the default <code>java</code> plugin is used,
-you can apply [gradle-syntastic-plugin][2].  This will output the classpath to
-a `.syntastic_javac_config` file.
+For [Gradle][1] projects you might consider using [gradle-syntastic-plugin][2].
+This will write the relevant classpath to a `.syntastic_javac_config` file.
 
 [0]: http://ant.apache.org/
 [1]: http://gradle.org/
