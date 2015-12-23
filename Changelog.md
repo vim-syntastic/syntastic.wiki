@@ -3,6 +3,7 @@
 ### Core changes
 
 * New option `g:syntastic_nested_autocommands` (@lcd047)
+* New flag `g:syntastic_auto_loc_list = 3` (@jasontibbitts)
 * Various bugs have been fixed.
 
 ### Syntax checker changes
