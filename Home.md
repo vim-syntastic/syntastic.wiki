@@ -1,5 +1,4 @@
 * [[Changelog]]
 * [[Syntax Checkers]]
 * [[Syntax Checker Guide]]
-* [[Debugging syntastic]]
 * [[Profiling syntastic]]
