@@ -5,5 +5,9 @@ ECMAScript/JavaScript code.  See [the project's page][0] for details.  With
 the [babel-eslint][1] plugin, __ESLint__ can also be used to check TypeScript
 files.
 
+You probably also need a plugin to set filetypes for TypeScript files, such as
+[typescript-vim][2].
+
 [0]: https://github.com/nzakas/eslint
 [1]: https://github.com/babel/babel-eslint
+[2]: https://github.com/leafgarland/typescript-vim
