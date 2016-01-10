@@ -320,6 +320,7 @@ copying the code and changing the names.  To make a redirection, just
 add an attribute `'redirect': '<target-filetype>/<target-checker>'` to
 `CreateAndRegisterChecker()`.  For example:
 ```vim
+" in cpp/cppcheck.vim
 if exists('g:loaded_syntastic_cpp_cppcheck_checker')
     finish
 endif
@@ -340,7 +341,7 @@ different defaults or different internal options for `makeprgBuild()`,
 you can define a file-scoped dictionary of options indexed by filetype,
 and use `self.getFiletype()` as a selector.  For example:
 ```vim
-" in the preamble
+" in the preamble of c/cppcheck.vim
 let s:default_args = {
     \ 'c': '',
     \ 'cpp': '-D__cplusplus' }
@@ -349,7 +350,7 @@ let s:default_args = {
 
 " in SyntaxCheckers_c_cppcheck_GetLocList()
 let makeprg = self.makeprgBuild({
-    \ 'args': s:default_args[self.getFiletype()],
+    \ 'args': get(s:default_args, self.getFiletype(), ''),
     \ 'args_after': '-q --enable=style' })
 ```
 In the example above, the cppcheck checker can handle both C and C++
@@ -358,6 +359,11 @@ a redirection to it.  Options `g:syntastic_c_cppcheck_args` and
 `g:syntastic_cpp_cppcheck_args` are independent of each other (and apply
 only to the corresponding filetypes), but the internal `args_after` is
 still the same for both checkers (namely `'-q --enable=style'`).
+
+Using `get(s:default_args, self.getFiletype(), '')` above instead of the
+seemingly more natural `s:default_args[self.getFiletype()]` is important: it
+allows external checkers to redirect here from filetypes not specified in
+`s:default_args`.
 
 <a name="disabled"></a>
 
