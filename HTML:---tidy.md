@@ -10,7 +10,7 @@ If you need to check HTML5 sources, you might consider installing [HTML Tidy
 for HTML5][1] instead.  It's a fork of [HTML Tidy][0], and it can be used
 without changes by syntastic.  Just point `g:syntastic_html_tidy_exec` to it:
 ```vim
-let g:syntastic_html_tidy_exec = 'tidy5'
+let g:syntastic_html_tidy_exec = 'tidy'
 ```
 
 ## Checker options
