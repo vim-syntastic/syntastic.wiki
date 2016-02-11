@@ -44,4 +44,4 @@ let g:syntastic_html_tidy_ignore_errors = [ '<input> proprietary attribute "role
 ```
 
 [0]: http://tidy.sourceforge.net/
-[1]: http://www.htacg.org/tidy-html5/
+[1]: http://www.html-tidy.org/
