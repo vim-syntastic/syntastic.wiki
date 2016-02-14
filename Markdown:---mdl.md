@@ -12,10 +12,12 @@ gem install mdl
 
 ## Note
 
-You can also use [markdownlint-cli][1] instead of __mdl__.  To do that, just
-point `g:syntastic_markdown_mdl_exec` to `markdownlint`, and set
+You can also use the __Node.js__-based [markdownlint-cli][1] as
+a checker instead of __mdl__.  To do that, you have to point
+`g:syntastic_markdown_mdl_exec` to `markdownlint`, and set
 `g:syntastic_markdown_mdl_args` to an empty string (or to a set of
 __markdownlint-cli__ options):
+
 ```vim
 let g:syntastic_markdown_mdl_exec = 'markdownlint'
 let g:syntastic_markdown_mdl_args = ''
