@@ -5,6 +5,7 @@ Use a `BufWritePre` autocommand towards that end:
 ```vim
 autocmd FileType go autocmd BufWritePre <buffer> Fmt
 ```
+
 ## Checker options
 
 <dl>

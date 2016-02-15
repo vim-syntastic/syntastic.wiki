@@ -7,6 +7,7 @@ Install it with:
 ```sh
 pear install PHP_CodeSniffer
 ```
+
 ## Note
 
 If you're checking files containing tab characters then __PHP_CodeSniffer__'s

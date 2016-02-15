@@ -9,4 +9,3 @@ copy [this script][1] to a directory in your `$PATH`.
 
 [0]: https://github.com/cpcsdk/pycpcdemotools
 [1]: https://raw.githubusercontent.com/rgiot/pycpcdemotools/master/cpcdemotools/source_checker/z80_syntax_checker.py
-

@@ -5,4 +5,3 @@ __Flex__ is the GNU implementation of the standard UNIX lexical analyzer
 
 [0]: http://en.wikipedia.org/wiki/Lex_programming_tool
 [1]: http://flex.sourceforge.net/
-

@@ -14,4 +14,3 @@ autocmd BufNewFile,BufRead *.pt,*.cpt,*.zpt set filetype=zpt syntax=xml
 Then install the [zptlint][0] program, found on PyPI.
 
 [0]: http://pypi.python.org/pypi/zptlint
-

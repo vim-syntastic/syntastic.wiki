@@ -4,4 +4,3 @@ __PHP Mess Detector__ is a code analyzer for PHP.
 See [the project's page][0] for details.
 
 [0]: http://phpmd.org
-
