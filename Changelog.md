@@ -18,6 +18,7 @@
 * Added [[lintr|R:---lintr]] checker for R (@jimhester)
 * Added [[mixedindentlint|JavaScript:---mixedindentlint]] indentation checker (@sirbrillig)
 * Added [[yamllint|YAML:---yamllint]] checker for YAML (@adrienverge)
+* Renamed `jade_lint` to [[pug_lint|Pug:---pug_lint]] (@acidjazz)
 * Dropped support for [[ghc-mod|Haskell:---ghc-mod]] versions 5.4.0 and later (@lcd047)
 * Various bugs have been fixed.
 

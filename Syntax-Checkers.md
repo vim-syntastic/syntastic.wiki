@@ -49,7 +49,6 @@ languages:
 * [[Haxe|Haxe]]
 * [[HSS|HSS]]
 * [[HTML|HTML]]
-* [[Jade|Jade]]
 * [[Java|Java]]
 * [[JavaScript|JavaScript]]
 * [[JSON|JSON]]
@@ -71,6 +70,7 @@ languages:
 * [[PHP|PHP]]
 * [[PO|PO]]
 * [[POD|POD]]
+* [[Pug|Pug]] (formerly __Jade__)
 * [[Puppet|Puppet]]
 * [[Python|Python]]
 * [[QML|QML]]
