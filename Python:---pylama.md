@@ -1,6 +1,6 @@
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
-__Pylama__ is a wrapper around [PEP8][0], [PEP257][1] (formerly __pep257__),
+__Pylama__ is a wrapper around [PEP8][0], [pydocstyle][1] (formerly __pep257__),
 [PyFlakes][2], [Pylint][3], and Ned Batchelder's [McCabe script][4].  Pylint
 backend requires you to install [pylama_pylint][6], and it doesn't work with
 Python 3.  See [the project's page][5] for details.
