@@ -1,10 +1,10 @@
 * [[flake8|Python:---flake8]]
 * [[frosted|Python:---frosted]]
 * [[mypy|Python:---mypy]]
-* [[pep257|Python:---pep257]]
 * [[pep8|Python:---pep8]]
 * [[prospector|Python:---prospector]]
 * [[py3kwarn|Python:---py3kwarn]]
+* [[pydocstyle|Python:---pydocstyle]] (formerly __pep257__)
 * [[pyflakes|Python:---pyflakes]]
 * [[pylama|Python:---pylama]]
 * [[pylint|Python:---pylint]]
