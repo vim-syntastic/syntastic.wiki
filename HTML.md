@@ -1,4 +1,5 @@
 * [[jshint|HTML:---jshint]]
+* [[textlint|HTML:---textlint]]
 * [[tidy|HTML:---tidy]]
 * [[validator|HTML:---validator]][\*](#nomakeprgbuild)
 * [[w3|HTML:---w3]][\*](#nomakeprgbuild)
