@@ -3,14 +3,7 @@ Maintainer:  LCD 47 <lcd047@gmail.com>
 __JSHint__ can detect JavaScript errors and potential problems in xHTML
 files.  See [the project's page][0] for details.
 
-## Checker options
-
-<dl>
-<dt>g:syntastic_jshint_exec (string; default: 'jshint')</dt>
-<dd>path to the checker executable</dd>
-<dt>g:syntastic_html_jshint_conf (string; default: unset)</dt>
-<dd>path to a configuration file for <b>JSHint</b>.</dd>
-</dl>
+Syntastic requires __JSHint__ version 2.4.0 or later.
 
 ## Note
 

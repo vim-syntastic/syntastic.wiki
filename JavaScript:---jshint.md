@@ -4,9 +4,9 @@ __JSHint__ is a tool to detect errors and potential problems in
 JavaScript files.  See [the project's page][0] for
 details.
 
-## Notes
-
 Syntastic requires __JSHint__ version 1.0.0 or later.
+
+## Note
 
 If you're checking files containing tab characters then __JSHint__'s
 idea of tabstop must match Vim's `tabstop`, otherwise syntastic will

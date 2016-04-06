@@ -3,6 +3,8 @@ Maintainer:  LCD 47 <lcd047@gmail.com>
 __JSHint__ can detect JavaScript errors and potential problems in HTML
 files.  See [the project's page][0] for details.
 
+Syntastic requires __JSHint__ version 2.4.0 or later.
+
 ## Note
 
 If you're checking files containing tab characters then __JSHint__'s
