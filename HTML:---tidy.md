@@ -1,17 +1,7 @@
 Maintainer:  Martin Grenfell <martin.grenfell@gmail.com>
 
-__HTML Tidy__ is a syntax checker and formatter for HTML.  See the [HTML Tidy
-Library Project page][0] for more information about `tidy` and installation
-instructions.
-
-## Note
-
-If you need to check HTML5 sources, you might consider installing [HTML Tidy
-for HTML5][1] instead.  It's a fork of [HTML Tidy][0], and it can be used
-without changes by syntastic.  Just point `g:syntastic_html_tidy_exec` to it:
-```vim
-let g:syntastic_html_tidy_exec = '/path/to/tidy5'
-```
+__HTML Tidy__ is a syntax checker and formatter for HTML.
+See [the project's page][0] for more information.
 
 ## Checker options
 
@@ -43,5 +33,4 @@ like this to your vimrc:
 let g:syntastic_html_tidy_ignore_errors = [ '<input> proprietary attribute "role"' ]
 ```
 
-[0]: http://tidy.sourceforge.net/
-[1]: http://www.html-tidy.org/
+[0]: http://www.html-tidy.org/

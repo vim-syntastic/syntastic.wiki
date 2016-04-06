@@ -1,8 +1,7 @@
 Maintainer:  Martin Grenfell <martin.grenfell@gmail.com>
 
-__HTML Tidy__ is a syntax checker and formatter for HTML.  See the [HTML Tidy
-Library Project page][0] for more information about `tidy` and installation
-instructions.
+__HTML Tidy__ is a syntax checker and formatter for HTML.
+See [the project's page][0] for more information.
 
 ## Checker options
 
