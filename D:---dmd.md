@@ -17,6 +17,10 @@ The following options are supported:
 <dd>File containing additional compilation flags to be passed to the checker, [[one option per line|Configuration-Files]].</dd>
 <dt>g:syntastic_d_include_dirs (array of strings; default: inferred from <code>.dub/packages</code>)</dt>
 <dd>Include directories to be passed to the checker, in addition to the above compilation flags.  You can set this to something like <code>['includes', 'headers']</code>, and the corresponding <code>-Iincludes -Iheaders</code> will be added to the compilation flags.</dd>
+<dt>g:syntastic_d_use_dub (boolean; default: 1)</dt>
+<dd>Use <code>dub</code> to find include directories.</dd>
+<dt>g:syntastic_d_dub_exec (string; default: 'dub')</dt>
+<dd>Path to the <code>dub</code> executable.</dd>
 <dt>b:syntastic_d_cflags (string; default: unset)</dt>
 <dd>Buffer-local variable.  Additional compilation flags specific to the current buffer.</dd>
 <dt>g:syntastic_d_check_header (boolean; default: 0)</dt>

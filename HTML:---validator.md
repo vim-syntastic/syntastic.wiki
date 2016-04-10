@@ -1,11 +1,13 @@
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
+__Validator__ is a non-DTD-based HTML checker.  See [the project's page][2]
+for details.
+
 You can instruct syntastic to use the [online service][0], or you can
 install [vnu.jar][1] and run it as a HTTP server:
 ```sh
 $ java -Xss512k -cp /path/to/vnu.jar nu.validator.servlet.Main 8888
 ```
-See [the project's page][2] for more details about __validator__.
 
 ## Requirement
 

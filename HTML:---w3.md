@@ -1,9 +1,10 @@
 Maintainer:  Martin Grenfell <martin.grenfell@gmail.com>
 
-To activate the checker, set the following:
-```vim
-let g:syntastic_html_checkers = ['w3']
-```
+__W3__ is the W3C Markup Validator for HTML.  See [the project's page][2] for
+details.
+
+You can instruct syntastic to use the [online service][3], or you can install
+it from [sources][4] and run it as a local service.
 
 ## Requirement
 
@@ -34,3 +35,6 @@ the `curl` executable.
 
 [0]: http://curl.haxx.se/
 [1]: http://curl.haxx.se/docs/manpage.html#EXIT
+[2]: https://validator.w3.org/source/
+[3]: http://validator.w3.org/
+[4]: https://github.com/w3c/markup-validator/
