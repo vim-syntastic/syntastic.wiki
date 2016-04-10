@@ -40,6 +40,6 @@ to override the path to the `curl` executable.
 
 [0]: https://validator.nu/
 [1]: https://github.com/validator/validator/releases/latest
-[2]: https://about.validator.nu/
+[2]: http://validator.github.io/validator/
 [3]: http://curl.haxx.se/
 [4]: http://curl.haxx.se/docs/manpage.html#EXIT
