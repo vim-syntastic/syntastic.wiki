@@ -128,6 +128,7 @@ languages:
 
  [[YACC]]  
  [[YAML]]  
+ [[YANG]]  
 
  [[Z80]]  
  [[Zope Page Templates|Zope---Page---Templates]]  
