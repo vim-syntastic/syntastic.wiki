@@ -19,6 +19,7 @@
 * Added [[mixedindentlint|JavaScript:---mixedindentlint]] indentation checker (@sirbrillig)
 * Added [[yamllint|YAML:---yamllint]] checker for YAML (@adrienverge)
 * Added [[textlint|Text:---textlint]] natural language linter for text, Markdown, and HTML (@lcd047)
+* Added [[pyang|YANG:---pyang]] validator for YANG data models (@jdowner)
 * Renamed `jade_lint` to [[pug_lint|Pug:---pug_lint]] (@acidjazz)
 * Renamed `pep257` to [[pydocstyle|Python:---pydocstyle]] (@rmk135)
 * Dropped support for [[ghc-mod|Haskell:---ghc-mod]] versions 5.4.0 and later (@lcd047)
