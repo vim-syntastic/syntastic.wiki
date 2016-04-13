@@ -33,8 +33,7 @@ The following commands are available:
 <dt>g:syntastic_java_javac_config_file_enabled (boolean; default: 0)</dt>
 <dd>When enabled, the classpath is written to the file pointed to by <code>g:syntastic_java_javac_config_file</code>. The file is created as needed.  You can edit this file with the <code>:SyntasticJavacEditClasspath</code> command.  The change will take effect next time you run the checker.</dd>
 <dt>g:syntastic_java_javac_custom_classpath_command (string; default: '')</dt>
-<dd>when specified will execute a custom command to get a classpath; the command classpath output can
-be in traditional Java form, or specified on separate lines; `%FILE_PATH%`, `%FILE_NAME%`, and `%FILE_DIR%` are expanded to the current file's full path, filename, and base directory respectively, all of them escaped for use in a shell command.</dd>
+<dd>when specified will execute a custom command to get a classpath; the command classpath output can be in traditional Java form, or specified on separate lines; <code>%FILE_PATH%</code>, <code>%FILE_NAME%</code>, and <code>%FILE_DIR%</code> are expanded to the current file's full path, filename, and base directory respectively, all of them escaped for use in a shell command.</dd>
 </dl>
 
 ## Using Ant
