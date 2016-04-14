@@ -11,6 +11,6 @@ The default is
 let g:syntastic_less_options = "--no-color"
 ```
 To use `less-lint` instead of `less` set the variable
-`g:syntastic_less_use_less_lint`.
+`g:syntastic_less_use_less_lint` to 1.
 
 [0]: http://lesscss.org/
