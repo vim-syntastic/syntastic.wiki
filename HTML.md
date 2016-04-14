@@ -1,3 +1,4 @@
+* [[gjslint|HTML:---gjslint]]
 * [[jshint|HTML:---jshint]]
 * [[textlint|HTML:---textlint]]
 * [[tidy|HTML:---tidy]]
