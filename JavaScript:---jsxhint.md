@@ -62,6 +62,5 @@ replacement for __JSXHint__.
 [2]: http://jshint.com/docs/
 [3]: http://facebook.github.io/react/docs/getting-started.html
 [4]: https://github.com/strml/jsxhint
-[5]: https://github.com/CondeNast/JSXHint
 [6]: https://github.com/STRML/JSXHint/issues/45
 [7]: https://github.com/jaxbot/syntastic-react
