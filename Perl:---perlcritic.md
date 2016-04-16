@@ -22,5 +22,5 @@ let g:syntastic_perl_perlcritic_post_args = '--verbose "\%s:\%f:\%l:\%c: \%p: \%
 ```
 Just make sure to leave alone the leading `\%s:\%f:\%l:\%c:`.
 
-[0]: http://perlcritic.tigris.org/
+[0]: http://perlcritic.com/
 [1]: https://metacpan.org/module/Perl::Critic
