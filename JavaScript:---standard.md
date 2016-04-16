@@ -8,7 +8,7 @@ See [the project's page][0] for more information.
 Most forks of __standard__ can also be used with syntastic.  Just
 set `g:syntastic_javascript_standard_generic` to 1, and point
 `g:syntastic_javascript_standard_exec` to the fork's executable.
-For example to use [hapiness][1] instead of __standard__:
+For example to use [happiness][1] instead of __standard__:
 ```vim
 let g:syntastic_javascript_checkers = ['standard']
 let g:syntastic_javascript_standard_exec = 'happiness'
