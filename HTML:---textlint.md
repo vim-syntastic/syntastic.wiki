@@ -5,7 +5,7 @@ See [the project's page][0] for details.
 
 ## Note
 
-You need to install both [texlint][1] and the [texlint HTML plugin][2] for
+You need to install both [textlint][1] and the [textlint HTML plugin][2] for
 this to work.
 
 [0]: https://textlint.github.io/
