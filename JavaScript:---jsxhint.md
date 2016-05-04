@@ -1,5 +1,7 @@
 Maintainer:  Thomas Boyt <me@thomasboyt.com>
 
+**Note: this module is deprecated; use [eslint](https://github.com/scrooloose/syntastic/wiki/JavaScript:---eslint) instead
+
 __JSXHint__ is a wrapper around [JSHint][0] for linting JSX syntax,
 which is inline markup-in-JS used by [React][3].
 
