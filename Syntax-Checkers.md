@@ -113,6 +113,8 @@ languages:
  [[TeX]]  
  [[Texinfo]]  
  [[Text]]  
+ [[TriG]]  
+ [[Turtle]]  
  [[Twig]]  
  [[TypeScript]]  
 
