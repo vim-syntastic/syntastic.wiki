@@ -9,7 +9,6 @@
 3\.  [Helper functions](#helperfunctions)  
 3.1\.  [`SyntasticMake(options)`](#syntasticmakeoptions)  
 3.2\.  [`makeprgBuild(options)`](#makeprgbuildoptions)  
-3.3\.  [`setWantSort(do_sort)`](#setwantsort)  
 4\.  [Final steps](#finalsteps)  
 5\.  [Duplicate checkers](#duplicates)  
 6\.  [Checkers disabled for security reasons](#disabled)  
