@@ -123,7 +123,8 @@ The checker exe with all special characters properly escaped for being
 run in a shell is available as `self.getExecEscaped()`.  This is useful
 for example when checking versions:
 ```vim
-let checker_new = syntastic#util#versionIsAtLeast(self.getVersion(), [2, 1])
+let checker_new = syntastic#util#versionIsAtLeast(syntastic#util#parseVersion(
+            \ self.getExecEscaped() . ' --version'), [2, 1])
 ```
 Please note that the results of `IsAvailable()` are cached. Thus, if you
 install a known checker after syntastic has started, the new checker
