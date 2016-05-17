@@ -119,8 +119,9 @@ If the callback should just check that the checker exe is present, you
 may omit this function: there is a default callback that simply returns
 `executable(self.getExec())`.
 
-You can use `self.getVersion()` and `syntastic#util#versionIsAtLeast()`
-when checking versions:
+The checker exe with all special characters properly escaped for being
+run in a shell is available as `self.getExecEscaped()`.  This is useful
+for example when checking versions:
 ```vim
 let checker_new = syntastic#util#versionIsAtLeast(self.getVersion(), [2, 1])
 ```
