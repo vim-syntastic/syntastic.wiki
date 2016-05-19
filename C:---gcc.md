@@ -37,7 +37,9 @@ is `g:syntastic_c_gcc_exec`, which can still be used to override the checker's
 executable.
 
 2. Please note that `clang` from LLVM 3.8.0 on Windows systems targets VC, so
-you might need to add an explicit target to the compilation flags:
+you might [need][0] to add an explicit target to the compilation flags:
 ```vim
 let g:syntastic_c_compiler_options = '-target x86_64-pc-windows-gnu'
 ```
+
+[0]: http://comments.gmane.org/gmane.comp.compilers.clang.devel/47991
