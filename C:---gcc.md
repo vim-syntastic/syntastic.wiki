@@ -29,9 +29,15 @@ The following options are supported:
 <dd>If the current file is a header (namely if its extension is <code>h</code>), all checks are silently skipped.  You can force syntastic to check header files by setting the above variable to 1.</dd>
 </dl>
 
-## Note
+## Notes
 
-This checker doesn't call the `makeprgBuild()` function, and thus it ignores
-the usual `g:syntastic_c_gcc_<option>` variables.  The only exception is
-`g:syntastic_c_gcc_exec`, which can still be used to override the checker's
+1. This checker doesn't call the `makeprgBuild()` function, and thus it
+ignores the usual `g:syntastic_c_gcc_<option>` variables.  The only exception
+is `g:syntastic_c_gcc_exec`, which can still be used to override the checker's
 executable.
+
+2. Please note that `clang` from LLVM 3.8.0 on Windows systems targets VC, so
+you might need to add an explicit target to the compilation flags:
+```vim
+let g:syntastic_c_compiler_options = '-target x86_64-pc-windows-gnu'
+```
