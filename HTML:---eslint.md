@@ -7,7 +7,7 @@ embedded in HTML files.  See [the project's page][0] for details.
 ## Note
 
 You can also use [eslint_d][1] (version 2.1.0 or later) instead of __ESLint__.
-Just [point][2] `g:syntastic_javascript_eslint_exec` to it.
+Just [point][2] `g:syntastic_html_eslint_exec` to it.
 
 [0]: https://github.com/nzakas/eslint
 [1]: https://github.com/mantoni/eslint_d.js
