@@ -26,6 +26,7 @@
 * Renamed `jade_lint` to [[pug_lint|Pug:---pug_lint]] (@acidjazz)
 * Renamed `pep257` to [[pydocstyle|Python:---pydocstyle]] (@rmk135)
 * Dropped support for [[ghc-mod|Haskell:---ghc-mod]] versions 5.4.0 and later (@lcd047)
+* Disabled the [[racket|Racket:---racket]] checker by default, for [security reasons][6] (lcd047)
 * Various bugs have been fixed.
 
 ## 3.7.0
@@ -274,3 +275,4 @@ There have been almost 570 commits since version 2.3.0 so the changes are simply
 [3]: https://github.com/rust-lang/rust/
 [4]: https://github.com/scrooloose/syntastic/issues/1141
 [5]: https://github.com/scrooloose/syntastic/issues/1326
+[6]: https://github.com/scrooloose/syntastic/issues/1773
