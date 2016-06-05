@@ -5,25 +5,16 @@ for details.
 
 ## Checker options
 
-In order to check header files add this to your .vimrc (this creates an empty
-`.syntastic_dummy.cu` file in your source directory):
-```vim
-let g:syntastic_cuda_check_header = 1
-```
-By default, __nvcc__ and thus syntastic, defaults to the most basic
-architecture.  This can produce false errors if the developer intends to
-compile for newer hardware and use newer features, e.g. double precision
-numbers. To pass a specific target arch to __nvcc__, e.g. add the following
-to your .vimrc:
-```vim
-let g:syntastic_cuda_arch = "sm_20"
-```
+The following options are supported:
 
-## Note
-
-This checker doesn't call the `makeprgBuild()` function, and thus it ignores
-the usual `g:syntastic_cuda_nvcc_<option>` variables.  The only exception is
-`g:syntastic_cuda_nvcc_exec`, which can still be used to override the checker's
-executable.
+<dl>
+<dt>g:syntastic_cuda_check_header (boolean; default: 0)</dt>
+<dd>Turn this on to check header files. The checher then creates an empty file <code>.syntastic_dummy.cu</code> in the current
+directory. </dd>
+<dt>g:syntastic_cuda_arch (string; default: unset)</dt>
+<dd>Target architecture for <strong>NVCC</strong>.  Set it to something like <code>'sm_20'</code>.</dd>
+<dt>g:syntastic_cuda_config_file (string; default: '.syntastic_cuda_config')</dt>
+<dd>File containing additional compilation flags to be passed to the checker, [[one option per line|Configuration-Files]].</dd>
+</dl>
 
 [0]: https://developer.nvidia.com/cuda-llvm-compiler
