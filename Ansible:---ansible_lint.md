@@ -5,4 +5,10 @@ See [the project's page at GitHub][0] for details.
 
 Only versions 2.0.4 and later of __ansible-lint__ are supported.
 
+## Note
+
+You probably need a plugin to set filetypes for Ansible playbooks, such as
+[ansible-vim][1].
+
 [0]: https://github.com/willthames/ansible-lint
+[1]: https://github.com/pearofducks/ansible-vim
