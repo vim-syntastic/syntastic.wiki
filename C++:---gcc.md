@@ -23,20 +23,11 @@ The following options are supported:
 <dd>By default syntastic looks at the first 100 lines of the file being checked, and tries to determine if it needs to include headers for some common libraries, such as glib or gtk.  It then tries to add the corresponding include directories to the compilation flags.  You can disable this behaviour by setting the above variable to 1.</dd>
 <dt>g:syntastic_cpp_auto_refresh_includes (boolean; default: 0)</dt>
 <dd>Used only if <code>g:syntastic_cpp_no_include_search</code> is set to a false value.  By default syntastic searches for common libraries only the first time the current file is checked.  Setting the above variable to 1 instructs syntastic to refresh the list of common libraries every time the current file is checked.  You can also force a refresh even when the above variable is 0, by <code>unlet</code>-ing the buffer variable <code>b:syntastic_cpp_includes</code>.</dd>
-<dt>b:syntastic_c_cflags (string; default: unset)</dt>
+<dt>b:syntastic_cpp_cflags (string; default: unset)</dt>
 <dd>Buffer-local variable.  When set, no search for common libraries is performed, and the contents of the variable are added to the compilation flags.</dd>
 <dt>g:syntastic_cpp_check_header (boolean; default: 0)</dt>
 <dd>If the current file is a header (namely if its extension is <code>h</code>, <code>hpp</code>, or <code>hh</code>), all checks are silently skipped.  You can force syntastic to check header files by setting the above variable to 1.</dd>
 </dl>
-
-The following options are supported:
-
-Alternatively you can set the buffer local variable `b:syntastic_cpp_cflags`.
-If this variable is set for the current buffer no search for additional
-libraries is done. I.e. set the variable like this:
-```vim
-let b:syntastic_cpp_cflags = '-I/usr/include/libsoup-2.4'
-```
 
 ## Notes
 
