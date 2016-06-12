@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
 For details about __ChkTeX__ see [the project's page][0].
@@ -18,3 +20,4 @@ For details about __ChkTeX__ see [the project's page][0].
 </dl>
 
 [0]: http://baruch.ev-en.org/proj/chktex/
+

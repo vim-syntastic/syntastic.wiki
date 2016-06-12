@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Karl Yngve Lervåg <karl.yngve@lervag.net>
 
 __gfortran__ is a checker for Fortran files using either [GNU Fortran][0] or
@@ -39,3 +41,4 @@ override the checker's executable.
 
 [0]: https://gcc.gnu.org/fortran/
 [1]: https://software.intel.com/en-us/fortran-compilers
+

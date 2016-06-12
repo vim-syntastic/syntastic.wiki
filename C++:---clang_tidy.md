@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Benjamin Bannier <bbannier@gmail.com>
 
 __Clang-Tidy__ is a lint tool based on [Clang][4].  See
@@ -42,3 +44,4 @@ let g:syntastic_cpp_clang_tidy_post_args = ""
 [4]: http://clang.llvm.org/
 [5]: http://clang.llvm.org/docs/ClangTools.html#extra-clang-tools
 [6]: http://clang.llvm.org/docs/LibASTMatchersTutorial.html
+

@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Gregor Uhlenheuer <kongo2002@gmail.com>
 
 ## Checker options
@@ -49,3 +51,4 @@ let g:syntastic_cpp_compiler_options = '-target x86_64-pc-windows-gnu'
 ```
 
 [0]: http://comments.gmane.org/gmane.comp.compilers.clang.devel/47991
+

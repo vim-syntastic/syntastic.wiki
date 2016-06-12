@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Steven Foote <smfoote@gmail.com>
 
 __Swiffer__ is a command line lint tool for Dust.
@@ -15,3 +17,4 @@ the [dustjs syntax highlighter][1].
 
 [0]: https://github.com/smfoote/Swiffer.js
 [1]: https://github.com/jimmyhchan/dustjs.vim
+

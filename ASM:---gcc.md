@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Joshua Rahm <joshuarahm@gmail.com>
 
 Adds checking for assembly using __gcc__. The plugin supports both the AT&T and Intel dialects.
@@ -37,3 +39,4 @@ This checker doesn't call the `makeprgBuild()` function, and thus it ignores
 the usual `g:syntastic_asm_gcc_<option>` variables.  The only exception is
 `g:syntastic_asm_gcc_exec`, which can still be used to override the checker's
 executable.
+

@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
 __textlint__ is a natural language linter for text, Markdown, and HTML files.
@@ -17,3 +19,4 @@ this to work.
 [0]: https://textlint.github.io/
 [1]: https://github.com/textlint/textlint
 [2]: https://github.com/textlint/textlint-plugin-html
+

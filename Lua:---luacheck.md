@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Thiago Bastos <tbastos@tbastos.com>
 
 [Luacheck][0] is a tool for static analysis of Lua code. In contrast
@@ -19,3 +21,4 @@ let g:syntastic_lua_luacheck_args = "--no-unused-args"
 
 [0]: https://github.com/mpeterv/luacheck
 [1]: Lua%3A---luac
+

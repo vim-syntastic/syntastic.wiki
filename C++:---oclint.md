@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  "UnCO" Lin <undercooled@lavabit.com>
 
 __OClint__ is a static code analysis tool.  See
@@ -33,3 +35,4 @@ Config files pointed to by `g:syntastic_oclint_config_file` are then ignored.
 [1]: http://clang.llvm.org/docs/JSONCompilationDatabase.html
 [2]: http://cmake.org/
 [3]: https://github.com/rizsotto/Bear
+

@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
 __Igor__ is a proofreader for DocBook SGML, man pages, and text files
@@ -14,3 +16,4 @@ for details.  The latest version can be obtained from
 [0]: https://www.freebsd.org/
 [1]: http://www.youtube.com/watch?v=sczHqUPygZY
 [2]: http://docscripts.glenbarber.us/tags/igor/
+

@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Richard Ramsden <rramsden@gmail.com>
 
 See [the project's page][0] for details.
@@ -27,3 +29,4 @@ to use it.
 
 [0]: http://elixir-lang.org/
 [1]: https://github.com/scrooloose/syntastic/issues/1141
+

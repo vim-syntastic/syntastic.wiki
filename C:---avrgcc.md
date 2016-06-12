@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Karel <karelishere@gmail.com>
 
 ## Checker option
@@ -16,3 +18,4 @@ defaults to `.syntastic_avrgcc_config`:
 ```vim
 let g:syntastic_c_avrgcc_config_file = '.config'
 ```
+

@@ -4,8 +4,11 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
 See the `Pod::Checker` module's [manual][0] for details.
 
 [0]: http://perldoc.perl.org/Pod/Checker.html
+

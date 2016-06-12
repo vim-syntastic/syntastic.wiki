@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Lucas Verney <phyks@phyks.me>
 
 __Vera++__ is a programmable tool for verification, analysis and
@@ -17,3 +19,4 @@ transformation of C++ source code.  See [the project's page][0] for details.
 </dl>
 
 [0]: https://bitbucket.org/verateam/vera/wiki/Home
+

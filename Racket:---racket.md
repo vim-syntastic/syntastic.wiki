@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Steve Bragg <steve@empresseffects.com>
 
 For information about __Racket__ see [the project's page][0].
@@ -27,3 +29,4 @@ to use it.
 
 [0]: http://racket-lang.org/
 [1]: https://github.com/scrooloose/syntastic/issues/1773
+

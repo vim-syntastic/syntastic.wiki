@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Vasily Kolesnikov <re.vkolesnikov@gmail.com>
 
 __Slim-Lint__ is a style checker for [Slim][1] files.
@@ -18,3 +20,4 @@ gem install slim_lint
 
 [0]: https://github.com/sds/slim-lint
 [1]: http://slim-lang.com/
+

@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Erik Zaadi <erik.zaadi@gmail.com>
 
 __Ansible-lint__ is a style checker for Ansible playbooks.
@@ -18,3 +20,4 @@ You probably need a plugin to set filetypes for Ansible playbooks, such as
 
 [0]: https://github.com/willthames/ansible-lint
 [1]: https://github.com/pearofducks/ansible-vim
+

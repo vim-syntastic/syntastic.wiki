@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Daniel Walker <dwalker@fifo99.com>
 
 __Sparse__ is a semantic parser for C, see [the official wiki][0] for details.
@@ -25,3 +27,4 @@ let g:syntastic_c_sparse_post_args='-gcc-base-dir ' .
 This allows __sparse__ to read __gcc__'s private include files.
 
 [0]: https://sparse.wiki.kernel.org/index.php/Main_Page
+

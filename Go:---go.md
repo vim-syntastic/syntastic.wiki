@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Kamil Kisiel <kamil@kamilkisiel.net>
 
 This syntax checker does not reformat your source code.
@@ -20,3 +22,4 @@ autocmd FileType go autocmd BufWritePre <buffer> Fmt
 <dt>g:syntastic_go_go_test_args (string; default: '-buildmode=archive')</dt>
 <dd>arguments passed to <code>go test</code>.</dd>
 </dl>
+

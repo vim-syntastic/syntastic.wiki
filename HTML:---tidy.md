@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Martin Grenfell <martin.grenfell@gmail.com>
 
 __HTML Tidy__ is a syntax checker and formatter for HTML.
@@ -40,3 +42,4 @@ let g:syntastic_html_tidy_ignore_errors = [ '<input> proprietary attribute "role
 ```
 
 [0]: http://www.html-tidy.org/
+

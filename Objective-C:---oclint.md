@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  "UnCO" Lin <undercooled@lavabit.com>
 
 __OClint__ is a static code analysis tool.  See [the official page][0]
@@ -17,3 +19,4 @@ for details.
 </dl>
 
 [0]: http://oclint.org/
+

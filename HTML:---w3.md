@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Martin Grenfell <martin.grenfell@gmail.com>
 
 __W3__ is the W3C Markup Validator for HTML.  See [the project's page][2] for
@@ -44,3 +46,4 @@ the `curl` executable.
 [2]: https://validator.w3.org/source/
 [3]: http://validator.w3.org/
 [4]: https://github.com/w3c/markup-validator/
+

@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
 __atdtool__ is a script that runs a text file through the
@@ -18,3 +20,4 @@ of spelling, style, and grammar errors.  See also:
 [1]: https://github.com/lpenz/atdtool
 [2]: http://www.afterthedeadline.com/features.slp
 [3]: https://bitbucket.org/miguelventura/after_the_deadline/wiki/Home
+

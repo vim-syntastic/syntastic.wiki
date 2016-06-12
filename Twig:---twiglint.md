@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Alexander <iam.asm89@gmail.com>
 
 __twig-lint__ is a lint tool for Twig templates.
@@ -23,3 +25,4 @@ further configuration is needed.
 
 [0]: https://github.com/asm89/twig-lint
 [1]: https://getcomposer.org/
+

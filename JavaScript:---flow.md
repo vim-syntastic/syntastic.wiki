@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Michael Robinson <mike@pagesofinterest.net>
 
 __Flow__ is a static type checker for JavaScript, written by __Facebook__.
@@ -26,3 +28,4 @@ flow init
 [0]: http://flowtype.org/
 [1]: https://github.com/sindresorhus/flow-bin
 [2]: http://flowtype.org/docs/existing.html
+

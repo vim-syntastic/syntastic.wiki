@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
 For details about __cpplint__ see [the project's page][0].
@@ -27,3 +29,4 @@ let g:syntastic_cpp_cpplint_exec = 'cpplint'
 ```
 
 [0]: https://code.google.com/p/google-styleguide/
+

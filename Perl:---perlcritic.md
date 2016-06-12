@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
 For details about __perlcritic__ see:
@@ -30,3 +32,4 @@ Just make sure to leave alone the leading `\%s:\%f:\%l:\%c:`.
 
 [0]: http://perlcritic.com/
 [1]: https://metacpan.org/module/Perl::Critic
+

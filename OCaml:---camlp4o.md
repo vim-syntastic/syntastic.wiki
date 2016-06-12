@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Török Edwin <edwintorok@gmail.com>
 
 __ocamlc__ is a compiler for Caml.  See [the project's page][0] for
@@ -58,3 +60,4 @@ For best results your current directory should be the project root
 
 [0]: http://caml.inria.fr/
 [1]: https://github.com/the-lambda-church/merlin
+

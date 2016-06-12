@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Martin Grenfell <martin.grenfell@gmail.com>
 
 This checker will use your default `ruby` command, so in case that's not
@@ -20,3 +22,4 @@ The variable `g:syntastic_ruby_exec` is also used by the
 `g:syntastic_eruby_ruby_exec`.  However, this checker doesn't
 call the `makeprgBuild()` function, and thus it ignores all other
 `g:syntastic_eruby_ruby_<option>` variables.
+

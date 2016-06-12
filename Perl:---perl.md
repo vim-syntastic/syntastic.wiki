@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 ## Maintainers
 
 * Anthony Carapetis <anthony.carapetis@gmail.com>
@@ -47,3 +49,4 @@ want to use the same interpreter for both checkers, you can override it
 locally by setting `g:syntastic_perl_perl_exec`.
 
 [0]: http://perldoc.perl.org/perlrun.html#*-c*
+

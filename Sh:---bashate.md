@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  aswna
 
 __Bashate__ is a style checker for bash scripts used by the
@@ -19,3 +21,4 @@ pip install bashate
 
 [0]: http://www.openstack.org/
 [1]: https://github.com/openstack-dev/bashate
+

@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Sebastian Kusnier <sebastian@kusnier.net>
 
 __xmllint__ is a checker and transformer tool for XML files, distributed
@@ -35,3 +37,4 @@ default.
 [2]: http://www.xmlsoft.org/xmlcatalog_man.html
 [3]: http://www.xmlsoft.org/catalog.html
 [4]: https://github.com/darcyparker/XMLCatalog
+

@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Author: Hannes Schulz <schulz@ais.uni-bonn.de>
 
 __NVCC__ is a CUDA Compiler from nVidia.  See [the project's page][0]
@@ -22,3 +24,4 @@ directory of the file being checked.</dd>
 </dl>
 
 [0]: https://developer.nvidia.com/cuda-llvm-compiler
+

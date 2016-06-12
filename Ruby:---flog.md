@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Tim Carry <tim@pixelastic.com>
 
 __flog__ is a complexity checker for Ruby files.
@@ -28,3 +30,4 @@ the two options above are rounded by syntastic towards zero (that is, `39.9`
 is taken as `39`).
 
 [0]: http://ruby.sadi.st/Flog.html
+

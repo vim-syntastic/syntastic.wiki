@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Steve Bragg <steve@empresseffects.com>
 
 __PC-Lint__ is a commercial static code analysis tool for Windows,
@@ -19,3 +21,4 @@ for details.
 
 [0]: http://www.gimpel.com/
 [1]: http://www.gimpel.com/html/pcl.htm
+

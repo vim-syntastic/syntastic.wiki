@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
 This checker uses Python's builtin `compile()` function for detecting syntax errors.
@@ -39,3 +41,4 @@ The checker needs __Python__ version 2.6 or later.
 
 [0]: https://docs.python.org/reference/lexical_analysis.html#encoding-declarations
 [1]: https://noseofyeti.readthedocs.org/en/latest/
+

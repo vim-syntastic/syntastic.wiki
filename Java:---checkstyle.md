@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Dmitry Geurkov <d.geurkov@gmail.com>
 
 __Checkstyle__ is a style checker for Java.
@@ -40,3 +42,4 @@ include the __checkstyle__ jar and all of its dependencies.
 [2]: http://checkstyle.sourceforge.net/cmdline.html#Usage_by_Classpath_update
 [3]: http://iweb.dl.sourceforge.net/project/checkstyle/checkstyle/
 [4]: http://search.maven.org/#search|gav|1|g%3A%22com.puppycrawl.tools%22%20AND%20a%3A%22checkstyle%22
+

@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Martin Grenfell <martin.grenfell@gmail.com>
 
 __HTML Tidy__ is a syntax checker and formatter for HTML.
@@ -25,3 +27,4 @@ Alternatively, you can ignore messages using the general mechanisms of
 See `:help 'syntastic_quiet_messages'` for details.
 
 [0]: http://tidy.sourceforge.net/
+

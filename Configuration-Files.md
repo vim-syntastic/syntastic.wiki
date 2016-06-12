@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Currently, the following checkers can read some of their options from
 configuration files:
 
@@ -80,3 +82,4 @@ filename
 In the same vein, `=` in options not special in any way.  As stated
 above, everything on a line (except lines starting with `-I`, as noted)
 is considered an "option" and escaped.
+

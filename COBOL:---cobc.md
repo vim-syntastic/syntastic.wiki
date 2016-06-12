@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
 For details about __cobc__ see [OpenCOBOL][0].
@@ -37,3 +39,4 @@ is `g:syntastic_cobol_cobc_exec`, which can still be used to override the
 checker's executable.
 
 [0]: http://www.opencobol.org/
+

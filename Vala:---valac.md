@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Konstantin Stepanov (me@kstep.me)
 
 __valac__ is a compiler for Vala.  See [the project's page][0] for
@@ -25,3 +27,4 @@ the `g:syntastic_vala_vapidirs` array in your .vimrc or .lvimrc with
 
 [0]: https://wiki.gnome.org/Projects/Vala
 [1]: http://www.vim.org/scripts/script.php?script_id=441
+

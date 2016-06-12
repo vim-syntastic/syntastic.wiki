@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
 __Cppcheck__ is a static analysis tool for C/C++ code.
@@ -17,3 +19,4 @@ none is given, the filename defaults to `.syntastic_cppcheck_config`. This file
 is expected to contain [[one cppcheck option per line|Configuration-Files]].
 
 [0]: http://cppcheck.sourceforge.net/
+

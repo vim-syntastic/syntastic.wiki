@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Martin Grenfell <martin.grenfell@gmail.com>
 
 __JSLint__ is a code quality checker for JavaScript.
@@ -25,3 +27,4 @@ Setting this variable to the empty string `""` is allowed, and instructs
 syntastic to call `jslint` with no options.
 
 [0]: http://www.jslint.com/
+

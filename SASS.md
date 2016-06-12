@@ -4,6 +4,9 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 * [[sass|SASS:---sass]]
 * [[sass_lint|SASS:---sass_lint]]
 * [[sassc|SASS:---sassc]]
+

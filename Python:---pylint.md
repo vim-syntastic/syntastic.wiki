@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Author: Parantapa Bhattacharya <parantapa@gmail.com>
 
 __Pylint__ is a code checker for Python.  See [the project's page][0]
@@ -30,3 +32,4 @@ let g:syntastic_python_pylint_post_args = '--msg-template="{path}:{line}:{column
 ```
 
 [0]: http://www.pylint.org/
+

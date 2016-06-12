@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
 This is a syntax checker for YAML 1.1 using the Perl module [`YAML::XS`][0].
@@ -28,3 +30,4 @@ to use the same interpreter for both checkers, you can override it
 locally by setting `g:syntastic_yaml_yamlxs_exec`.
 
 [0]: https://metacpan.org/pod/YAML::XS
+

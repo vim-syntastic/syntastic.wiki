@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
 This is a style checker for [R][0] files, using the __R__ package
@@ -48,3 +50,4 @@ executable.
 [0]: http://www.r-project.org/
 [1]: http://cran.r-project.org/web/packages/lint/
 [2]: http://cran.r-project.org/web/packages/lint/lint.pdf
+

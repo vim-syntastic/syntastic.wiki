@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainers:
 * Jochen Keil <jochen.keil@gmail.com>
 * Dmitry Geurkov <d.geurkov@gmail.com>
@@ -61,3 +63,4 @@ This will write the relevant classpath to a `.syntastic_javac_config` file.
 [0]: http://ant.apache.org/
 [1]: http://gradle.org/
 [2]: https://github.com/Scuilion/gradle-syntastic-plugin
+

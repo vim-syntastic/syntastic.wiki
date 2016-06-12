@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Maksim Ryzhikov <rv.maksim@gmail.com>
 
 __dartanalyzer__ is a static analysis tool for [Dart][0].  See the
@@ -11,3 +13,4 @@ __dartanalyzer__ is a static analysis tool for [Dart][0].  See the
 
 [0]: https://www.dartlang.org/
 [1]: https://www.dartlang.org/tools/analyzer/
+

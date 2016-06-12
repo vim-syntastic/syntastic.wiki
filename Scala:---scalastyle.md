@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
 __Scalastyle__ is a style checker for Scala.
@@ -22,3 +24,4 @@ Syntastic uses the [command line version][1] of __Scalastyle__.
 
 [0]: http://www.scalastyle.org/
 [1]: http://www.scalastyle.org/command-line.html
+

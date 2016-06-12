@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Charles Beynon <etothepiipower@gmail.com>
 
 __Markdown lint tool__ is a style checker for Markdown files.
@@ -31,3 +33,4 @@ let g:syntastic_markdown_mdl_args = ''
 
 [0]: https://github.com/mivok/markdownlint
 [1]: https://github.com/igorshubovych/markdownlint-cli
+

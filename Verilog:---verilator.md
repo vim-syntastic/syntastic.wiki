@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Kocha <kocha.lsifrontend@gmail.com>
 
 ## Checker options
@@ -33,3 +35,4 @@ This checker doesn't call the `makeprgBuild()` function, and thus it ignores
 the usual `g:syntastic_verilog_verilator_<option>` variables.  The only
 exception is `g:syntastic_verilog_verilator_exec`, which can still be used to
 override the checker's executable.
+

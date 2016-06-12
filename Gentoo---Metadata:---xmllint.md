@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  James Rowe <jnrowe@gmail.com>
 
 The DTDs required to validate `metadata.xml` files are available in
@@ -16,3 +18,4 @@ xmlcatalog --create --add rewriteURI http://www.gentoo.org/dtd/ \
 See [xmlcatalog][0] for more information.
 
 [0]: http://www.xmlsoft.org/catalog.html
+

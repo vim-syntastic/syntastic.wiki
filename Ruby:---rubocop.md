@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Recai Oktaş <roktas@bil.omu.edu.tr>
 
 __Rubocop__ is a style checker for Ruby.  See [the project's page][0]
@@ -52,3 +54,4 @@ problems if you do it.
 [3]: http://rbenv.org/
 [4]: https://rvm.io/
 [5]: https://github.com/bbatsov/rubocop/issues/1819
+

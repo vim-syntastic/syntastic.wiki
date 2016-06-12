@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
 __Validator__ is a non-DTD-based HTML checker.  See [the project's page][2]
@@ -51,3 +53,4 @@ to override the path to the `curl` executable.
 [2]: http://validator.github.io/validator/
 [3]: http://curl.haxx.se/
 [4]: http://curl.haxx.se/docs/manpage.html#EXIT
+

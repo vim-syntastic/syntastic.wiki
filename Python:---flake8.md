@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 ## Authors
 
 * Sylvain Soliman <Sylvain.Soliman+git@gmail.com>
@@ -18,3 +20,4 @@ Batchelder's [McCabe script][2].  See [the project's page][3], or
 [2]: http://nedbatchelder.com/blog/200803/python_code_complexity_microtool.html
 [3]: https://gitlab.com/pycqa/flake8
 [4]: http://flake8.readthedocs.org/
+

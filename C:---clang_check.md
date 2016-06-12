@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Benjamin Bannier <bbannier@gmail.com>
 
 __ClangCheck__ is a wrapper around Clang's [LibTooling][4].  See
@@ -34,3 +36,4 @@ let g:syntastic_c_clang_check_post_args = ""
 [2]: http://cmake.org/
 [3]: https://github.com/rizsotto/Bear
 [4]: http://clang.llvm.org/docs/LibTooling.html
+

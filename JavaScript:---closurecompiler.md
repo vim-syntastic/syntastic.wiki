@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Motohiro Takayama <mootoh@gmail.com>
 
 __Closure Compiler__ is a compiler for JavaScript maintained by Google.
@@ -26,3 +28,4 @@ Otherwise set `g:syntastic_javascript_closurecompiler_path` to point to
 the __Closure Compiler__ jar.
 
 [0]: https://developers.google.com/closure/compiler/
+

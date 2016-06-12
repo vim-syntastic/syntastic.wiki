@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
 __Vimlint__ is a lint checker for VimL written in pure VimL, based on Yukihiro
@@ -47,3 +49,4 @@ the usual `g:syntastic_vim_vimlint_<option>` variables.
 
 [0]: https://github.com/ynkdir/vim-vimlparser/
 [1]: https://github.com/syngan/vim-vimlint/
+

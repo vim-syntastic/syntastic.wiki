@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
 __Splint__ is a tool for statically checking C programs for security
@@ -17,3 +19,4 @@ vulnerabilities, see [the official page][0] for details.
 </dl>
 
 [0]: http://www.splint.org/
+

@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Checkers that were supported by previous versions of syntastic:
 
 * [[Checkers supported by syntastic 3.7.0|(v3.7.0)---Syntax-Checkers]]
@@ -16,7 +18,6 @@ Checkers that were supported by previous versions of syntastic:
 
 The development version of syntastic supports checkers for the following
 languages:
-
 
  [[ActionScript]]  
  [[Ada]]  
@@ -141,3 +142,4 @@ languages:
  [[Z80]]  
  [[Zope Page Templates|Zope---Page---Templates]]  
  [[Zsh]]  
+

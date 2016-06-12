@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
 __Prospector__ is a static analysis tool for Python.  It brings together
@@ -21,3 +23,4 @@ Syntastic supports __Prospector__ version 0.7 or later.
 [3]: https://github.com/PyCQA/pydocstyle
 [4]: https://launchpad.net/pyflakes
 [5]: http://nedbatchelder.com/blog/200803/python_code_complexity_microtool.html
+

@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Thomas Boyt <me@thomasboyt.com>
 
 __JSXHint__ is a wrapper around [JSHint][0] for linting JSX syntax,
@@ -70,3 +72,4 @@ replacement for __JSXHint__.
 [4]: https://github.com/strml/jsxhint
 [6]: https://github.com/STRML/JSXHint/issues/45
 [7]: https://github.com/jaxbot/syntastic-react
+

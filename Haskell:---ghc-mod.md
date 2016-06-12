@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Anthony Carapetis <anthony.carapetis@gmail.com>
 
 __ghc-mod__ is a backend command to enrich Haskell programming on
@@ -24,3 +26,4 @@ let g:syntastic_haskell_ghc_mod_exec = 'ghc-mod.sh'
 [0]: http://www.mew.org/~kazu/proj/ghc-mod/en/
 [1]: https://gist.github.com/lcd047/7796203
 [2]: https://github.com/eagletmt/ghcmod-vim
+

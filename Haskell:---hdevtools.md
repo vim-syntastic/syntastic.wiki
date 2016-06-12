@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Anthony Carapetis <anthony.carapetis@gmail.com>
 
 __hdevtools__ is a backend for text editor plugins.
@@ -21,3 +23,4 @@ set tabstop=8
 ```
 
 [0]: https://github.com/bitc/hdevtools/
+

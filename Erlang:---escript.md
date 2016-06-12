@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Pawel Salata <rockplayer.pl@gmail.com>
 
 __escript__ is an interpreter for [Erlang][0] programs.  See the tool's
@@ -17,3 +19,4 @@ let g:syntastic_erlc_include_path = 'ebin' " ebin is where the beam files are lo
 
 [0]: http://www.erlang.org/
 [1]: http://www.erlang.org/doc/man/escript.html
+

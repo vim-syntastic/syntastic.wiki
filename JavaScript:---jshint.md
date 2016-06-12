@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Martin Grenfell <martin.grenfell@gmail.com>
 
 __JSHint__ is a tool to detect errors and potential problems in
@@ -43,3 +45,4 @@ set tabstop=4
 [0]: http://jshint.com/
 [1]: http://jshint.com/docs/options/#indent
 [2]: http://jshint.com/docs/
+

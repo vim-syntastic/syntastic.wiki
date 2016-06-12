@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Gregor Uhlenheuer <kongo2002@gmail.com>
 
 ## Checker options
@@ -37,3 +39,4 @@ This checker doesn't call the `makeprgBuild()` function, and thus it ignores
 the usual `g:syntastic_objcpp_gcc_<option>` variables.  The only exception
 is `g:syntastic_objcpp_gcc_exec`, which can still be used to override the
 checker's executable.
+

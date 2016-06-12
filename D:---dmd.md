@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Alfredo Di Napoli <alfredo.dinapoli@gmail.com>
 
 ## Checker options
@@ -39,3 +41,4 @@ This checker doesn't call the `makeprgBuild()` function, and thus it ignores
 the usual `g:syntastic_d_dmd_<option>` variables.  The only exception is
 `g:syntastic_d_dmd_exec`, which can still be used to override the checker's
 executable.
+

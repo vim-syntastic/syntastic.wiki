@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Nicolas Wu <nicolas.wu@gmail.com>
 
 __HLint__ is a linter and style checker for Haskell.
@@ -20,3 +22,4 @@ set tabstop=8
 ```
 
 [0]: http://community.haskell.org/~ndm/hlint/
+

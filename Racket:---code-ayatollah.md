@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
 __code-ayatollah__ is a style checker for Racket, written by Eli
@@ -28,3 +30,4 @@ set tabstop=8
 
 [0]: http://tmp.barzilay.org/code-ayatollah.rkt
 [1]: http://racket-lang.org/
+

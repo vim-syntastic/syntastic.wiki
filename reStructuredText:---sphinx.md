@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Buck Evan <buck@yelp.com>
 
 __sphinx__ is a checker for documentation files written in the Sphinx dialect
@@ -44,3 +46,4 @@ directory, so it might be advantageous to avoid quitting Vim between checker
 runs.
 
 [0]: http://sphinx-doc.org/
+

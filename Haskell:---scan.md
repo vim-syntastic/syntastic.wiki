@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
 __scan__ is a style checker for Haskell.  See [the project's page][0]
@@ -20,3 +22,4 @@ set tabstop=8
 ```
 
 [0]: http://projects.haskell.org/style-scanner/
+

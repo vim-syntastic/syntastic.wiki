@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  Joshua Rahm <joshuarahm@gmail.com>
 
 __cgc__ is a compiler that translates Cg or GLSL programs into OpenGL
@@ -26,3 +28,4 @@ The variable `g:syntastic_glsl_options` can be used to pass additional
 arguments to `cgc`.
 
 [0]: http://http.developer.nvidia.com/Cg/cgc.html
+

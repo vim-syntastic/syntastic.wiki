@@ -4,6 +4,8 @@ This file exists only as a historic reference.  Documentation for syntastic
 checkers is now included in the manual, please see `:help syntastic-checkers`
 in Vim.
 
+- - -
+
 Maintainer:  LCD 47 <lcd047@gmail.com>
 
 __Standard__ is a code style checker for JavaScript.
@@ -23,3 +25,4 @@ let g:syntastic_javascript_standard_generic = 1
 
 [0]: https://github.com/feross/standard
 [1]: https://github.com/JedWatson/happiness
+
