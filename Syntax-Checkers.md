@@ -1,4 +1,10 @@
-Checkers that were supported by released versions of syntastic:
+# This file is no longer maintained
+
+This file exists only as a historic reference.  Documentation for syntastic
+checkers is now included in the manual, please see `:help syntastic-checkers`
+in Vim.
+
+Checkers that were supported by previous versions of syntastic:
 
 * [[Checkers supported by syntastic 3.7.0|(v3.7.0)---Syntax-Checkers]]
 * [[Checkers supported by syntastic 3.6.0|(v3.6.0)---Syntax-Checkers]]

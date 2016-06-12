@@ -1,3 +1,9 @@
+# This file is no longer maintained
+
+This file exists only as a historic reference.  Documentation for syntastic
+checkers is now included in the manual, please see `:help syntastic-checkers`
+in Vim.
+
 Maintainer:  Daniel Walker <dwalker@fifo99.com>
 
 __Sparse__ is a semantic parser for C, see [the official wiki][0] for details.

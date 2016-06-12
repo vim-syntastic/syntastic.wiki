@@ -1,3 +1,9 @@
+# This file is no longer maintained
+
+This file exists only as a historic reference.  Documentation for syntastic
+checkers is now included in the manual, please see `:help syntastic-checkers`
+in Vim.
+
 Maintainer:  Michael Robinson <mike@pagesofinterest.net>
 
 __Flow__ is a static type checker for JavaScript, written by __Facebook__.

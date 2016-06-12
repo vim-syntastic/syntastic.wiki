@@ -1,3 +1,9 @@
+# This file is no longer maintained
+
+This file exists only as a historic reference.  Documentation for syntastic
+checkers is now included in the manual, please see `:help syntastic-checkers`
+in Vim.
+
 Maintainer:  Alexander <iam.asm89@gmail.com>
 
 __twig-lint__ is a lint tool for Twig templates.

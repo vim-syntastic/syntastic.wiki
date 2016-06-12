@@ -1,3 +1,9 @@
+# This file is no longer maintained
+
+This file exists only as a historic reference.  Documentation for syntastic
+checkers is now included in the manual, please see `:help syntastic-checkers`
+in Vim.
+
 Maintainer:  Sebastian Tramp <mail@sebastian.tramp.name>
 
 __rapper__ is an RDF parsing and serializing utility.

@@ -1,3 +1,9 @@
+# This file is no longer maintained
+
+This file exists only as a historic reference.  Documentation for syntastic
+checkers is now included in the manual, please see `:help syntastic-checkers`
+in Vim.
+
 Maintainer:  Thiago Bastos <tbastos@tbastos.com>
 
 [Luacheck][0] is a tool for static analysis of Lua code. In contrast

@@ -1,3 +1,9 @@
+# This file is no longer maintained
+
+This file exists only as a historic reference.  Documentation for syntastic
+checkers is now included in the manual, please see `:help syntastic-checkers`
+in Vim.
+
 Maintainer:  Karl Yngve Lervåg <karl.yngve@lervag.net>
 
 __gfortran__ is a checker for Fortran files using either [GNU Fortran][0] or

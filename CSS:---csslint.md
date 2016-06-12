@@ -1,3 +1,9 @@
+# This file is no longer maintained
+
+This file exists only as a historic reference.  Documentation for syntastic
+checkers is now included in the manual, please see `:help syntastic-checkers`
+in Vim.
+
 Maintainer:  Ory Band <oryband@gmail.com>
 
 __CSSLint__ is a lint tool for Cascading Stylesheets.

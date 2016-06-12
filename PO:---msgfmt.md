@@ -1,3 +1,9 @@
+# This file is no longer maintained
+
+This file exists only as a historic reference.  Documentation for syntastic
+checkers is now included in the manual, please see `:help syntastic-checkers`
+in Vim.
+
 Maintainer:  Ryo Okubo <syucream1031@gmail.com>
 
 __msgfmt__ is a compiler for [gettext][0] [Portable Object][1] translation files.

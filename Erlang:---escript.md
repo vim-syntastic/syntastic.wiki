@@ -1,3 +1,9 @@
+# This file is no longer maintained
+
+This file exists only as a historic reference.  Documentation for syntastic
+checkers is now included in the manual, please see `:help syntastic-checkers`
+in Vim.
+
 Maintainer:  Pawel Salata <rockplayer.pl@gmail.com>
 
 __escript__ is an interpreter for [Erlang][0] programs.  See the tool's
