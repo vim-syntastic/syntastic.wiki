@@ -233,7 +233,7 @@ This would cause all items in the returned loclist to have the given
 
 Pass in `'subtype': 'Style'` to cause all location list items to be
 marked as "Style" errors rather than syntax errors. This is useful for
-tools like [PHP mess detector][0].
+tools like [PHP mess detector][phpmd].
 
 Currently, the postprocessing functions that can be specified are:
 
@@ -298,15 +298,11 @@ If your new checker handles a filetype previously unknown to syntastic, you
 should also add it to `s:defaultCheckers` in `plugin/syntastic/registry.vim`.
 If you don't, syntastic won't suggest the new filetype in command completions.
 
-Last but not least, write a short description of the checker and include it in
-the message announcing your pull request (this information will eventually be
-added to the [wiki][1]).  If your checker has non-standard options, or if it
-needs special installation steps, a non-obvious workflow, special Vim options,
-etc., make sure to document those too.  Please avoid duplicating information
-that can be easily found in the checker's official manual though.
-
-Also, please avoid updating the [wiki][1] before your pull request is actually
-merged.
+Last but not least, add a short description of the checker to the manual.  If
+your checker has non-standard options, or if it needs special installation
+steps, a non-obvious workflow, special Vim options, etc., make sure to
+document those too.  Please avoid duplicating information that can be easily
+found in the checker's official documentation though.
 
 <a name="duplicates"></a>
 
@@ -426,5 +422,4 @@ Syntastic won't try to register your checker until it actually has to
 run it, so normally you shouldn't need to worry about your plugin being
 loaded before, or after syntastic.
 
-[0]: http://phpmd.org/
-[1]: https://github.com/scrooloose/syntastic/wiki/Syntax-Checkers
+[phpmd]:            http://phpmd.org/
