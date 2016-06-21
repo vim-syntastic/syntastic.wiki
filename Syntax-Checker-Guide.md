@@ -220,7 +220,9 @@ call. They are set with `:let`, so don't escape spaces.
 * `subtype` - all errors will be assigned the given subtype
 * `preprocess` - a function to be applied to the checker's output before being parsed by syntastic
 * `postprocess` - a list of functions to be applied to the parsed error list
-* `cwd` - change directory to the given path before running the checker
+* `cwd` - change directory to the given path before running the checker (hint:
+  this doesn't do what you think, you should almost never use it for "normal"
+  checkers)
 * `env` - a dict containing environment variables to set before running the checker
 * `returns` - a list of valid exit codes for the checker
 
