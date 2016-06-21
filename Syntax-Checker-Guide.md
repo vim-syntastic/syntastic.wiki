@@ -221,8 +221,8 @@ call. They are set with `:let`, so don't escape spaces.
 * `preprocess` - a function to be applied to the checker's output before being parsed by syntastic
 * `postprocess` - a list of functions to be applied to the parsed error list
 * `cwd` - change directory to the given path before running the checker (hint:
-  this doesn't do what you think, you should almost never use it for "normal"
-  checkers)
+  this doesn't work the way you think, you should probably __never__ use it if
+  your checker doesn't return full paths)
 * `env` - a dict containing environment variables to set before running the checker
 * `returns` - a list of valid exit codes for the checker
 
