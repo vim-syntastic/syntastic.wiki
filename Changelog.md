@@ -24,6 +24,7 @@
 * Added `ttl` checker for RDF Turtle (@selliera)
 * Added `eslint` checker for JavaScriot in HTML files (@lcd047)
 * Added `sass_lint` checker for SASS and SCSS (@lcd047)
+* Added `tern_lint` checker for JavaScript (@lcd047)
 * Renamed `jade_lint` to `pug_lint` (@acidjazz)
 * Renamed `pep257` to `pydocstyle` (@rmk135)
 * Dropped support for `ghc-mod` versions 5.4.0 and later (@lcd047)
