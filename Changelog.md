@@ -27,6 +27,7 @@
 * Added `tern_lint` checker for JavaScript (@lcd047)
 * Renamed `jade_lint` to `pug_lint` (@acidjazz)
 * Renamed `pep257` to `pydocstyle` (@rmk135)
+* Renamed `pep8` to `pycodestyle` (@lcd047)
 * Dropped support for `ghc-mod` versions 5.4.0 and later (@lcd047)
 * Disabled the `racket` checker by default, for [security reasons][6] (@lcd047)
 * Moved checker docs from the wiki to the manual (@lcd047)
