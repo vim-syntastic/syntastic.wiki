@@ -398,12 +398,12 @@ and `Postprocess` options to `SyntasticMake()`, rather than the usual
 let loclist = SyntasticMake({
         \ 'makeprg': makeprg,
         \ 'errorformat': errorformat,
-        \ 'Preprocess': 'my_preprocess',
-        \ 'Postprocess': ['my_postprocess'] })
+        \ 'Preprocess': 'MyPreprocess',
+        \ 'Postprocess': ['MyPostprocess'] })
 ```
-This will tell syntastic to call `my_preprocess()` and
-`my_postprocess()`, rather than `syntastic#preprocess#my_preprocess()`
-and `syntastic#postprocess#my_postprocess()` it would normally call.
+This will tell syntastic to call global funcions `MyPreprocess()` and
+`MyPostprocess()`, rather than `syntastic#preprocess#MyPreprocess()`
+and `syntastic#postprocess#MyPostprocess()` it would normally call.
 
 If your checker adds a filetype previously unknown to syntastic and you
 care about proper tab completion, you need to tell syntastic about it.
