@@ -22,7 +22,7 @@
 * Added `pyang` validator for YANG data models (@jdowner)
 * Added `rapper` checker for RDF Turtle and RDF TriG (@seebi)
 * Added `ttl` checker for RDF Turtle (@selliera)
-* Added `eslint` checker for JavaScriot in HTML files (@lcd047)
+* Added `eslint` checker for JavaScript in HTML files (@lcd047)
 * Added `sass_lint` checker for SASS and SCSS (@lcd047)
 * Added `tern_lint` checker for JavaScript (@lcd047)
 * Renamed `jade_lint` to `pug_lint` (@acidjazz)
@@ -31,6 +31,7 @@
 * Dropped support for `ghc-mod` versions 5.4.0 and later (@lcd047)
 * Disabled the `racket` checker by default, for [security reasons][6] (@lcd047)
 * Moved checker docs from the wiki to the manual (@lcd047)
+* Removed the __tsc__ checker for TypeScript (@lcd047)
 * Various bugs have been fixed.
 
 ## 3.7.0
