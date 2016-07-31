@@ -26,6 +26,7 @@
 * Added `sass_lint` checker for SASS and SCSS (@lcd047)
 * Added `tern_lint` checker for JavaScript (@lcd047)
 * Added `iasl` checker for ASL (@Lekensteyn)
+* Added `avrgcc` checker for AVR C++ sources (@sentinelt)
 * Renamed `jade_lint` to `pug_lint` (@acidjazz)
 * Renamed `pep257` to `pydocstyle` (@rmk135)
 * Renamed `pep8` to `pycodestyle` (@lcd047)
