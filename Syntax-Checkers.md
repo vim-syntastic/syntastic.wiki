@@ -1,8 +1,8 @@
 # This file is no longer maintained
 
 This file exists only as a historic reference.  Documentation for syntax
-checkers in syntastic versions later than 3.7.0 is included in the manual,
-please see `:help syntastic-checkers` in Vim.
+checkers in syntastic versions later than 3.7.0 is included in the manual.
+Please see `:help syntastic-checkers` in Vim.
 
 - - -
 
