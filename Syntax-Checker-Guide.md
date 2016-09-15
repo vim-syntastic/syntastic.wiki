@@ -418,8 +418,12 @@ else
     let g:syntastic_extra_filetypes = ['<filetype>']
 endif
 ```
-Syntastic won't try to register your checker until it actually has to
-run it, so normally you shouldn't need to worry about your plugin being
+Syntastic won't try to register your checker until it actually has to run it.
+Consequently, adding the above piece of code to the plugin file itself won't
+work.  You need to add it to a script that gets run at _initialization_ time,
+e.g. to a file `plugin/your_plugin.vim` in the root directory of your plugin.
+
+On the positive side, you shouldn't need to worry about your plugin being
 loaded before, or after syntastic.
 
 [phpmd]:            http://phpmd.org/
