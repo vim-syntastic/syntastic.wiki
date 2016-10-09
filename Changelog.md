@@ -4,6 +4,7 @@
 
 * New option `g:syntastic_nested_autocommands` (@lcd047)
 * New flag `g:syntastic_auto_loc_list = 3` (@jasontibbitts)
+* Refactor registry code to allow running checkers for "foreign" filetypes (@lcd047)
 * Various bugs have been fixed.
 
 ### Syntax checker changes
