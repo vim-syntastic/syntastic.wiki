@@ -1,4 +1,4 @@
-## Development version
+## 3.8.0
 
 ### Core changes
 
@@ -36,7 +36,8 @@
 * Dropped support for `ghc-mod` versions 5.4.0 and later (@lcd047)
 * Disabled the `racket` checker by default, for [security reasons][6] (@lcd047)
 * Moved checker docs from the wiki to the manual (@lcd047)
-* Removed the __tsc__ checker for TypeScript (@lcd047)
+* Removed the `tsc` checker for TypeScript (@lcd047)
+* Removed the `ghc_mod` checker for Haskell (@lcd047)
 * Various bugs have been fixed.
 
 ## 3.7.0
