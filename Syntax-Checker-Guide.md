@@ -1,5 +1,12 @@
 - - -
 
+# Syntastic API is undergoing changes
+
+New checkers are not accepted until the new API stabilizes.<br>
+The document below is now obsolete, and shall be updated in due time.
+
+- - -
+
 1\.  [Checker directory structure](#checkerdirectorystructure)  
 2\.  [Checker anatomy](#checkeranatomy)  
 2.1\.  [`IsAvailable()` callback](#isavailablecallback)  
