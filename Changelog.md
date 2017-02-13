@@ -1,3 +1,14 @@
+## Development version
+
+### Core changes
+
+* Various bugs have been fixed.
+
+### Syntax checker changes
+
+* Minimum version required for `flow` is now 0.34.0 (@lcd047)
+* Various bugs have been fixed.
+
 ## 3.8.0
 
 ### Core changes
