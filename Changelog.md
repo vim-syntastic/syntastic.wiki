@@ -6,6 +6,7 @@
 
 ### Syntax checker changes
 
+* Added `hadolint` checker for dockerfiles (@jbro)
 * Minimum version required for `flow` is now 0.34.0 (@lcd047)
 * Various bugs have been fixed.
 
