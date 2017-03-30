@@ -6,6 +6,7 @@
 
 ### Syntax checker changes
 
+* Added `dscanner` checker for D files (@ANtlord)
 * Added `solium` checker for Solidity files (@mvdbos)
 * Added `hadolint` checker for dockerfiles (@jbro)
 * Minimum version required for `flow` is now 0.34.0 (@lcd047)
