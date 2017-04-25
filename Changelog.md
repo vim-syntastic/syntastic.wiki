@@ -12,6 +12,7 @@
 * Added `lint` checker for Julia files (@lcd047)
 * Added `dennis` checker for `gettext` PO files (@lcd047)
 * Added `bandit` security linter for Python (@lcd047)
+* Added `cppclean` checker for C and C++ (@lcd047)
 * Minimum version required for `flow` is now 0.34.0 (@lcd047)
 * Various bugs have been fixed.
 
