@@ -16,6 +16,7 @@
 * Added `flawfinder` checker for C and C++ (@lcd047)
 * Added `cmakelint` checker for CMake (@lcd047)
 * Added `phpstan` checker for PHP (@przepompownia)
+* Added `coffee_jshint` checker for CoffeeScript (@talos)
 * Minimum version required for `flow` is now 0.34.0 (@lcd047)
 * Various bugs have been fixed.
 
