@@ -17,7 +17,8 @@
 * Added `cmakelint` checker for CMake (@lcd047)
 * Added `phpstan` checker for PHP (@przepompownia)
 * Added `coffee_jshint` checker for CoffeeScript (@talos)
-* Added ``pug_lint_vue checker for Vue.js (@pixelastic)
+* Added `pug_lint_vue` checker for Vue.js (@pixelastic)
+* Added `perl6` checker for Perl 6 (@nxadm)
 * Minimum version required for `flow` is now 0.34.0 (@lcd047)
 * Various bugs have been fixed.
 
