@@ -1,4 +1,4 @@
-## Development version
+## 3.9.0
 
 ### Core changes
 
@@ -21,6 +21,7 @@
 * Added `perl6` checker for Perl 6 (@nxadm)
 * Added `solhint` checker for Solidity (@sohkai)
 * Minimum version required for `flow` is now 0.34.0 (@lcd047)
+* Cleared defaults for config file names, for [security reasons][7] (@lcd047)
 * Various bugs have been fixed.
 
 ## 3.8.0
@@ -305,10 +306,11 @@ There have been almost 570 commits since version 2.3.0 so the changes are simply
 * Many new and updated checkers.
 * Refactor most checkers to use a new system of makeprg generation. This allows users to override parts of the syntax checker shell command easily. See `:help syntastic-config-makeprg`.
 
-[0]: https://github.com/scrooloose/syntastic/issues/1013
+[0]: https://github.com/vim-syntastic/syntastic/issues/1013
 [1]: https://github.com/jdonaldson/vaxe
 [2]: http://ncannasse.fr/projects/hss
 [3]: https://github.com/rust-lang/rust/
-[4]: https://github.com/scrooloose/syntastic/issues/1141
-[5]: https://github.com/scrooloose/syntastic/issues/1326
-[6]: https://github.com/scrooloose/syntastic/issues/1773
+[4]: https://github.com/vim-syntastic/syntastic/issues/1141
+[5]: https://github.com/vim-syntastic/syntastic/issues/1326
+[6]: https://github.com/vim-syntastic/syntastic/issues/1773
+[7]: https://github.com/vim-syntastic/syntastic/issues/2170
