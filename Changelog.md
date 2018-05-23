@@ -21,7 +21,7 @@
 * Added `perl6` checker for Perl 6 (@nxadm)
 * Added `solhint` checker for Solidity (@sohkai)
 * Minimum version required for `flow` is now 0.34.0 (@lcd047)
-* Cleared defaults for config file names, for [security reasons][7] (@lcd047)
+* Cleared defaults for config file names, for [security reasons][7] (cf. [CVE-2018-11319](http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2018-11319)) (@lcd047)
 * Various bugs have been fixed.
 
 ## 3.8.0
