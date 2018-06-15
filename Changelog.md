@@ -1,3 +1,14 @@
+## Development version
+
+### Core changes
+
+* Various bugs have been fixed.
+
+### Syntax checker changes
+
+* Added `golangci_lint` linter aggregator for Go (@elvis)
+* Various bugs have been fixed.
+
 ## 3.9.0
 
 ### Core changes
