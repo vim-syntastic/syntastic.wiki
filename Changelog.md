@@ -7,6 +7,7 @@
 ### Syntax checker changes
 
 * Added `golangci_lint` linter aggregator for Go (@elvis)
+* Added `remark_lint` style checker for Markdown (@pixelastic)
 * Various bugs have been fixed.
 
 ## 3.9.0
