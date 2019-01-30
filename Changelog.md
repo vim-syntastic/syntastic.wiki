@@ -9,6 +9,8 @@
 * Added `golangci_lint` linter aggregator for Go (@elvis)
 * Added `remark_lint` style checker for Markdown (@pixelastic)
 * Added `lynt` linter for JavaScript and TypeScript (@lcd047)
+* Added checker `validator` for SVG and xHTML (@kevinoid)
+* Added checker `w3` for SVG and xHTML (@kevinoid)
 * Various bugs have been fixed.
 
 ## 3.9.0
