@@ -1,5 +1,9 @@
 ## Development version
 
+### Core changes
+
+* Various bugs have been fixed.
+
 ### Syntax checker changes
 
 * Added `shfmt` linter for sh (@lcd047)
