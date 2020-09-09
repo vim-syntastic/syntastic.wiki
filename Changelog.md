@@ -6,6 +6,7 @@
 
 ### Syntax checker changes
 
+* Added `sorbet` checker for Ruby files (@tomm)
 * Added `shfmt` linter for sh (@lcd047)
 * Removed the `valac` checker for Vala (@lcd047)
 
