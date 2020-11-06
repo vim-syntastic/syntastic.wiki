@@ -6,6 +6,7 @@
 
 ### Syntax checker changes
 
+* Added `twigcs` checker for Twig templates (@Ciloe)
 * Added `sorbet` checker for Ruby files (@tomm)
 * Added `shfmt` linter for sh (@lcd047)
 * Removed the `lint` checker for Julia (@lcd047)
