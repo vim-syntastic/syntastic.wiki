@@ -9,6 +9,7 @@
 * Added `twigcs` checker for Twig templates (@Ciloe)
 * Added `sorbet` checker for Ruby files (@tomm)
 * Added `shfmt` linter for sh (@lcd047)
+* Renamed `perl6` to `raku` (@lcd047)
 * Removed the `lint` checker for Julia (@lcd047)
 * Removed the `valac` checker for Vala (@lcd047)
 
