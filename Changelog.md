@@ -1,3 +1,7 @@
+## Deprecation Note
+
+Syntastic is no longer maintained.
+
 ## Development version
 
 ### Core changes
